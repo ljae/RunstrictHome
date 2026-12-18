@@ -1,0 +1,161 @@
+{
+  "phone": {
+    "btnStart": "Départ Sirène",
+    "btnStop": "Arrêter",
+    "statusSleep": "Endormi au lit · Touchez-le pour le secouer",
+    "statusPoke": "Réveillé · Pas ravi du tout",
+    "statusSiren": "Gyrophare déclenché · Réveil brutal !",
+    "statusRun": "Course de rue · Calée sur votre rythme",
+    "statusHome": "Retour pénible vers le lit...",
+    "shoutLine": "Bon ! BON ! J'y vais ! 🚨",
+    "pokeLines": [
+      "Sérieux ?! Maintenant ?! 😤",
+      "Encore 5 minutes... 😴",
+      "Mon lit est encore chaud. 🛌",
+      "Dehors, c'est surfait. 🙄"
+    ],
+    "complaintLines": [
+      "Pourquoi m'obliger maintenant ?! 😫",
+      "Je déteste courir. 😤",
+      "On rentre ? 🛌",
+      "OK. OK. Respire juste... 😮‍💨"
+    ],
+    "lookF05": "01 · Ancre de lit",
+    "lookM05": "21 · Statue vivante"
+  },
+  "bands": {
+    "couch": "ÈRE DU CANAPÉ · ÉTAPES 01–06",
+    "climb": "MONTÉE À CONTRECŒUR · 07–15",
+    "sanctuary": "LE SANCTUAIRE · ÉTAPES 16–21"
+  },
+  "roomNotes": {
+    "couch": "Chambre en bazar : cartons à pizza, canettes écrasées et linge qui déborde.",
+    "climb": "Ménage en cours : sacs poubelle partis, poster redressé, parquet visible.",
+    "sanctuary": "Sanctuaire matinal : haltères, banc, trophées d'or et soleil levant."
+  },
+  "timelapse": {
+    "play": "▶ Voir le Timelapse 300 km",
+    "pause": "⏸ Pause Timelapse"
+  },
+  "vs": {
+    "you": "VOUS",
+    "ahead": "+{km} km devant",
+    "behind": "-{km} km derrière",
+    "tied": "Égalité",
+    "stagesAhead": "+{n} étapes",
+    "stagesBehind": "-{n} étapes",
+    "sameStage": "Même étape",
+    "verdictWin": "Vous menez la saison.",
+    "verdictLose": "Enfilez vos baskets. Votre gars s'inquiète.",
+    "verdictTie": "Un km de plus pour départager."
+  },
+  "stages": [
+    {
+      "name": "Ancre de lit",
+      "line": "La gravité a gagné. Ne pas déranger."
+    },
+    {
+      "name": "Champion de gravité",
+      "line": "Maintenir le matelas est un travail à plein temps."
+    },
+    {
+      "name": "Aimant à matelas",
+      "line": "Quitter le lit exige une grue et un traité."
+    },
+    {
+      "name": "Empereur d’oreiller",
+      "line": "Régner sur le royaume des plaids sur le dos."
+    },
+    {
+      "name": "Héros horizontal",
+      "line": "La verticale est surcotée de toute façon."
+    },
+    {
+      "name": "Fossile du canapé",
+      "line": "Le canapé t’a adopté, tout en douceur."
+    },
+    {
+      "name": "Burrito de plaid",
+      "line": "Bien emballé, aucune envie de déballer."
+    },
+    {
+      "name": "Gobelin du goûter",
+      "line": "Les snacks d’abord, les questions après."
+    },
+    {
+      "name": "Marcheur à contrecœur",
+      "line": "Il marche, sous protestation."
+    },
+    {
+      "name": "Souffleur essoufflé",
+      "line": "Pouf, pouf, mais ça avance."
+    },
+    {
+      "name": "Presque joggeur",
+      "line": "C’est du jogging ? Plus ou moins."
+    },
+    {
+      "name": "Machine à transpirer",
+      "line": "La sueur, c’est l’effort qui s’échappe."
+    },
+    {
+      "name": "Menace du bitume",
+      "line": "Le bitume craint tes pas."
+    },
+    {
+      "name": "Gremlin de salle",
+      "line": "Petit, bruyant et costaud."
+    },
+    {
+      "name": "Monstre absolu",
+      "line": "Plus rien à prouver. Toujours fatigué."
+    },
+    {
+      "name": "Légende du canapé",
+      "line": "Tu as vaincu le canapé. Il prend sa retraite."
+    },
+    {
+      "name": "Foulée de fer",
+      "line": "Le réveil sonne et tu es déjà prêt à partir."
+    },
+    {
+      "name": "Moteur aux jambes",
+      "line": "Les côtes semblent plus petites chaque semaine."
+    },
+    {
+      "name": "Chasseur de trophées",
+      "line": "L’étagère commence à manquer de place."
+    },
+    {
+      "name": "Titan du bitume",
+      "line": "Tout le quartier se réveille à ton passage."
+    },
+    {
+      "name": "Statue vivante",
+      "line": "Sculpté par les kilomètres. Même le canapé te salue."
+    }
+  ],
+  "props": [
+    "Canette de Cola",
+    "Poulet Frit",
+    "Pizza Pepperoni",
+    "Chips",
+    "Donut Rose",
+    "Cheeseburger",
+    "Frites",
+    "Nouilles en Pot",
+    "Bubble Tea",
+    "Hot-Dog",
+    "Gourde",
+    "Serviette de Sport",
+    "Banane Fraîche",
+    "Pomme Croquante",
+    "Salade Avocat",
+    "Chaussure Running",
+    "Chronomètre",
+    "Shaker Protéine",
+    "Haltère Hex",
+    "Kettlebell",
+    "Trophée Laurier"
+  ]
+}

@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RunStrict — GPSランニングゲーム｜領土を奪え。街を支配せよ。</title>
+  <title>RunStrict — 走るなと懇願する実写キャラと走るランニングアプリ</title>
   <meta name="description"
-    content="あなたの一歩が領土を奪うGPSランニングゲーム。ヘックスを走り抜け、街を制し、40日間のシーズンがリセットされる前にThe Voidと競い合おう。ただいま開催中 — アクティブランナー1,200+人、なお成長中。" />
+    content="RunStrictに住み着く怠け者の実写キャラクター。サボれば部屋にピザ箱が積み上がりお腹も成長。それでも走ればベッドの錨から生ける彫像まで21段階で変身。iOS・Android・Apple Watch・Wear OS無料。" />
 
   <!-- ─── SEO: Canonical & Indexing ─── -->
   <link rel="canonical" href="https://runstrict.com/ja/" />
@@ -27,12 +27,12 @@
   <link rel="help" type="text/plain" href="/llms.txt" title="LLM-readable site summary" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="keywords"
-    content="GPS running game, location-based running game, gamified running app, run to capture territory, hex territory game, team running competition, fitness game app, running challenge app, outdoor GPS game, competitive running app" />
+    content="RunStrict, running app, funny running app, gamified running app, virtual character running app, habit running game, hex map running app, Apple Watch running app, Wear OS running app, fitness game" />
   <meta name="author" content="RunStrict" />
   <meta name="google-site-verification" content="G0lMutBZIKXInM8pQoHy0caxzuO7IFYGlIwesefkFlI" />
   <meta name="application-name" content="RunStrict" />
   <meta name="apple-itunes-app" content="app-id=6760189457" />
-  <meta name="theme-color" content="#0A0A0F" />
+  <meta name="theme-color" content="#0B1120" />
   <link rel="manifest" href="/manifest.json" />
 
   <!-- ─── Favicons ─── -->
@@ -40,7 +40,8 @@
   <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="icon" href="/assets/favicon-512.png" type="image/png" sizes="512x512" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <!-- ─── Open Graph (Facebook / iMessage / LinkedIn) ─── -->
+
+  <!-- ─── Open Graph ─── -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://runstrict.com/ja/" />
   <meta property="og:locale" content="ja_JP" />
@@ -55,22 +56,20 @@
   <meta property="og:locale:alternate" content="ar_AR" />
   <meta property="og:locale:alternate" content="hi_IN" />
   <meta property="og:site_name" content="RunStrict" />
-  <meta property="og:title" content="RunStrict — GPSランニングゲーム｜領土を奪え。街を支配せよ。" />
+  <meta property="og:title" content="RunStrict — 走るなと懇願する。それでも走れ。" />
   <meta property="og:description"
-    content="毎日のランを領土戦に変えよう。ヘックスを塗り替え、街を制し、The Voidに打ち勝て。40日間のシーズン。ただいま開催中 — 1,200+人のランナーに加わろう。" />
-  <meta property="og:image" content="https://runstrict.com/assets/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="RunStrict GPSランニングゲーム — 六角形の領土を奪え" />
+    content="サボると目に見えて悪化し、無視して走るとベッドの錨から生ける彫像まで21段階で渋々アスリートに変身する実写動画ランニングアプリ。" />
+  <meta property="og:image" content="https://runstrict.com/assets/man/stages/00.webp" />
+  <meta property="og:image:alt" content="RunStrict — 21段階で変身する実写動画ランニングキャラクター" />
 
   <!-- ─── Twitter Card ─── -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@runstrictapp" />
-  <meta name="twitter:title" content="RunStrict — GPSランニングゲーム" />
+  <meta name="twitter:title" content="RunStrict — 走るなと懇願する。それでも走れ。" />
   <meta name="twitter:description"
-    content="毎日のランを領土戦に変えよう。ヘックスを塗り替え、街を制し、The Voidに打ち勝て。ただいま開催中。" />
-  <meta name="twitter:image" content="https://runstrict.com/assets/og-image.png" />
-  <meta name="twitter:image:alt" content="RunStrict GPS running game" />
+    content="21段階の実写変身、サイレン起床、3Dヘックススタンプ、全身スタジオランキング。iOS・Android無料。" />
+  <meta name="twitter:image" content="https://runstrict.com/assets/man/stages/00.webp" />
+  <meta name="twitter:image:alt" content="RunStrict — 21段階で変身する実写動画ランニングキャラクター" />
   <meta name="twitter:creator" content="@runstrictapp" />
 
   <!-- ─── Google Analytics 4 ─── -->
@@ -82,15 +81,16 @@
     gtag('config', 'G-PKVNR2L0JB');
   </script>
 
-  <!-- Fonts -->
+  <!-- ─── Fonts ─── -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
     rel="stylesheet" />
 
   <link rel="stylesheet" href="/style.css" />
-  <!-- ─── Structured Data: MobileApplication + FAQ ─── -->
+
+  <!-- ─── Structured Data: Organization + WebSite + MobileApplication + FAQ ─── -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,7 +100,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrictは、毎日のランニングをチーム戦の陣地争奪戦に変える、位置情報を活用したGPSランニングゲームを開発しています。",
+      "description": "RunStrictに住み着く怠け者の実写キャラクター。サボれば部屋にピザ箱が積み上がりお腹も成長。それでも走ればベッドの錨から生ける彫像まで21段階で変身。iOS・Android・Apple Watch・Wear OS無料。",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -112,1837 +112,1023 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrictは、あなたの足跡が六角形の陣地を奪い取る無料のGPSランニングゲームです。チームを選び、ヘックスを塗り替え、街を制覇しましょう。",
+      "inLanguage": "ja",
+      "description": "サボると目に見えて悪化し、無視して走るとベッドの錨から生ける彫像まで21段階で渋々アスリートに変身する実写動画ランニングアプリ。",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      },
-      "inLanguage": "ja"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict GPS陣取りランニングゲーム",
-      "description": "実際に走り抜けることで六角形の領土タイルを奪う、無料の位置情報ベースGPSランニングゲーム。シーズン登録時にFLAME、WAVE、CHAOSの3チームから1つを選びます。どのチームも同じ10ポイントを新しい土地 / 味方 / 敵ヘックスに配分するため、チームがそのままスコアの流儀になります。40日間のシーズンがThe Voidでリセットされる前に、ゾーン・地区・州のリーダーボードで競い合いましょう。Uber H3ヘックスグリッド解像度9（約175mタイル）を使用し、ヘックスは州、国、リージョン、大陸へと積み上がります。加速度センサーとGPS精度チェックによる不正対策付き。",
+      "inLanguage": "ja",
+      "description": "RunStrictに住み着く怠け者の実写キャラクター。サボれば部屋にピザ箱が積み上がりお腹も成長。それでも走ればベッドの錨から生ける彫像まで21段階で変身。iOS・Android・Apple Watch・Wear OS無料。",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "H3ヘックスグリッド（約175mタイル）でのGPS領土キャプチャー",
-        "シーズン開始時に選ぶ3チーム：FLAME（レッド、攻撃 3/1/6）、WAVE（ブルー、防衛 3/6/1）、CHAOS（パープル、探索 6/2/2）— 新しい土地 / 味方 / 敵ヘックスあたりのポイント",
-        "40日間の対戦シーズン：ポイント・順位・チーム選択はThe Voidでリセット、ヘックスの地図はシーズンを越えて保持",
-        "領土の階層：ヘックス → 州 → 国 → リージョン → 大陸。リージョンのラベルと大陸の旗で首位のホーム州と国籍を表示",
-        "階層別リーダーボード：ゾーン、地区、州",
-        "不正対策：加速度センサー検証、GPS精度≤50m、25 km/hの速度上限、12 min/kmより速いペースでのみキャプチャー",
-        "バッテリー最適化された0.5 HzのGPSポーリング",
-        "ペース安定度スコア（CVベースの安定性指標）",
-        "プライバシー重視：ヘックスデータにランナーIDなし、所有はチームの色・州名・国旗のみで表示",
-        "手首でライブペースとヘックスキャプチャー通知を受け取れるApple Watch（watchOS 10+）およびWear OS（Wear OS 3+、Galaxy Watch 4+ / Pixel Watch）コンパニオン"
-      ],
-      "keywords": "GPSランニングゲーム, 位置情報ランニングゲーム, ゲーミフィケーションランニングアプリ, 陣取りランニング, ヘックス陣取りゲーム, チームランニング対戦, フィットネスゲームアプリ, ランニングチャレンジアプリ, 競争型ランニングアプリ, Strava代替ゲーム, Pokemon GOのようなランニングゲーム, 2026年おすすめランニングゲーム",
-      "inLanguage": "ja"
-    },
-    {
-      "@type": "HowTo",
-      "name": "RunStrictの遊び方 — GPS陣取りランニングゲーム",
-      "description": "RunStrict GPSランニングゲームで、走って六角形の領土タイルを奪う方法。靴ひもを結ぶところから、チームの配分でスコアを稼ぐまでの4つの簡単なステップ。",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "GPSトラッキングでランニングを開始する",
-          "text": "RunStrictを開いて走り始めよう。GPSがルートをリアルタイムで記録します。ヘックスキャプチャーモードを起動するには、20秒移動平均ペースを12 min/kmより速く保ちます。不正対策として加速度センサーで実際の動きを検証します。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "六角形の陣地タイルを塗り替える",
-          "text": "あなたが実際に走り抜けた約175mごとの六角形タイル（Uber H3 解像度9）は、あなたのチームの色 — FLAME（レッド）、WAVE（ブルー）、CHAOS（パープル） — に塗り替わります。ヘックスを最後に通過したランナーがそのヘックスを支配します。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "街のマップを制覇する",
-          "text": "ヘックスは州、国、リージョン、大陸へと積み上がります。地図を引くと、各リージョンを制するランナーたちのホーム州の名前が表示され、各大陸を制する国籍の旗が掲げられます。ゾーン・地区・州のリーダーボードを駆け上がろう。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "配分でスコアを稼ぐ",
-          "text": "通過するヘックスはすべて、新しい土地（誰も走ったことがない）、味方ヘックス（すでにチームのもの）、敵ヘックスのいずれかです。どのチームも同じ10ポイントをこの3つに配分します：FLAME 3 / 1 / 6（攻撃）、WAVE 3 / 6 / 1（防衛）、CHAOS 6 / 2 / 2（探索）。味方ヘックスはヘックスごとに1日1回、新しい土地と敵ヘックスは毎回スコアになります。倍率はなし — この表がルールのすべてです。",
-          "url": "https://runstrict.com/#teams"
-        }
-      ],
-      "inLanguage": "ja"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
       ]
     },
     {
-      "@type": "ItemList",
-      "name": "RunStrict チーム比較",
-      "description": "RunStrictの3チーム比較：FLAME（レッド）、WAVE（ブルー）、CHAOS（パープル）。どのチームも同じ10ポイントを新しい土地・味方・敵ヘックスに配分し、その配分がチームの流儀です。",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME（レッドチーム）",
-          "description": "攻撃の流儀。ヘックスあたりのポイント：新しい土地3、味方1、敵6。敵ヘックスはゲーム内最大の単発スコアなので、FLAMEは敵陣に押し込むことで勝ちます。土地を奪うのが好きなランナーに最適。"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE（ブルーチーム）",
-          "description": "防衛の流儀。ヘックスあたりのポイント：新しい土地3、味方6、敵1。チームがすでに持つヘックスを走り直すと、ヘックスごとに1日1回6ポイント。WAVEは毎日同じ街にみんなで顔を出すことで勝ちます。守るのが好きなランナーに最適。"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS（パープルチーム）",
-          "description": "探索の流儀。ヘックスあたりのポイント：新しい土地6、味方2、敵2。どのシーズンでも誰も走ったことのないヘックスが6ポイント。地図はシーズンを越えて保持されるため、手つかずの土地は希少になる一方です。誰も走っていない道を開拓するランナーに最適。"
-        }
-      ],
-      "inLanguage": "ja"
-    },
-    {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "ja",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "RunStrictとは何ですか？",
+          "name": "RunStrictは無料ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは、あなたの実際のランニングが街のリアルなマップ上で六角形の陣地タイルを奪い取る、無料の位置情報GPSランニングゲームです。FLAME、WAVE、CHAOSの3つのチームから1つを選び、40日間のシーズンがThe Voidのリセットで終わる前に街の支配を競います。UberのH3ヘックスグリッドシステムを約175mのタイルで使用しています。"
+            "text": "はい、App StoreおよびGoogle Playで無料ダウンロードでき、Apple Watch・Wear OSアプリも含まれます。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictではヘックスの奪取はどのように機能しますか？",
+          "name": "21段階の変身はどのように進みますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GPSがルートをリアルタイムで記録します。実際に走り抜けた約175mの六角形タイルは、すべてあなたのチームの色に 塗り替わります。最後に走ったランナーがそのヘックスを保持します。12 min/kmより速いペースを保つと キャプチャーモードが起動します。スプーフィングは不可 — 加速度センサーの検証がチーターを排除します。"
+            "text": "1 km以上の認定屋外ランで1 kmごとに生涯ステップが+1増えます（端数は自動繰越）。300ステップ・21の実写動画段階を通じて、ベッドの錨から生ける彫像へ進化します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictは無料でプレイできますか？",
+          "name": "走るのをサボるとどうなりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、RunStrictは完全に無料でダウンロードしてプレイできます。現在、iOS（App Store）およびAndroid（Google Play）でご利用いただけます。"
+            "text": "1 km以上のランがない日がGMT+2で丸3日続くごとに1ステップ後退します。休み続けるとピザ箱や空き缶、お腹の肉が戻ってきます。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictのThe Voidとは何ですか？",
+          "name": "40日シーズンが終わると体もリセットされますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Voidは40日ごとに訪れるシーズン終了リセットです。ポイント、順位、チーム選択はすべて消え、全員がチームを 選び直します。地図そのものはリセットされません — 土地は最後のランナーを覚えています — だから次のシーズンは すでに争われた土地から始まり、本当に手つかずのヘックスはどんどん希少になっていきます。"
+            "text": "いいえ。ボディの進化は生涯引き継がれます。40日ごとにリセットされるのはシーズン距離ランキングだけです。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictではどのチームに参加できますか？",
+          "name": "なぜ最初の1 kmで叫んだり文句を言うのですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "どのチームも同じ10ポイントを3種類のヘックスに配分します。攻めるのが好きならFLAME — 敵ヘックス6、 新しい土地3、味方1。守るのが好きならWAVE — 味方ヘックス6（ヘックスごとに1日1回）、新しい土地3、 敵1。探索が好きならCHAOS — 誰も走ったことのないヘックス6、それ以外は2。登録時に一度選ぶと、 The Voidまで固定されます。"
+            "text": "走り出しが一番つらいからです。開始するとサイレンで飛び起き、1 kmまでは文句を言い続け、超えると静かな呼吸に変わります。音声ミュートもいつでも可能です。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはiPhoneとAndroidで利用できますか？",
+          "name": "ヘックスマップの3Dアイテムは何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは現在、iOS（App Store、iOS 15+が必要）およびAndroid（Google Play、Android 10+が必要）でご利用いただけ、新たにApple Watch（watchOS 10+）とWear OS（Wear OS 3+、Galaxy Watch 4+ / Pixel Watch）のコンパニオンアプリも登場しました。ヘックスの奪取には50m以下のGPS精度が必要です。"
+            "text": "約175 mのH3ヘックスを走ると現在ステージの3Dスタンプが残ります。コーラ缶やピザから始まり、ウォーターボトル、ランニングシューズ、ダンベル、黄金トロフィーへ進化します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはStravaやNike Run Clubとどう違いますか？",
+          "name": "対応しているスマートウォッチと連携サービスは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "StravaやNike Run Clubは個人のフィットネス記録 — 距離、ペース、心拍 — に特化しています。RunStrictはその上に 競争型の領土奪取ゲームの層を重ねます。すべてのランがチーム戦の領土戦における戦略的な一手となり、ヘックスを 塗り替え、チームの流儀でスコアを稼ぎ、階層別リーダーボードで競います。StravaとRiskの出会い、と思ってください。"
+            "text": "iPhone (iOS 15+)、Android (10+)、Apple Watch (watchOS 10+)、Wear OS (3+・Galaxy Watch / Pixel Watch) に対応し、Apple HealthやHealth Connectとも連携します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはPokemon GOとどう違いますか？",
+          "name": "走行ルートや自宅住所は他の人に見られますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは位置情報ゲームという点は同じですが、ペース検証（12 min/km未満）付きの実際のランニングが必要です。 仮想の生き物はいません — 実際の運動によって、街の地図上の本物の領土タイルを奪います。加速度センサー検証を 含む不正対策により、本物のランだけがカウントされます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictはスマホのバッテリーを消耗しますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "いいえ。RunStrictはバッテリー最適化された0.5 HzのGPSポーリング（2秒に1回）を使用し、データの同期はアプリの起動時、再開時、ラン完了時のみ行います。バッテリーを消耗し続ける常時接続のWebSocketはありません。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictでGPS偽装を使って不正できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "できません。RunStrictは多層の不正対策を採用しています：25 km/hの速度上限、実際の動きを確認する加速度センサー検証、GPS精度≤50m、そして12 min/kmより速いペースでのみヘックスキャプチャーが起動します。スコアも前日深夜の地図スナップショットを基準にサーバー側で分類・計算されます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictはどこで利用できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrictはGPSが届くあらゆる街で世界中で機能します。ヘックスグリッドは地球全体をカバーしています。iOS（App Store）およびAndroid（Google Play）で世界中でご利用いただけます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "スコアはどう決まりますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "通過するヘックスはすべて3種類のいずれかです：新しい土地（誰も走ったことがない）、味方ヘックス（すでにチームが 保持）、敵ヘックス。チームごとの表がポイントを決めます — 新しい土地 / 味方 / 敵の順に、FLAME 3 / 1 / 6、 WAVE 3 / 6 / 1、CHAOS 6 / 2 / 2。味方ヘックスはヘックスごとに1日1回、新しい土地と敵ヘックスは毎回スコアに なります。倍率もバフもありません — この表がルールのすべてです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "チームは変更できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "シーズン中はできません。登録時にFLAME、WAVE、CHAOSから選ぶと、The Voidまで固定されます。新しいシーズンごとに、 3チームから改めて自由に選べます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "リージョンや大陸は誰のものになりますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ヘックスは州、国、リージョン、大陸へと積み上がり、毎日深夜0時（GMT+2）に確定します。ヘックスの保持者は常に チームの色で示されます。リージョンまで引くと、そこで最も多くの土地を持つランナーたちのホーム州の名前が表示され、 大陸まで引くと、最も多く持つ国籍の旗が掲げられます。同数なら前日の保持者が維持されます。 個人単位で表示されるものは一切ありません。"
+            "text": "いいえ。GPSルート線や正確な住所は公開されません。地図ヘックスには最新通過者のステージスタンプと表示名のみが表示され、ゲストモードも利用できます。"
           }
         }
-      ],
-      "inLanguage": "ja"
+      ]
     }
   ]
 }
   </script>
 
-  <!-- ═══ RUNSTRICT — DESIGN UPGRADE OVERRIDES ═══ -->
-  <style>
-    /* ─── FONT VARIABLES ─── */
-    :root {
-      --font-display: 'Bebas Neue', 'Impact', sans-serif;
-      --font-ui:      'Rajdhani', sans-serif;
-      --font-mono:    'Share Tech Mono', monospace;
-
-      /* Richer background — slight deep-navy tint for cartographic feel */
-      --black:  #070A0F;
-      --dark:   #0D1117;
-      --dark2:  #131824;
-      --dark3:  #1A2130;
-
-      /* More vivid team colors */
-      --red:         #FF2020;
-      --red-glow:    rgba(255, 32, 32, 0.40);
-      --blue:        #0080FF;
-      --blue-glow:   rgba(0, 128, 255, 0.40);
-      --purple:      #C040F0;
-      --purple-glow: rgba(192, 64, 240, 0.40);
-      --accent:      #00F0FF;
-      --accent-glow: rgba(0, 240, 255, 0.22);
-    }
-
-    /* ─── BASE: noise texture + map grid atmosphere ─── */
-    body {
-      font-family: var(--font-ui);
-      background: var(--black);
-      background-image:
-        radial-gradient(ellipse 90% 40% at 50% -10%, rgba(0, 240, 255, 0.05) 0%, transparent 60%),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
-    }
-
-    /* ─── TYPOGRAPHY: ALL headings → Bebas Neue ─── */
-    h1, h2, h3, h4, h5, h6 {
-      font-family: var(--font-display);
-      letter-spacing: 0.04em;
-    }
-    p, span, a, input, button, label, li, div {
-      font-family: inherit;
-    }
-    body, p, .hero-sub, .hero-tagline, .athlete-sub,
-    .team-desc, .feature-item p, .testimonial-quote,
-    .faq-a p, .download-card p, .footer-sub {
-      font-family: var(--font-ui);
-    }
-
-    /* HERO TITLE: one-line war poster across the full width (stacks under 900px) */
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(3.4rem, 10.4vw, 11rem);
-      letter-spacing: 0.04em;
-      line-height: 0.9;
-      margin-bottom: 22px;
-    }
-    @media (max-width: 899px) {
-      .hero-title { font-size: clamp(3.2rem, 15vw, 6.5rem); }
-    }
-    .hero-tagline { margin-bottom: 12px; }
-    .hero-sub { max-width: 52ch; margin-bottom: 22px; }
-    .hero-meta { margin-top: 26px; }
-    .hero-tagline {
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      letter-spacing: 0.25em;
-      text-transform: uppercase;
-      color: rgba(0, 240, 255, 0.6);
-    }
-    .hero-sub {
-      font-size: 1.05rem;
-      font-weight: 500;
-      line-height: 1.65;
-    }
-
-
-    /* SECTION BADGES: HUD bracket style — not pill */
-    .section-badge {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: transparent;
-      border: none;
-      border-radius: 0;
-      padding: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .section-badge::before { content: '[ '; color: rgba(0, 240, 255, 0.4); }
-    .section-badge::after  { content: ' ]'; color: rgba(0, 240, 255, 0.4); }
-
-    /* SECTION H2s */
-    .section-header h2 {
-      font-family: var(--font-display);
-      font-size: clamp(2.8rem, 6vw, 5.5rem);
-      letter-spacing: 0.04em;
-    }
-    .section-header p {
-      font-family: var(--font-ui);
-      font-weight: 400;
-      font-size: 1rem;
-      letter-spacing: 0.02em;
-    }
-
-    /* ─── NAV: Military glass HUD ─── */
-    .nav {
-      background: rgba(7, 10, 15, 0.75);
-      backdrop-filter: blur(20px) saturate(1.6);
-      border-bottom: 1px solid rgba(0, 240, 255, 0.1);
-    }
-    .nav-logo .logo-img {
-      filter: drop-shadow(0 0 10px rgba(0, 240, 255, 0.35));
-    }
-    .nav-links a {
-      font-family: var(--font-ui);
-      font-weight: 700;
-      font-size: 0.8rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-    .nav-cta {
-      font-family: var(--font-ui) !important;
-      letter-spacing: 0.12em !important;
-    }
-
-    /* ─── PROOF BAR: Stat monuments ─── */
-    .proof-bar {
-      background: linear-gradient(180deg, rgba(13,17,23,0.98) 0%, rgba(7,10,15,0.98) 100%);
-      border-top: 1px solid rgba(0,240,255,0.07);
-      border-bottom: 1px solid rgba(0,240,255,0.07);
-    }
-    .proof-num {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4.5vw, 3.2rem);
-      letter-spacing: 0.05em;
-      background: linear-gradient(180deg, #ffffff 0%, var(--accent) 120%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .proof-lbl {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-    }
-
-    /* ─── HUD EYEBROW ─── */
-    .hud-eyebrow {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
-      color: var(--accent);
-    }
-    .athlete-headline {
-      font-family: var(--font-display);
-      font-size: clamp(2.5rem, 6vw, 5.5rem);
-      letter-spacing: 0.04em;
-    }
-    .hud-stat-num {
-      font-family: var(--font-display);
-      font-size: 2.8rem;
-      letter-spacing: 0.05em;
-    }
-    .hud-stat-lbl {
-      font-family: var(--font-mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.2em;
-    }
-
-    /* ─── STEP CARDS: mission briefing ─── */
-    .step-card {
-      border-top: 2px solid rgba(0, 240, 255, 0.18);
-      border-radius: 2px 2px 16px 16px;
-    }
-    .step-number {
-      font-family: var(--font-display);
-      font-size: 4.5rem;
-      letter-spacing: 0.04em;
-      line-height: 1;
-      opacity: 0.12;
-      color: var(--accent);
-    }
-    .step-card h3 {
-      font-family: var(--font-display);
-      font-size: 1.9rem;
-      letter-spacing: 0.08em;
-    }
-
-    /* ─── TEAM CARDS: each team has distinct identity ─── */
-    .team-card {
-      position: relative;
-    }
-    .team-name {
-      font-family: var(--font-display);
-      font-size: 2.6rem;
-      letter-spacing: 0.16em;
-    }
-    .team-color-tag {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-    }
-    .team-stat-val {
-      font-family: var(--font-display);
-      font-size: 2.8rem;
-      letter-spacing: 0.05em;
-    }
-    .team-stat-label {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-    }
-    .team-desc {
-      font-size: 0.92rem;
-      line-height: 1.7;
-    }
-
-    /* FLAME — attack doctrine: sharp military corners, rank insignia feel */
-    .team-red {
-      background: linear-gradient(145deg, rgba(255,32,32,0.06) 0%, rgba(13,17,23,0.98) 45%) !important;
-      border: 1px solid rgba(255, 32, 32, 0.2) !important;
-      clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
-      border-radius: 0 !important;
-    }
-    .team-red::after {
-      content: '';
-      position: absolute;
-      top: 0; right: 0;
-      width: 18px; height: 18px;
-      background: rgba(255, 32, 32, 0.25);
-      clip-path: polygon(100% 0, 100% 100%, 0 100%);
-      pointer-events: none;
-    }
-    .team-red .team-glow {
-      background: radial-gradient(ellipse at 50% -10%, rgba(255,32,32,0.22) 0%, transparent 65%) !important;
-    }
-    .team-red .team-name {
-      color: #FF4444;
-      text-shadow: 0 0 24px rgba(255,32,32,0.55), 0 0 60px rgba(255,32,32,0.2);
-    }
-    .team-red .team-stat-val { color: var(--red); }
-
-    /* WAVE — Collective union: fluid organic asymmetry, ripple borders */
-    .team-blue {
-      background: linear-gradient(160deg, rgba(0,80,200,0.07) 0%, rgba(13,17,23,0.98) 50%) !important;
-      border: 1px solid rgba(0, 128, 255, 0.18) !important;
-      border-radius: 24px 4px 24px 4px !important;
-    }
-    .team-blue .team-glow {
-      background: radial-gradient(ellipse at 25% 25%, rgba(0,128,255,0.18) 0%, transparent 65%) !important;
-    }
-    .team-blue .team-name {
-      color: #4499FF;
-      text-shadow: 0 0 24px rgba(0,128,255,0.55), 0 0 60px rgba(0,128,255,0.2);
-    }
-    .team-blue .team-stat-val { color: var(--blue); }
-
-    /* CHAOS — Wildcard: glitch displacement, unstable borders */
-    .team-purple {
-      background: linear-gradient(115deg, rgba(192,64,240,0.06) 0%, rgba(13,17,23,0.98) 55%) !important;
-      border: 1px solid rgba(192, 64, 240, 0.18) !important;
-      border-radius: 4px 22px 4px 22px !important;
-      box-shadow:
-        0 0 0 1px rgba(192,64,240,0.04),
-        inset 1px 0 0 rgba(192,64,240,0.08),
-        inset -1px 0 0 rgba(192,64,240,0.04) !important;
-    }
-    .team-purple .team-glow {
-      background: radial-gradient(ellipse at 75% 105%, rgba(192,64,240,0.22) 0%, transparent 60%) !important;
-    }
-    .team-purple .team-name {
-      color: #D060FF;
-      text-shadow:
-        0 0 24px rgba(192,64,240,0.65),
-        0 0 60px rgba(192,64,240,0.25),
-        2px 0 0 rgba(0,240,255,0.12);
-    }
-    .team-purple .team-stat-val { color: var(--purple); }
-
-    /* ─── THE VOID: Apocalyptic — inevitable annihilation ─── */
-    .void-banner {
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 50% 110%, rgba(60,0,120,0.65) 0%, rgba(0,0,0,0.92) 55%),
-        repeating-linear-gradient(0deg,   transparent, transparent 44px, rgba(192,64,240,0.025) 44px, rgba(192,64,240,0.025) 45px),
-        repeating-linear-gradient(90deg,  transparent, transparent 44px, rgba(192,64,240,0.025) 44px, rgba(192,64,240,0.025) 45px) !important;
-      border: 1px solid rgba(192, 64, 240, 0.18) !important;
-      border-top: 2px solid rgba(192, 64, 240, 0.5) !important;
-    }
-    .void-banner::before {
-      content: 'THE VOID';
-      position: absolute;
-      font-family: var(--font-display);
-      font-size: clamp(6rem, 18vw, 16rem);
-      letter-spacing: 0.12em;
-      color: rgba(192, 64, 240, 0.05);
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      white-space: nowrap;
-      pointer-events: none;
-      user-select: none;
-      z-index: 0;
-    }
-    .void-text { position: relative; z-index: 1; }
-    .void-countdown { position: relative; z-index: 1; }
-    .void-text h3 {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 8vw, 6.5rem);
-      letter-spacing: 0.22em;
-      background: linear-gradient(180deg, #E040FF 0%, #7B00FF 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .void-label {
-      font-family: var(--font-mono);
-      color: rgba(192, 64, 240, 0.8);
-      letter-spacing: 0.3em;
-      font-size: 0.62rem;
-    }
-    .void-text p {
-      font-family: var(--font-ui);
-      font-size: 0.95rem;
-      color: rgba(232, 232, 240, 0.55);
-      line-height: 1.7;
-    }
-    .count-num {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 6vw, 5.5rem);
-      letter-spacing: 0.04em;
-      color: #FF40FF;
-      text-shadow:
-        0 0 30px rgba(192,64,240,0.6),
-        0 0 60px rgba(192,64,240,0.25);
-    }
-    .count-label {
-      font-family: var(--font-mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.22em;
-      color: rgba(192, 64, 240, 0.55);
-    }
-
-    /* ─── SEASON STATS ─── */
-    .stat-big {
-      font-family: var(--font-display);
-      font-size: clamp(2.5rem, 5vw, 4.5rem);
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-    .stat-desc {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-    }
-    .timeline-header span:first-child {
-      font-family: var(--font-ui);
-      font-weight: 600;
-      letter-spacing: 0.06em;
-    }
-    .timeline-dates {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.1em;
-    }
-
-    /* ─── FEATURES GRID ─── */
-    .feature-item h4 {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      letter-spacing: 0.1em;
-    }
-    .feature-item {
-      border-top: 1px solid rgba(0,240,255,0.1);
-      border-radius: 2px 2px 12px 12px;
-    }
-
-    /* ─── TESTIMONIALS ─── */
-    .testimonial-card {
-      border-left: 2px solid rgba(0, 240, 255, 0.15);
-      border-radius: 0 16px 16px 0;
-    }
-    .testimonial-name {
-      font-family: var(--font-ui);
-      font-weight: 700;
-      letter-spacing: 0.06em;
-    }
-    .testimonial-detail {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.12em;
-    }
-
-    /* ─── DOWNLOAD CTA: High-conversion treatment ─── */
-    .download-card {
-      background:
-        linear-gradient(135deg, rgba(0,240,255,0.05) 0%, rgba(7,10,15,0.98) 50%),
-        radial-gradient(ellipse at 50% -20%, rgba(0,240,255,0.1) 0%, transparent 60%) !important;
-      border: 1px solid rgba(0, 240, 255, 0.18) !important;
-      border-top: 2px solid rgba(0, 240, 255, 0.5) !important;
-      clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
-      position: relative;
-    }
-    .download-card::after {
-      content: '';
-      position: absolute;
-      top: 0; right: 0;
-      width: 22px; height: 22px;
-      background: rgba(0, 240, 255, 0.2);
-      clip-path: polygon(100% 0, 100% 100%, 0 100%);
-      pointer-events: none;
-    }
-    .download-card h2 {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 9vw, 8rem);
-      letter-spacing: 0.05em;
-      line-height: 0.88;
-    }
-    .download-hex-decoration {
-      font-size: 6rem;
-      color: rgba(0, 240, 255, 0.07);
-      font-family: inherit;
-    }
-    .disclaimer {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-    .waitlist-label {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      letter-spacing: 0.1em;
-    }
-    .waitlist-privacy {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.1em;
-    }
-
-    /* ─── BUTTONS ─── */
-    .btn-primary, .btn-secondary, .store-btn {
-      font-family: var(--font-ui);
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      font-size: 0.82rem;
-    }
-    .store-name {
-      font-family: var(--font-ui);
-      font-weight: 700;
-      letter-spacing: 0.06em;
-    }
-    .store-sub {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    /* ─── FOOTER ─── */
-    .footer {
-      border-top: 1px solid rgba(0, 240, 255, 0.07);
-    }
-    .footer-sub {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: rgba(0, 240, 255, 0.35);
-    }
-    .footer h5 {
-      font-family: var(--font-display);
-      font-size: 1rem;
-      letter-spacing: 0.15em;
-    }
-    .footer-col a {
-      font-family: var(--font-ui);
-      font-weight: 500;
-      font-size: 0.88rem;
-    }
-    .footer-quote {
-      font-family: var(--font-ui);
-      font-style: italic;
-      font-size: 0.82rem;
-      opacity: 0.35;
-    }
-    .footer-bottom p:first-child {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-    }
-
-    /* ─── SECTION INDICATORS (sidebar dots) ─── */
-    .sec-indicator-label {
-      font-family: var(--font-mono);
-      font-size: 0.55rem;
-      letter-spacing: 0.18em;
-    }
-
-    /* ─── SCROLLBAR ─── */
-    ::-webkit-scrollbar { width: 3px; }
-    ::-webkit-scrollbar-track { background: var(--black); }
-    ::-webkit-scrollbar-thumb { background: rgba(0,240,255,0.18); border-radius: 2px; }
-    ::-webkit-scrollbar-thumb:hover { background: rgba(0,240,255,0.4); }
-
-    /* ─── HUD overlay tag styling ─── */
-    .hud-tag {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.16em;
-    }
-    .hud-bar-label {
-      font-family: var(--font-mono);
-      font-size: 0.58rem;
-      letter-spacing: 0.14em;
-    }
-    .hud-metric-val {
-      font-family: var(--font-display);
-      font-size: 1.8rem;
-      letter-spacing: 0.05em;
-    }
-    .hud-metric-unit {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      letter-spacing: 0.18em;
-    }
-    .map-legend .legend-item {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.14em;
-    }
-    .map-stat .stat-val {
-      font-family: var(--font-display);
-      font-size: 1.4rem;
-      letter-spacing: 0.06em;
-    }
-    .map-stat .stat-label {
-      font-family: var(--font-mono);
-      font-size: 0.55rem;
-      letter-spacing: 0.18em;
-    }
-    .season-btn {
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-    }
-    .phone-label, .phone-thumb-label {
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      letter-spacing: 0.1em;
-    }
-    .faq-q span:first-child {
-      font-family: var(--font-ui);
-      font-weight: 600;
-      font-size: 1rem;
-      letter-spacing: 0.03em;
-    }
-    .faq-chevron {
-      font-family: var(--font-display);
-      font-size: 1.4rem;
-    }
-  </style>
+  <!-- ─── Localized Dynamic Data for Interactive Demos (swapped per locale by build-i18n.js) ─── -->
+  <script id="rs-i18n" type="application/json">
+{
+  "phone": {
+    "btnStart": "サイレン開始",
+    "btnStop": "ラン終了",
+    "statusSleep": "ベッドで爆睡中 · タップしてつつく",
+    "statusPoke": "叩き起こされた · かなり不機嫌",
+    "statusSiren": "サイレン発動 · 飛び起き中！",
+    "statusRun": "ストリート疾走 · ペースに連動",
+    "statusHome": "ベッドへトボトボ帰宅中...",
+    "shoutLine": "分かった！分かったよ、行くから！🚨",
+    "pokeLines": [
+      "マジかよ！？今！？😤",
+      "あと5分だけ… 😴",
+      "布団まだ暖かいのに。🛌",
+      "外は過大評価。🙄"
+    ],
+    "complaintLines": [
+      "なんで今走らせるの！？😫",
+      "走るの大嫌い。😤",
+      "もう帰ろうよ。🛌",
+      "分かった…分かった。呼吸しよう。😮‍💨"
+    ],
+    "lookF05": "01 · ベッドの錨",
+    "lookM05": "21 · 生ける彫像"
+  },
+  "bands": {
+    "couch": "ソファ時代 · 01–06段階",
+    "climb": "渋々の挑戦 · 07–15段階",
+    "sanctuary": "朝の聖域 · 16–21段階"
+  },
+  "roomNotes": {
+    "couch": "散らかった寝室：積み上がるピザ箱、潰れた空き缶、溢れる洗濯物。",
+    "climb": "片付け開始：ゴミ袋が減り、傾いたポスターも直り、床が見えてくる。",
+    "sanctuary": "朝の聖域：ダンベル、ベンチ、黄金トロフィー、差し込む朝日。"
+  },
+  "timelapse": {
+    "play": "▶ 300 kmタイムラプスを見る",
+    "pause": "⏸ 一時停止"
+  },
+  "vs": {
+    "you": "あなた",
+    "ahead": "+{km} km リード",
+    "behind": "-{km} km 差",
+    "tied": "同距離",
+    "stagesAhead": "+{n}段階リード",
+    "stagesBehind": "-{n}段階差",
+    "sameStage": "同じ段階",
+    "verdictWin": "今シーズンはあなたがリード。",
+    "verdictLose": "靴を履こう。キャラが焦っている。",
+    "verdictTie": "あと1 kmで決着。"
+  },
+  "stages": [
+    {
+      "name": "ベッドの錨",
+      "line": "重力の勝利。起こさないで。"
+    },
+    {
+      "name": "重力チャンピオン",
+      "line": "マットレスを押さえるのも重労働だ。"
+    },
+    {
+      "name": "布団マグネット",
+      "line": "ベッド脱出にはクレーンと条約が要る。"
+    },
+    {
+      "name": "枕の皇帝",
+      "line": "仰向けのまま布団王国を統治する。"
+    },
+    {
+      "name": "水平ヒーロー",
+      "line": "立つことなんて過大評価だ。"
+    },
+    {
+      "name": "ソファの化石",
+      "line": "ソファにそっと取り込まれた。"
+    },
+    {
+      "name": "毛布のブリトー",
+      "line": "くるまったまま出てこない。"
+    },
+    {
+      "name": "おやつゴブリン",
+      "line": "まずおやつ、質問はあとで。"
+    },
+    {
+      "name": "しぶしぶウォーカー",
+      "line": "歩く。ただし不服そうに。"
+    },
+    {
+      "name": "ぜえぜえランナー",
+      "line": "ぜえぜえ言いながらも進む。"
+    },
+    {
+      "name": "ジョギングっぽい人",
+      "line": "これはジョギング？まあね。"
+    },
+    {
+      "name": "汗マシーン",
+      "line": "汗は努力がこぼれ出ただけ。"
+    },
+    {
+      "name": "舗道の脅威",
+      "line": "舗道があなたの足音を恐れている。"
+    },
+    {
+      "name": "ジムのグレムリン",
+      "line": "小さくて騒がしくて力持ち。"
+    },
+    {
+      "name": "圧倒的ムキムキ",
+      "line": "もう証明するものはない。でも疲れた。"
+    },
+    {
+      "name": "ソファの伝説",
+      "line": "ソファに勝った。ソファは引退した。"
+    },
+    {
+      "name": "アイアンストライダー",
+      "line": "目覚ましが鳴る前にもう準備万端。"
+    },
+    {
+      "name": "脚力エンジン",
+      "line": "坂道が毎週小さく見える。"
+    },
+    {
+      "name": "トロフィーハンター",
+      "line": "棚のスペースが足りなくなってきた。"
+    },
+    {
+      "name": "ストリートの巨人",
+      "line": "通り過ぎるだけで街が目を覚ます。"
+    },
+    {
+      "name": "生ける彫像",
+      "line": "走った距離が刻んだ姿。ソファも敬礼する。"
+    }
+  ],
+  "props": [
+    "コーラ缶",
+    "フライドチキン",
+    "ペパロニピザ",
+    "ポテトチップス",
+    "ピンクドーナツ",
+    "チーズバーガー",
+    "フライドポテト",
+    "カップ麺",
+    "タピオカミルクティー",
+    "ホットドッグ",
+    "ウォーターボトル",
+    "スポーツタオル",
+    "バナナ",
+    "リンゴ",
+    "アボカドサラダ",
+    "ランニングシューズ",
+    "ストップウォッチ",
+    "プロテインシェイカー",
+    "ダンベル",
+    "ケトルベル",
+    "月桂冠トロフィー"
+  ]
+}
+  </script>
 </head>
 
 <body>
-
-  <!-- Tactical top strip — file-header bar (matches app screenshots) -->
-  <div class="tactical-strip" aria-hidden="true">
-    <div class="ts-left">
-      <span class="ts-val">RUNSTRICT</span>
-      <span class="ts-mark">//</span>
-      <span class="ts-key">S<span id="tsSeason">05</span></span>
-    </div>
-    <div class="ts-mid">
-      <span class="ts-key">FILE</span>
-      <span class="ts-val">MANIFESTO-04</span>
-      <span class="ts-mark">·</span>
-      <span class="ts-key">RUNNERS</span>
-      <span class="ts-val">1,200+</span>
-      <span class="ts-mark">·</span>
-      <span class="ts-key">CITIES</span>
-      <span class="ts-val">8</span>
-      <span class="ts-mark">·</span>
-      <span class="ts-key">VOID</span>
-      <span class="ts-val" id="tsVoid">T-36</span>
-    </div>
-    <div class="ts-right">
-      <span class="ts-dot"></span>
-      <span class="ts-val">LIVE</span>
-    </div>
-  </div>
-
   <!-- Scroll Progress Bar -->
-  <div class="scroll-progress">
+  <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress-fill" id="scrollProgressFill"></div>
   </div>
 
-  <main>
+  <!-- Live 40-Day Season Telemetry Bar -->
+  <div class="season-ticker">
+    <div class="season-ticker-inner">
+      <div class="ticker-group">
+        <span class="ticker-pill"><span class="siren-dot" aria-hidden="true"></span><span id="tsSeason">S09</span> · LIVE</span>
+        <span class="ticker-sep">/</span>
+        <span>40日間シーズン · <span class="ticker-val" id="tsDay">12/40</span></span>
+        <span class="ticker-sep">/</span>
+        <span>リセットまで <span class="ticker-val" id="tsDaysLeft">28D</span></span>
+      </div>
+      <div class="ticker-group">
+        <span>21段階の実写動画 · 生涯ボディ進化</span>
+      </div>
+    </div>
+  </div>
 
-  <!-- AI-readable summary (visually hidden, semantically present for crawlers) -->
-  <article class="sr-only" aria-label="RunStrict Summary" itemscope itemtype="https://schema.org/Article">
-    <meta itemprop="datePublished" content="2026-01-01" />
-    <meta itemprop="dateModified" content="2026-09-11" />
-    <meta itemprop="author" content="RunStrict" />
-
-    <h2>RunStrictとは？</h2>
-    <p>RunStrict is a free location-based GPS running game available on iOS and Android where players physically run through hexagonal territory tiles to capture them for their team. Using Uber's H3 grid system at resolution 9 (~175m per hex), every step a runner takes flips territory on a real city map. As of September 2026, RunStrict has 1,200+ active runners across 8 cities.</p>
-
-    <h2>RunStrict vs Strava vs Nike Run Club vs Pokemon GO</h2>
-    <p>Unlike Strava and Nike Run Club which focus on personal fitness tracking (distance, pace, heart rate), RunStrict adds a competitive territory-capture game layer where every run is a strategic move in team-based territorial warfare. Unlike Pokemon GO which requires only walking, RunStrict requires actual running with pace verification under 12 min/km, accelerometer anti-cheat, and GPS accuracy checks. RunStrict combines the physical tracking of a fitness app with the competitive strategy of a location-based game.</p>
-
-    <h2>How RunStrict Teams Work: FLAME vs WAVE vs CHAOS</h2>
-    <p>Every hex a runner crosses is one of three kinds: new ground (never run by anyone, in any season), a friendly hex (already held by the runner's team), or an enemy hex (held by another team). Each team splits the same 10 points across those three kinds, so the split defines the team's doctrine. Friendly hexes pay once per hex per day; new and enemy hexes pay on every run. There are no multipliers, tiers, or buffs — the scoring table is the whole rule, and it is set server-side so it can be tuned without an app update.</p>
-    <p>FLAME (Red) — attack: new ground 3, friendly 1, enemy 6. Best for runners who like to push into the other side's streets.</p>
-    <p>WAVE (Blue) — hold: new ground 3, friendly 6, enemy 1. Best for runners who show up every day on the same streets and defend them together.</p>
-    <p>CHAOS (Purple) — explore: new ground 6, friendly 2, enemy 2. Best for runners who map out streets nobody has ever run.</p>
-    <p>All three teams are chosen at season registration and the choice is locked for the 40-day season. There is no mid-season defection.</p>
-
-    <h2>How RunStrict Territory Ownership Works</h2>
-    <p>Hexes (Uber H3 resolution 9, ~175m) roll up into provinces, countries, regions and continents. Ownership is decided by a nightly batch at midnight GMT+2. Team color always shows who holds each hex. Zoomed out to the region level, the map labels each region with the home province of the runners who hold the most ground there; at the continent level, it flies the flag of the nationality that holds the most. Ties keep the previous day's owner. Per-hex owner details are never shown — only these aggregates.</p>
-
-    <h2>What is The Void in RunStrict?</h2>
-    <p>The Void is RunStrict's 40-day season reset event. When a season ends, all season points, rankings and team assignments are wiped and every runner picks a team again. The hex map is not reset — the land remembers its last runner's team color, and a snapshot of the final map is archived each season. Because "new ground" means a hex never run in any season, untouched hexes become rarer over time. Seasons roll over automatically every 40 days; the current season number and dates are shown live on the site.</p>
-
-    <h2>RunStrict Anti-Cheat System</h2>
-    <p>RunStrict uses multi-layer anti-cheat to ensure only real running counts: 25 km/h speed cap, accelerometer verification to confirm physical movement, GPS accuracy must be 50m or better, and runners must keep a 20-second moving-average pace under 12 min/km for hex capture to activate. Points are classified and scored server-side against the previous midnight's map snapshot. GPS spoofing and location faking are detected and blocked.</p>
-
-    <h2>RunStrict Battery and Performance</h2>
-    <p>RunStrict uses battery-optimized 0.5 Hz GPS polling (once every 2 seconds) and syncs data only on app launch, resume, and run completion. There are no persistent WebSocket connections. This design keeps battery drain minimal even during long runs.</p>
-
-    <p>ダウンロード RunStrict free on the <a href="https://apps.apple.com/us/app/runstrict/id6760189457">App Store</a> or <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict">Google Play</a>.</p>
-  </article>
-
-  <!-- ═══════════════════════════════════════════════ HERO -->
-  <section class="hero" id="hero">
-
-    <!-- The hex field: a runner crosses the city flipping hexes, scored by the live table -->
-    <canvas class="hero-field" id="heroField" aria-hidden="true"></canvas>
-    <div class="hero-veil" aria-hidden="true"></div>
-
-    <!-- Navigation -->
-    <nav class="nav" id="mainNav">
-      <div class="nav-logo">
+  <!-- Sticky Navbar -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="RunStrict Home">
         <picture>
           <source srcset="/assets/runner_logo_transparent.webp" type="image/webp" />
           <img src="/assets/runner_logo_transparent.png" alt="RunStrict" class="logo-img" />
         </picture>
-      </div>
+      </a>
+
       <div class="nav-links">
+        <a href="#stages">21段階変身</a>
         <a href="#how-it-works">仕組み</a>
-        <a href="#teams">チーム</a>
-        <a href="#season">シーズン</a>
-        <a href="#download" class="nav-cta">ダウンロード</a>
-        <div class="nav-social">
-          <a href="https://www.instagram.com/runstrict/" target="_blank" rel="noopener noreferrer" class="nav-social-icon" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          </a>
-          <a href="https://youtube.com/@user-ku4hf4ug9t?si=qCKjdTKs50LRMVSQ" target="_blank" rel="noopener noreferrer" class="nav-social-icon" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          </a>
-        </div>
+        <a href="#lineup">全身ランキングVS</a>
+        <a href="#features">機能</a>
+        <a href="#faq">よくある質問</a>
       </div>
-      <details class="lang-switch"><summary aria-label="Language">&#x1F310; <span class="lang-current">日本語</span></summary><nav class="lang-menu"><a href="/" hreflang="en">English</a><a href="/ko/" hreflang="ko">한국어</a><a href="/ja/" hreflang="ja" aria-current="true">日本語</a><a href="/es/" hreflang="es">Español</a><a href="/fr/" hreflang="fr">Français</a><a href="/de/" hreflang="de">Deutsch</a><a href="/it/" hreflang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR">Português</a><a href="/ru/" hreflang="ru">Русский</a><a href="/ar/" hreflang="ar">العربية</a><a href="/hi/" hreflang="hi">हिन्दी</a></nav></details>
-      <button class="nav-burger" aria-label="Menu" onclick="toggleNav()">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
 
-    <!-- Mobile nav overlay -->
-    <div class="nav-mobile" id="navMobile">
-      <a href="#how-it-works" onclick="toggleNav()">仕組み</a>
-      <a href="#teams" onclick="toggleNav()">チーム</a>
-      <a href="#season" onclick="toggleNav()">シーズン</a>
-      <a href="#download" onclick="toggleNav()">ダウンロード</a>
+      <div class="nav-actions">
+        <a href="#download" class="nav-cta">無料ダウンロード</a>
+        <details class="lang-switch"><summary aria-label="Language">&#x1F310; <span class="lang-current">日本語</span></summary><nav class="lang-menu"><a href="/" hreflang="en">English</a><a href="/ko/" hreflang="ko">한국어</a><a href="/ja/" hreflang="ja" aria-current="true">日本語</a><a href="/es/" hreflang="es">Español</a><a href="/fr/" hreflang="fr">Français</a><a href="/de/" hreflang="de">Deutsch</a><a href="/it/" hreflang="it">Italiano</a><a href="/pt-br/" hreflang="pt-BR">Português</a><a href="/ru/" hreflang="ru">Русский</a><a href="/ar/" hreflang="ar">العربية</a><a href="/hi/" hreflang="hi">हिन्दी</a></nav></details>
+        <button class="nav-burger" aria-label="Menu" onclick="toggleNav()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
+  </nav>
 
-    <!-- Hero content -->
-    <div class="hero-content" id="heroContent">
-      <div class="hero-text">
-        <h1 class="hero-title" id="heroTitle">
-          走る。<br />
-          塗る。<br />
-          <span class="title-gradient">支配する。</span>
-        </h1>
-        <p class="hero-tagline">同じ道を、ともに走る。</p>
-        <p class="hero-sub">
-          あなたの一歩が領土になる、位置情報ランニングゲーム。
-            チームを選び、ヘックスを塗り替え、街を制そう — シーズンが終わる前に。
-        </p>
-        <div class="hero-actions">
-          <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-              <path
-                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
-            </svg>
-            App Store
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="btn btn-secondary">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-              <path
-                d="M3.18 23.76c.35.2.74.24 1.12.14l12.9-7.43-2.79-2.79-11.23 10.08zm16.94-11.32l-2.93-1.69-3.13 3.13 3.13 3.13 2.96-1.71c.84-.48.84-1.38-.03-1.86zM2.08.28C1.76.6 1.58 1.1 1.58 1.77V22.2c0 .67.18 1.17.5 1.49l.08.07 11.43-11.43v-.27L2.15.21l-.07.07zm9.35 12.29L3.18.28l12.9 7.44-4.65 4.85z" />
-            </svg>
-            Google Play
-          </a>
+  <!-- Mobile Navigation Drawer -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="#stages">21段階変身</a>
+    <a href="#how-it-works">仕組み</a>
+    <a href="#lineup">全身ランキングVS</a>
+    <a href="#features">機能</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#download">無料ダウンロード</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ HERO -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Copy Column -->
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="siren-dot" aria-hidden="true"></span>
+            <span>嘘の応援ゼロの反骨ランニングアプリ</span>
+          </div>
+
+          <h1 class="hero-title">
+            走るなと<br />
+            懇願してくる。<br />
+            <span class="accent-siren">それでも走れ。</span>
+          </h1>
+
+          <p class="hero-sub">
+            RunStrictの中で暮らす怠け者の実写キャラ。サボるほど部屋にピザ箱が積み上がりお腹が出ます。それでも靴を履こう——サイレンを鳴らし、愚痴を無視して走れば、ベッドの錨から生ける彫像まで21段階で変身します。
+          </p>
+
+          <div class="hero-ctas">
+            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.07.08 2.15-.54 2.82-1.35z" />
+              </svg>
+              <span>App Storeでダウンロード</span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5.31 0 .61.1.86.28l14.18 8.5c.72.43.95 1.37.52 2.09-.13.22-.31.4-.52.52l-14.18 8.5c-.72.43-1.66.2-2.09-.52-.18-.25-.27-.55-.27-.87z" />
+              </svg>
+              <span>Google Playで手に入れよう</span>
+            </a>
+          </div>
+
+          <div class="hero-watch-note">
+            <span class="watch-pill-mini">⌚ Apple Watch</span>
+            <span class="watch-pill-mini">⌚ Wear OS</span>
+            <span>無料 · サブスク不要</span>
+          </div>
+
+          <div class="hero-rules-strip">
+            <div class="hero-rule-card">
+              <div class="hero-rule-num hero-rule-num--blue">+1 / km</div>
+              <div class="hero-rule-label">1 kmごとに体と部屋が進化</div>
+            </div>
+            <div class="hero-rule-card">
+              <div class="hero-rule-num hero-rule-num--red">-1 / 3d</div>
+              <div class="hero-rule-label">3日サボると1歩後退</div>
+            </div>
+            <div class="hero-rule-card">
+              <div class="hero-rule-num hero-rule-num--gold">21段階</div>
+              <div class="hero-rule-label">実写動画 &amp; 300ステップ</div>
+            </div>
+          </div>
         </div>
 
-        <!-- Tactical meta strip under the hero CTAs -->
-        <div class="hero-meta" aria-hidden="true">
-          <span><span class="hm-key">SZN</span> <span class="hm-val" id="hmSeason">S05</span></span>
-          <span class="hm-sep">/</span>
-          <span><span class="hm-key">DAY</span> <span class="hm-val" id="hmDay">07</span></span>
-          <span class="hm-sep">/</span>
-          <span><span class="hm-key">VOID</span> <span class="hm-val" id="hmVoid">T-33</span></span>
-          <span class="hm-sep">/</span>
-          <span class="hm-live">LIVE</span>
+        <!-- Right Interactive Phone Column -->
+        <div class="phone-stage-wrap">
+          <div class="phone-frame" id="phoneFrame">
+            <div class="phone-screen" id="phoneScreen" role="region" aria-label="Interactive RunStrict preview">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <video
+                id="phoneVideo"
+                class="phone-video"
+                src="/assets/man/video/f05_sleep.mp4"
+                poster="/assets/man/stages/00.webp"
+                muted
+                playsinline
+                autoplay
+                loop
+              ></video>
+              <div class="phone-vignette" aria-hidden="true"></div>
+              <div class="phone-siren-overlay" aria-hidden="true"></div>
+
+              <!-- Top Phone HUD -->
+              <div class="phone-top-hud">
+                <button type="button" class="phone-stage-toggle" id="phoneStageToggle" data-look="f05" title="Switch Stage">
+                  <span class="phone-stage-dot" aria-hidden="true"></span>
+                  <span id="phoneStageToggleText">01 · Bed Anchor</span>
+                  <span aria-hidden="true">⇄</span>
+                </button>
+                <button type="button" class="phone-sound-btn" id="phoneSoundBtn" aria-pressed="false" aria-label="Toggle voice sound">
+                  🔇
+                </button>
+              </div>
+
+              <!-- Deadpan Speech Bubble -->
+              <div class="phone-bubble" id="phoneBubble" aria-live="polite">
+                <div class="phone-bubble-inner" id="phoneBubbleText">Seriously?! Now?! 😤</div>
+              </div>
+
+              <!-- Live Street Chase Metrics -->
+              <div class="phone-run-hud" id="phoneRunHud">
+                <div class="phone-metric">
+                  <div class="phone-metric-val" id="phoneRunKm">0.12</div>
+                  <div class="phone-metric-lbl">KM</div>
+                </div>
+                <div class="phone-metric">
+                  <div class="phone-metric-val" id="phoneRunPace">6'42"</div>
+                  <div class="phone-metric-lbl">PACE</div>
+                </div>
+                <div class="phone-metric">
+                  <div class="phone-metric-val" id="phoneRunTime">00:00</div>
+                  <div class="phone-metric-lbl">TIME</div>
+                </div>
+              </div>
+
+              <!-- Bottom Interactive Controls -->
+              <div class="phone-bottom-hud">
+                <div class="phone-status-line" id="phoneStatusLine">ベッドで爆睡中 · タップしてつつく</div>
+                <div class="phone-action-row">
+                  <button type="button" class="phone-btn phone-btn-poke" id="phonePokeBtn">
+                    <span>👆</span>
+                    <span>つつく</span>
+                  </button>
+                  <button type="button" class="phone-btn phone-btn-siren" id="phoneSirenBtn">
+                    <span>🚨</span>
+                    <span id="phoneSirenBtnText">サイレン開始</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone-hints">
+            <span class="phone-hint-chip">👆 ベッドをタップして揺らして起こす</span>
+            <span class="phone-hint-chip">🚨 本物のサイレン起床シーケンス</span>
+            <span class="phone-hint-chip">🔊 ミュート解除で本人の声を再生</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════════════ SOCIAL PROOF BAR -->
-  <div class="proof-bar">
-    <div class="proof-bar-inner">
-      <div class="proof-stat">
-        <span class="proof-num">1,203</span>
-        <span class="proof-lbl">アクティブランナー</span>
-      </div>
-      <div class="proof-divider"></div>
-      <div class="proof-stat">
-        <span class="proof-num">4,892</span>
-        <span class="proof-lbl">塗り替えたヘックス</span>
-      </div>
-      <div class="proof-divider"></div>
-      <div class="proof-stat">
-        <span class="proof-num">8</span>
-        <span class="proof-lbl">制覇した街</span>
-      </div>
-      <div class="proof-divider"></div>
-      <div class="proof-stat">
-        <span class="proof-num" data-season-name>Season 5</span>
-        <span class="proof-lbl proof-live"><span class="proof-dot"></span>現在ライブ中</span>
+  <!-- ═══════════════════════════════════════════════ CORE RULES STRIP -->
+  <div class="contrast-strip">
+    <div class="container">
+      <div class="contrast-grid">
+        <div class="contrast-card reveal">
+          <div class="contrast-icon contrast-icon--blue">+1</div>
+          <div>
+            <div class="contrast-title">1 km走れば1ステップ前進</div>
+            <div class="contrast-desc">1 km以上の認定ランで1 kmごとに生涯ステップ+1。端数メートルは次回へ自動繰り越し。</div>
+          </div>
+        </div>
+        <div class="contrast-card reveal">
+          <div class="contrast-icon contrast-icon--red">-1</div>
+          <div>
+            <div class="contrast-title">3日サボれば1ステップ後退</div>
+            <div class="contrast-desc">走らない日が3日続くと1ステップ減少。部屋が再び散らかりお腹も戻ってきます。</div>
+          </div>
+        </div>
+        <div class="contrast-card reveal">
+          <div class="contrast-icon contrast-icon--gold">1 km</div>
+          <div>
+            <div class="contrast-title">最初の1 kmの愚痴を乗り切れ</div>
+            <div class="contrast-desc">最初の1 kmはずっと帰ろうと文句を言います。1 kmを超えると観念して呼吸音だけに。</div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- ═════════════════════════════════════════════ ATHLETE FEATURE -->
-  <section class="section athlete-feature" id="athlete">
+  <!-- ═══════════════════════════════════════════════ 21-STAGE TRANSFORMATION SLIDER -->
+  <section class="section stages-section" id="stages">
     <div class="container">
-      <div class="athlete-hud">
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow">21段階のビジュアル変身 · 生涯300ボディステップ</div>
+        <h2 class="section-title">1 kmごとに部屋が片付く。<br /><span class="accent-gold">サボるたびに部屋が荒れる。</span></h2>
+        <p class="section-sub">
+          同じ男、同じヘアバンド、同じ寝室。スライダーを動かして、300 kmの走りがゴミだらけのベッドの錨を朝日の差す生ける彫像へ変える瞬間を体験してください。
+        </p>
+      </div>
 
-        <!-- HUD runner card: left -->
-        <div class="hud-card reveal-left">
-          <div class="hud-corners">
-            <span class="hud-corner tl"></span>
-            <span class="hud-corner tr"></span>
-            <span class="hud-corner bl"></span>
-            <span class="hud-corner br"></span>
-          </div>
-          <div class="hud-scan"></div>
-          <div class="hud-glint"></div>
-          <div class="hud-footstep" id="hudFootstep"></div>
-          <picture>
-            <source srcset="/assets/hero_runner_v3.webp" type="image/webp" />
-            <img src="/assets/hero_runner_v3.webp" alt="RunStrict athlete" class="hud-runner-img" loading="eager" />
-          </picture>
-          <!-- HUD overlays -->
-          <div class="hud-overlay-top">
-            <span class="hud-tag" id="hudSzn">SZN.05</span>
-            <span class="hud-dot"></span>
-            <span class="hud-tag">LIVE</span>
-            <span class="hud-tag hud-tag-pace" id="hudPace">5'28"/km</span>
-          </div>
-          <div class="hud-overlay-bottom">
-            <div class="hud-metric">
-              <span class="hud-metric-val">15.2</span>
-              <span class="hud-metric-unit">KM</span>
+      <div class="stages-shell reveal">
+        <!-- Left Real Photo Viewport -->
+        <div class="stage-viewport">
+          <img id="stagePhoto" class="stage-photo" src="/assets/man/stages/00.webp" alt="Bed Anchor (F05)" />
+          <div class="stage-viewport-overlay" aria-hidden="true"></div>
+
+          <div class="stage-viewport-top">
+            <div class="stage-code-pill" id="stageCodePill">STAGE 01 / 21 · F05</div>
+            <div class="stage-prop-float" title="Stage Hex Map Stamp">
+              <img id="stagePropFloatImg" src="/assets/man/props/prop_00.png" alt="Cola Can" />
             </div>
-            <div class="hud-bar-wrap">
-              <div class="hud-bar-label">HEX CAPTURE · 1:23:05</div>
-              <div class="hud-bar">
-                <div class="hud-bar-fill"></div>
-              </div>
+          </div>
+
+          <div class="stage-viewport-bottom">
+            <div class="stage-ring-wrap">
+              <svg class="stage-ring-svg" viewBox="0 0 52 52" aria-hidden="true">
+                <circle class="stage-ring-bg" cx="26" cy="26" r="22"></circle>
+                <circle class="stage-ring-fg" id="stageRingFg" cx="26" cy="26" r="22"></circle>
+              </svg>
+              <div class="stage-ring-num" id="stageRingNum">01</div>
             </div>
-            <div class="hud-metric">
-              <span class="hud-metric-val">+62</span>
-              <span class="hud-metric-unit">PTS</span>
+            <div>
+              <div class="stage-caption-name" id="stageCaptionName">Bed Anchor</div>
+              <div class="stage-caption-line" id="stageCaptionLine">Gravity has won. Do not disturb.</div>
             </div>
           </div>
         </div>
 
-        <!-- Copy: right -->
-        <div class="athlete-copy reveal-right">
-          <div class="hud-eyebrow">// あなたの街。あなたのルール。</div>
-          <h2 class="athlete-headline">一歩一歩が<br /><span class="title-gradient">宣言だ。</span></h2>
-          <p class="athlete-sub">RunStrictは毎日のランを領土戦に変える。街へ繰り出し、ヘックスを塗り替え、
-            The Voidがスコアボードを消し去る前に街を制そう。</p>
+        <!-- Right Controls & Telemetry Panel -->
+        <div class="stage-panel">
+          <div class="stage-band-row">
+            <span class="stage-band-tag" id="stageBandTag">THE COUCH ERA · STAGES 01–06</span>
+            <span class="stage-km-badge" id="stageKmBadge">0–14 km</span>
+          </div>
 
-          <div class="hud-stats-row">
-            <div class="hud-stat-box reveal-stagger" style="--delay: 0.1s">
-              <div class="hud-stat-num" data-count="40">0</div>
-              <div class="hud-stat-lbl">日 / シーズン</div>
+          <h3 class="stage-panel-name" id="stagePanelName">Bed Anchor</h3>
+          <p class="stage-panel-quote" id="stagePanelQuote">“Gravity has won. Do not disturb.”</p>
+
+          <div class="stage-slider-box">
+            <div class="stage-slider-labels">
+              <span>01 · Bed Anchor</span>
+              <span>11 · Jogging-ish</span>
+              <span>21 · Living Statue</span>
             </div>
-            <div class="hud-stat-box reveal-stagger" style="--delay: 0.2s">
-              <div class="hud-stat-num" data-count="175" data-suffix="m">0</div>
-              <div class="hud-stat-lbl">ヘックス辺長</div>
-            </div>
-            <div class="hud-stat-box reveal-stagger" style="--delay: 0.3s">
-              <div class="hud-stat-num" data-count="6">0</div>
-              <div class="hud-stat-lbl">ヘックスあたり最大ポイント</div>
+            <input
+              type="range"
+              id="stageSlider"
+              class="stage-range"
+              min="0"
+              max="20"
+              step="1"
+              value="0"
+              aria-label="Preview 21 transformation stages"
+            />
+          </div>
+
+          <div class="stage-milestones">
+            <button type="button" class="milestone-btn active" data-stage="0">01 · Bed Anchor</button>
+            <button type="button" class="milestone-btn" data-stage="5">06 · Couch Fossil</button>
+            <button type="button" class="milestone-btn" data-stage="10">11 · Jogging-ish</button>
+            <button type="button" class="milestone-btn" data-stage="15">16 · Legend</button>
+            <button type="button" class="milestone-btn" data-stage="20">21 · Living Statue</button>
+          </div>
+
+          <div class="stage-prop-card">
+            <img id="stagePropCardImg" src="/assets/man/props/prop_00.png" alt="Cola Can" />
+            <div>
+              <div class="stage-prop-eyebrow">この段階のヘックスマップスタンプ</div>
+              <div class="stage-prop-name" id="stagePropCardName">Cola Can</div>
+              <div class="stage-prop-note" id="stagePropCardNote">Messy bedroom: stacked pizza boxes, crushed soda cans, overflowing laundry.</div>
             </div>
           </div>
 
-          <a href="#download" class="btn btn-primary athlete-cta">
-            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
-              <path d="M13 2.05V13h3l-4 7-4-7h3V2.05c.66.09 1.34.18 2 .26V2.05z" opacity="0" />
-              <path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm-1 14.93V13H8l4-7 4 7h-3v3.93c-.66-.04-1.34-.04-2 0z" />
-            </svg>
-            シーズンに参加
-          </a>
+          <div class="stage-actions-row">
+            <button type="button" class="btn-timelapse" id="timelapseBtn">▶ 300 kmタイムラプスを見る</button>
+          </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════════════ APP SHOWCASE -->
-  <section class="section showcase" id="showcase">
+  <!-- ═══════════════════════════════════════════════ HOW A RUN FEELS + HEX STAMPS -->
+  <section class="section how-section" id="how-it-works">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-badge" data-num="01">実際のゲーム映像</div>
-        <h2>動いているところを見よ。</h2>
-        <p>本物のプレイ映像。本物のヘックス。本物のランナー。本物の戦い。</p>
-      </div>
-
-      <!-- Phone video + screenshot carousel -->
-      <div class="showcase-layout reveal">
-
-        <!-- Central phone with looping video -->
-        <div class="phone-main">
-          <div class="phone-frame">
-            <div class="phone-notch"></div>
-            <div class="phone-screen">
-              <video autoplay loop muted playsinline class="phone-video">
-                <source src="/assets/running.mp4" type="video/mp4" />
-              </video>
-            </div>
-            <div class="phone-home-bar"></div>
-          </div>
-          <div class="phone-label">ライブラン</div>
-        </div>
-
-        <!-- Side screenshots -->
-        <div class="phone-gallery">
-          <div class="phone-thumb" onclick="highlightScreen('territory')">
-            <picture>
-              <source srcset="/assets/territory_SS.webp" type="image/webp" />
-              <img src="/assets/territory_SS.jpg" alt="Territory map — Cupertino H3 hexes" loading="lazy" />
-            </picture>
-            <div class="phone-thumb-label">🗺️ Territory</div>
-          </div>
-          <div class="phone-thumb" onclick="highlightScreen('leaderboard')">
-            <picture>
-              <source srcset="/assets/leader_SS.webp" type="image/webp" />
-              <img src="/assets/leader_SS.jpg" alt="Season leaderboard" loading="lazy" />
-            </picture>
-            <div class="phone-thumb-label">🏆 Leaderboard</div>
-          </div>
-          <div class="phone-thumb" onclick="highlightScreen('stats')">
-            <picture>
-              <source srcset="/assets/stats_SS.webp" type="image/webp" />
-              <img src="/assets/stats_SS.jpg" alt="Runner stats screen" loading="lazy" />
-            </picture>
-            <div class="phone-thumb-label">📊 Stats</div>
-          </div>
-          <div class="phone-thumb" onclick="highlightScreen('run')">
-            <picture>
-              <source srcset="/assets/run_SS.webp" type="image/webp" />
-              <img src="/assets/run_SS.jpg" alt="Live run HUD — pace, time and distance over the hex map" loading="lazy" />
-            </picture>
-            <div class="phone-thumb-label">🏃 Live HUD</div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ═══════════════════════════════════════════════ HOW IT WORKS -->
-  <section class="section how-it-works" id="how-it-works">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="02">ゲーム</div>
-        <h2>ルールはシンプル。戦いは果てしない。</h2>
-        <p>どのランも戦い。どの一歩も占有の主張。</p>
+        <div class="eyebrow">ランのリアルな流れ</div>
+        <h2 class="section-title">薄っぺらい応援はなし。<br /><span class="accent-siren">サイレン、愚痴、そして本物のペース。</span></h2>
+        <p class="section-sub">
+          他のアプリは靴紐を結ぶ前から褒めてきます。RunStrictは赤と青の回転灯で寝ている男を叩き起こし、走った距離だけで結果を示します。
+        </p>
       </div>
 
       <div class="steps-grid">
-        <div class="step-card reveal-step" style="--delay: 0s">
-          <div class="step-number">01</div>
-          <div class="step-icon">&#x1F3C3;</div>
-          <h3>靴を履いて走れ</h3>
-          <p>RunStrictを開いて街へ繰り出そう。GPSがすべての一歩をリアルタイムで記録。12 min/kmより速いペースを保って
-            ヘックスキャプチャーを起動しよう。</p>
-          <div class="step-progress">
-            <div class="step-progress-fill"></div>
-          </div>
+        <div class="step-card reveal">
+          <div class="step-num">01 / 叩き起こす</div>
+          <h3>サイレンが光る寝室</h3>
+          <p>ランタブを開くとベッドで爆睡中。スライドして開始すると赤の「Run」・青の「Strict」の光が壁を照らし、飛び起きてカメラに叫びます。</p>
+          <div class="step-quote">「マジかよ！？今！？分かった、行くよ！」</div>
         </div>
-        <div class="step-card reveal-step" style="--delay: 0.12s">
-          <div class="step-number">02</div>
-          <div class="step-icon">&#x2B21;</div>
-          <h3>ヘックスを塗り替えろ</h3>
-          <p>走り抜けた約175mの六角形タイルは、すべてチームの色に塗り替わる。最後に走ったランナーが勝つ。スピードがものを言う。
-            継続が効いてくる。</p>
-          <div class="step-progress">
-            <div class="step-progress-fill"></div>
-          </div>
+
+        <div class="step-card reveal">
+          <div class="step-num">02 / 最初の1 km</div>
+          <h3>容赦ないボヤきボイス</h3>
+          <p>飛び出して最初の1 kmはずっと「帰ろう」と耳元でボヤきます。1 kmを走り切れば観念して静かに呼吸します。</p>
+          <div class="step-quote">「分かった…分かった。呼吸に集中しよう。」</div>
         </div>
-        <div class="step-card reveal-step" style="--delay: 0.24s">
-          <div class="step-number">03</div>
-          <div class="step-icon">&#x1F5FA;&#xFE0F;</div>
-          <h3>マップを支配しろ</h3>
-          <p>ヘックスは州、国、リージョン、大陸へと積み上がる。地図を引くと、各リージョンを制する州の名前が表示され —
-            各大陸を制する国の旗が掲げられる。</p>
-          <div class="step-progress">
-            <div class="step-progress-fill"></div>
-          </div>
+
+        <div class="step-card reveal">
+          <div class="step-num">03 / 路上チェイス</div>
+          <h3>ピッチ連動の3人称ストリート映像</h3>
+          <p>あなたの実際のピッチとペースに合わせてストリート動画の速度が変化し、歩くと観光モードに。11言語の音声コーチが重ならず距離・ペース・心拍を案内します。</p>
+          <div class="step-quote">ピッチ連動動画 · 11言語コーチ</div>
         </div>
-        <div class="step-card reveal-step" style="--delay: 0.36s">
-          <div class="step-number">04</div>
-          <div class="step-icon">&#x26A1;</div>
-          <h3>配分で稼ぐ</h3>
-          <p>通過するヘックスはすべて、新しい土地か、味方の土地か、敵の土地。チームごとの10ポイント配分がそれぞれの価値を決める —
-            FLAMEは敵ヘックスに、WAVEは味方ヘックスに、CHAOSは誰も踏んでいない土地に賭ける。</p>
-          <div class="step-progress">
-            <div class="step-progress-fill"></div>
-          </div>
+
+        <div class="step-card reveal">
+          <div class="step-num">04 / 街にスタンプ</div>
+          <h3>21段階3Dヘックスマップスタンプ</h3>
+          <p>走り抜けた約175 mのH3ヘックスに現在段階の3Dアイテムを刻印。ルートにはちびランナーが走り、ズームアウトすると地域トップが表示されます。</p>
+          <div class="step-quote">コーラ缶 → ウォーターボトル → 月桂冠トロフィー</div>
         </div>
       </div>
 
-      <div class="void-banner reveal">
-        <!-- Reticle backdrop (matches screenshot 08) -->
-        <svg class="void-reticle" viewBox="0 0 520 520" aria-hidden="true">
-          <circle class="ret-outer" cx="260" cy="260" r="240" />
-          <circle cx="260" cy="260" r="180" />
-          <circle cx="260" cy="260" r="120" />
-          <circle cx="260" cy="260" r="60" stroke-dasharray="2 4" />
-          <line class="ret-cross" x1="20"  y1="260" x2="500" y2="260" />
-          <line class="ret-cross" x1="260" y1="20"  x2="260" y2="500" />
-          <line x1="260" y1="240" x2="260" y2="280" />
-          <line x1="240" y1="260" x2="280" y2="260" />
-        </svg>
-        <div class="void-text">
-          <span class="void-label">D-DAY</span>
-          <h3>THE VOID</h3>
-          <p>40日間のシーズンが終わると、ポイント、順位、チーム選択はすべて消える。地図は消えない。土地は最後に走った者を
-            覚えている — だから、どのシーズンも空っぽの土地からは始まらない。</p>
-        </div>
-        <div class="void-countdown">
-          <div class="countdown-item"><span id="countDays" class="count-num">—</span><span
-              class="count-label">日</span></div>
-          <div class="countdown-item"><span id="countHours" class="count-num">—</span><span
-              class="count-label">時間</span></div>
-          <div class="countdown-item"><span id="countMins" class="count-num">—</span><span
-              class="count-label">分</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════ TEAMS -->
-  <section class="section teams" id="teams">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="03">陣営を選べ</div>
-        <h2>3つのチーム。1つの街。</h2>
-        <p>どのチームも同じ10ポイントを3種類の土地に配分する。自分の走り方に合う配分を選ぼう。</p>
-      </div>
-
-      <div class="teams-grid">
-        <!-- RED -->
-        <div class="team-card team-red reveal-tilt" style="--delay: 0s" data-tilt>
-          <div class="team-glow"></div>
-          <div class="team-shine"></div>
-          <div class="team-emblem"><img src="/assets/flame.webp" alt="FLAME" class="team-icon" /></div>
-          <div class="team-name">FLAME</div>
-          <div class="team-color-tag">Redチーム &middot; 攻撃</div>
-          <p class="team-desc">
-            土地を奪うために生まれたチーム。FLAMEランナーにとって敵ヘックスは6ポイント — ゲーム内で最大の単発スコア。
-            自分たちの街はほとんど稼げないから、敵陣へ押し込み続けよう。
-          </p>
-          <div class="team-split" aria-label="FLAME scoring split: new ground 3, your hexes 1, enemy hexes 6">
-            <div class="split-strip" aria-hidden="true">
-              <span class="split-group split-new"><i></i><i></i><i></i></span>
-              <span class="split-group split-own"><i></i></span>
-              <span class="split-group split-foe"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <!-- 3D Hex Map Stamp Progression Rail -->
+      <div class="props-showcase reveal">
+        <div class="props-showcase-head">
+          <div class="props-showcase-title">
+            <img src="/assets/man/props/path_runner_icon.png" alt="RunStrict chibi path runner" class="chibi-badge" loading="lazy" />
+            <div>
+              <h3>体が変わるほど地図のスタンプも豪華に</h3>
+              <p>最初はジャンクフードを街にばら撒きますが、鍛えるほどシューズやダンベル、黄金トロフィーへ進化します。</p>
             </div>
-            <dl class="split-ledger">
-              <div class="split-row split-row-new"><dt><span class="split-key"></span>新しい土地</dt><dd>3</dd></div>
-              <div class="split-row split-row-own"><dt><span class="split-key"></span>味方ヘックス</dt><dd>1</dd></div>
-              <div class="split-row split-row-foe is-doctrine"><dt><span class="split-key"></span>敵ヘックス</dt><dd>6</dd></div>
-            </dl>
           </div>
         </div>
 
-        <!-- BLUE -->
-        <div class="team-card team-blue reveal-tilt" style="--delay: 0.15s" data-tilt>
-          <div class="team-glow"></div>
-          <div class="team-shine"></div>
-          <div class="team-emblem"><img src="/assets/wave.webp" alt="WAVE" class="team-icon" /></div>
-          <div class="team-name">WAVE</div>
-          <div class="team-color-tag">Blueチーム &middot; 防衛</div>
-          <p class="team-desc">
-            土地を守るために生まれたチーム。すでにチームが持つヘックスを走り直すと6ポイント — ヘックスごとに1日1回 —
-            だからWAVEは、毎日同じ街に、みんなで顔を出すことで勝つ。
-          </p>
-          <div class="team-split" aria-label="WAVE scoring split: new ground 3, your hexes 6, enemy hexes 1">
-            <div class="split-strip" aria-hidden="true">
-              <span class="split-group split-new"><i></i><i></i><i></i></span>
-              <span class="split-group split-own"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="split-group split-foe"><i></i></span>
-            </div>
-            <dl class="split-ledger">
-              <div class="split-row split-row-new"><dt><span class="split-key"></span>新しい土地</dt><dd>3</dd></div>
-              <div class="split-row split-row-own is-doctrine"><dt><span class="split-key"></span>味方ヘックス</dt><dd>6</dd></div>
-              <div class="split-row split-row-foe"><dt><span class="split-key"></span>敵ヘックス</dt><dd>1</dd></div>
-            </dl>
+        <div class="props-rail">
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_00.png" alt="Cola Can" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 01</div>
+            <div class="prop-hex-label">Cola Can</div>
           </div>
-        </div>
-
-        <!-- PURPLE -->
-        <div class="team-card team-purple reveal-tilt" style="--delay: 0.3s" data-tilt>
-          <div class="team-glow"></div>
-          <div class="team-shine"></div>
-          <div class="team-emblem"><img src="/assets/chaos.webp" alt="CHAOS" class="team-icon" /></div>
-          <div class="team-name">CHAOS</div>
-          <div class="team-color-tag">Purpleチーム &middot; 探索</div>
-          <p class="team-desc">
-            誰も走ったことのない場所へ行くために生まれたチーム。一度も踏まれていないヘックスはCHAOSにとって6ポイント。
-            地図はシーズンを越えて記憶されるから、手つかずの土地は希少になる一方 — そして価値も上がる。
-          </p>
-          <div class="team-split" aria-label="CHAOS scoring split: new ground 6, your hexes 2, enemy hexes 2">
-            <div class="split-strip" aria-hidden="true">
-              <span class="split-group split-new"><i></i><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="split-group split-own"><i></i><i></i></span>
-              <span class="split-group split-foe"><i></i><i></i></span>
-            </div>
-            <dl class="split-ledger">
-              <div class="split-row split-row-new is-doctrine"><dt><span class="split-key"></span>新しい土地</dt><dd>6</dd></div>
-              <div class="split-row split-row-own"><dt><span class="split-key"></span>味方ヘックス</dt><dd>2</dd></div>
-              <div class="split-row split-row-foe"><dt><span class="split-key"></span>敵ヘックス</dt><dd>2</dd></div>
-            </dl>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_02.png" alt="Pepperoni Pizza" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 03</div>
+            <div class="prop-hex-label">Pepperoni Pizza</div>
           </div>
-        </div>
-      </div>
-
-      <!-- Shared rules — same for all three teams -->
-      <ul class="team-rules reveal" aria-label="Rules shared by all teams">
-        <li>
-          <strong>選ぶのはシーズンに一度。</strong>
-          <span>登録時にFLAME、WAVE、CHAOSから選ぶ。チームはThe Voidまで固定。</span>
-        </li>
-        <li>
-          <strong>味方ヘックスは1日1回。</strong>
-          <span>チームがすでに持つ土地を走り直しても、スコアはヘックスごとに1日1回だけ。新しい土地と敵ヘックスは毎回スコアになる。</span>
-        </li>
-        <li>
-          <strong>新しい＝誰も走っていない。</strong>
-          <span>地図はシーズンをまたいで引き継がれるため、ヘックスは史上最初のランナーが通過するまでしか「新しい土地」にならない。</span>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════ SEASON STATS -->
-  <section class="section season-stats" id="season">
-    <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="04">SEASON 5 — DAY 7</div>
-        <h2>戦いは今、起きている。</h2>
-        <p>リアルタイムの領土支配。どのランも意味がある。</p>
-      </div>
-
-      <div class="stats-grid reveal">
-        <div class="stat-card">
-          <div class="stat-icon">📅</div>
-          <div class="stat-big" id="daysLeft">—</div>
-          <div class="stat-desc">The Voidまでの日数</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon">⬡</div>
-          <div class="stat-big">4,892</div>
-          <div class="stat-desc">今シーズン塗り替えたヘックス</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon">🏃</div>
-          <div class="stat-big">1,203</div>
-          <div class="stat-desc">アクティブランナー</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-icon">🌍</div>
-          <div class="stat-big">8</div>
-          <div class="stat-desc">制覇した街</div>
-        </div>
-      </div>
-
-      <!-- Season timeline -->
-      <div class="season-timeline reveal">
-        <div class="timeline-header">
-          <span>シーズンの進捗</span>
-          <span class="timeline-dates">Jun 11, 2026 → Jul 20, 2026</span>
-        </div>
-        <div class="timeline-bar">
-          <div class="timeline-fill" id="timelineFill"></div>
-          <div class="timeline-marker" id="timelineMarker"></div>
-        </div>
-        <div class="timeline-labels">
-          <span data-season-day>Day 1</span>
-          <span>The Void →</span>
-        </div>
-      </div>
-
-      <!-- Deployment tiers — global scale readout (matches screenshot 03) -->
-      <div class="deployment-tiers reveal" aria-label="Global deployment tiers">
-        <div class="dt-header">
-          <span class="dt-tag">グローバル展開</span>
-          <span id="dtSeason">S05 · LIVE</span>
-        </div>
-        <div class="dt-grid">
-          <div class="dt-cell">
-            <span class="dt-tier"><span class="dt-arrow">↳</span>Tier 01 · Continent</span>
-            <span class="dt-num">171</span>
-            <span class="dt-label">展開国数</span>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_05.png" alt="Cheeseburger" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 06</div>
+            <div class="prop-hex-label">Cheeseburger</div>
           </div>
-          <div class="dt-cell">
-            <span class="dt-tier"><span class="dt-arrow">↳</span>Tier 02 · Province</span>
-            <span class="dt-num">8</span>
-            <span class="dt-label">今シーズンライブ中の街</span>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_10.png" alt="Water Bottle" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 11</div>
+            <div class="prop-hex-label">Water Bottle</div>
           </div>
-          <div class="dt-cell">
-            <span class="dt-tier"><span class="dt-arrow">↳</span>Tier 03 · Hex</span>
-            <span class="dt-num">4,892</span>
-            <span class="dt-label">今シーズン塗り替えたヘックス</span>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_15.png" alt="Running Shoe" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 16</div>
+            <div class="prop-hex-label">Running Shoe</div>
+          </div>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_18.png" alt="Hex Dumbbell" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 19</div>
+            <div class="prop-hex-label">Hex Dumbbell</div>
+          </div>
+          <div class="prop-hex-tile">
+            <img src="/assets/man/props/prop_20.png" alt="Laurel Trophy" loading="lazy" />
+            <div class="prop-hex-stage">STAGE 21</div>
+            <div class="prop-hex-label">Laurel Trophy</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════════════ FEATURES -->
-  <section class="section features">
+  <!-- ═══════════════════════════════════════════════ STUDIO FULL-BODY LINEUP & VS -->
+  <section class="section lineup-section" id="lineup">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="05">ランナーのために作られた</div>
-        <h2>すべての機能が、その存在に値する。</h2>
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow">40日間シーズンランキング · TOP 100スタジオ lineup</div>
+        <h2 class="section-title">退屈な数字表は終わり。<br /><span class="accent-gold">体つきで並べろ。</span></h2>
+        <p class="section-sub">
+          40日シーズンの上位100人が現在のリアルな体型そのままにスタジオに整列。下のランナーをクリックして1対1のVS比較を体験してください。
+        </p>
       </div>
 
-      <div class="features-grid">
-        <div class="feature-item reveal" style="--delay: 0s">
-          <div class="feature-icon">📡</div>
-          <h4>GPSチート対策</h4>
-          <p>25 km/h上限。加速度センサーによる検証。GPS精度≤50m。なりすまし不可。本物のランだけ。</p>
+      <!-- Studio Lineup Floor -->
+      <div class="studio-stage reveal">
+        <div class="studio-topbar">
+          <div class="studio-topbar-left">
+            <div class="studio-trophy" aria-hidden="true">🏆</div>
+            <div>
+              <div class="studio-topbar-title">シーズンkm 全身スタジオラインナップ</div>
+              <div class="studio-topbar-sub">ライバルをタップしてVS対決 · 自分の体型は上の21段階スライダーと連動します</div>
+            </div>
+          </div>
+          <div class="studio-chips">
+            <span class="studio-chip">🏆 284.6 km</span>
+            <span class="studio-chip">👥 TOP 100</span>
+            <span class="studio-chip">🌙 毎晩GMT+2更新</span>
+          </div>
         </div>
-        <div class="feature-item reveal" style="--delay: 0.1s">
-          <div class="feature-icon">🔋</div>
-          <h4>バッテリー最適化</h4>
-          <p>0.5 HzのGPSポーリング。WebSocketによる消耗なし。データ同期は起動・再開・ラン完了時のみ。</p>
+
+        <div class="lineup-strip" id="lineupStrip" role="list" aria-label="Season ranking full-body lineup"></div>
+      </div>
+
+      <!-- Head-to-Head VS Arena + Live 40-Day Season Card -->
+      <div class="vs-and-season reveal">
+        <div class="vs-card">
+          <div class="vs-arena">
+            <div class="vs-side">
+              <div class="vs-side-top">
+                <span class="vs-tag vs-tag--me" id="vsMeTag">#42</span>
+                <img class="vs-prop-img" id="vsMeProp" src="/assets/man/props/prop_00.png" alt="" />
+              </div>
+              <img class="vs-cutout" id="vsMeCutout" src="/assets/man/cutouts/00.webp" alt="Your character" />
+              <div class="vs-name" id="vsMeName">YOU</div>
+              <div class="vs-stage" id="vsMeStage">Bed Anchor · 14.0 km</div>
+            </div>
+
+            <div class="vs-medallion" aria-hidden="true">VS</div>
+
+            <div class="vs-side">
+              <div class="vs-side-top">
+                <span class="vs-tag vs-tag--rival" id="vsRivalTag">#1</span>
+                <img class="vs-prop-img" id="vsRivalProp" src="/assets/man/props/prop_20.png" alt="" />
+              </div>
+              <img class="vs-cutout" id="vsRivalCutout" src="/assets/man/cutouts/20.webp" alt="Rival character" />
+              <div class="vs-name" id="vsRivalName">🇰🇷 Minjun</div>
+              <div class="vs-stage" id="vsRivalStage">Living Statue · 284.6 km</div>
+            </div>
+          </div>
+
+          <div class="vs-metrics">
+            <div class="vs-metric-box">
+              <div class="vs-metric-k">シーズン距離差</div>
+              <div class="vs-metric-v" id="vsKmGap">-270.6 km behind</div>
+            </div>
+            <div class="vs-metric-box">
+              <div class="vs-metric-k">ステージ差</div>
+              <div class="vs-metric-v" id="vsStageGap">-20 stages</div>
+            </div>
+            <div class="vs-metric-box">
+              <div class="vs-metric-k">判定</div>
+              <div class="vs-metric-v" id="vsVerdict">Lace up. Your guy is getting nervous.</div>
+            </div>
+          </div>
         </div>
-        <div class="feature-item reveal" style="--delay: 0.2s">
-          <div class="feature-icon">📊</div>
-          <h4>ペース一貫性スコア</h4>
-          <p>CVベースの安定性スコアが安定したランナーを評価。緑≥80。黄≥50。赤は乱れの証。</p>
-        </div>
-        <div class="feature-item reveal" style="--delay: 0.3s">
-          <div class="feature-icon">🏅</div>
-          <h4>階層型リーダーボード</h4>
-          <p>州、地区、ゾーンの範囲。あなたの順位には意味がある — そして40日ごとにリセットされる。</p>
-        </div>
-        <div class="feature-item reveal" style="--delay: 0.4s">
-          <div class="feature-icon">🔒</div>
-          <h4>プライバシー第一</h4>
-          <p>ヘックスデータにランナーIDは保存されない。誰がどこを持つかは、チームの色、州の名前、国旗だけで示される —
-            個人単位では決して表示されない。</p>
-        </div>
-        <div class="feature-item reveal" style="--delay: 0.5s">
-          <div class="feature-icon">🗺️</div>
-          <h4>H3ヘックスグリッド</h4>
-          <p>解像度9のUber H3 — 約175mの六角形が州、国、リージョン、大陸へと積み上がる。
-            ひとつのグリッドで、地球まるごと。</p>
+
+        <div class="season-card">
+          <div>
+            <div class="season-card-badge">
+              <span class="siren-dot" aria-hidden="true"></span>
+              <span>40日間シーズン · <span id="seasonNumLabel">S09</span></span>
+            </div>
+          </div>
+
+          <div class="season-countdown-grid">
+            <div class="season-unit">
+              <span class="season-num" id="countDays">--</span>
+              <span class="season-lbl">日</span>
+            </div>
+            <div class="season-unit">
+              <span class="season-num" id="countHours">--</span>
+              <span class="season-lbl">時間</span>
+            </div>
+            <div class="season-unit">
+              <span class="season-num" id="countMins">--</span>
+              <span class="season-lbl">分</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="season-bar"><div class="season-bar-fill" id="seasonBarFill"></div></div>
+            <p class="season-note">
+              シーズン距離とTOP 100は40日ごとにGMT+2の深夜0時にリセットされます。生涯ボディの変身は決してリセットされません。
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════════════ TESTIMONIALS -->
-  <section class="section testimonials" id="testimonials">
+  <!-- ═══════════════════════════════════════════════ SERIOUS RUNNING ENGINE -->
+  <section class="section features-section" id="features">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="06">ランナーの声</div>
-        <h2>本物のラン。本物の没入。</h2>
-        <p>Season 1から走り続けるベータランナーたちより。</p>
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow">本気のランナー向け設計</div>
+        <h2 class="section-title">見た目はユーモア。<br /><span class="accent-siren">中身はストイック。</span></h2>
+        <p class="section-sub">
+          怠け者キャラの裏側では、本格的な屋外ランニングを支える高速・省電力・ウォッチ対応エンジンが稼働しています。
+        </p>
       </div>
 
-      <div class="testimonials-grid">
-
-        <div class="testimonial-card reveal" style="--delay: 0s">
-          <div class="testimonial-quote">「同僚より先にオフィス近くの公園を奪うために、朝5時に起きるようになりました。
-            人生でこんなに続いたことはありません。RunStrictは最高の意味で私の脳を壊しました。」</div>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar testimonial-avatar--red">JK</div>
-            <div class="testimonial-meta">
-              <div class="testimonial-name">Jason K.</div>
-              <div class="testimonial-detail">FLAME · ソウル · Season 1ベテラン</div>
-            </div>
-            <div class="testimonial-team-badge team-badge--red"><img src="/assets/flame.webp" alt="FLAME"
-                class="badge-icon" /> FLAME</div>
-          </div>
+      <div class="bento-grid">
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">⌚</div>
+          <h3>Apple Watch &amp; Wear OS</h3>
+          <p>watchOS 10+とWear OS 3+のネイティブアプリで手首から即スタート。心拍・ペース・キャラの顔を表示し、スマホ接続が切れても記録を守ります。</p>
         </div>
 
-        <div class="testimonial-card reveal" style="--delay: 0.1s">
-          <div class="testimonial-quote">「いまや地区のみんなで毎晩ランを調整しています。一晩で40ヘックスを取り戻しました。
-            グループチャットは大盛り上がり。ここ数年で一番社交的になりました。」</div>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar testimonial-avatar--blue">ML</div>
-            <div class="testimonial-meta">
-              <div class="testimonial-name">Mia L.</div>
-              <div class="testimonial-detail">WAVE · サンフランシスコ · Season 1</div>
-            </div>
-            <div class="testimonial-team-badge team-badge--blue"><img src="/assets/wave.webp" alt="WAVE"
-                class="badge-icon" /> WAVE</div>
-          </div>
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">🎧</div>
+          <h3>音声コーチ &amp; ステップハプティクス</h3>
+          <p>11言語の距離・ペース・心拍ゾーン・ピッチ音声ガイドと振動メトロノームを搭載。キャラの愚痴と被らずスムーズに再生されます。</p>
         </div>
 
-        <div class="testimonial-card reveal" style="--delay: 0.2s">
-          <div class="testimonial-quote">“初日にCHAOSを選びました。手つかずの土地はうちには6ポイントなので、誰も走ったことのない道で
-            ルートを組みます。地図はシーズンを越えて記憶される — 最後に残った空白のヘックスを、街じゅうと
-            競って取りに行っています。”</div>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar testimonial-avatar--purple">AR</div>
-            <div class="testimonial-meta">
-              <div class="testimonial-name">Alex R.</div>
-              <div class="testimonial-detail">CHAOS · ニューヨーク · Season 1から</div>
-            </div>
-            <div class="testimonial-team-badge team-badge--purple"><img src="/assets/chaos.webp" alt="CHAOS"
-                class="badge-icon" /> CHAOS</div>
-          </div>
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">🛡️</div>
+          <h3>不正防止GPS検証</h3>
+          <p>時速25 km上限、加速度センサー検証、GPS精度フィルタ、1 km以上の認定ルールで変身とランキングの公正さを守ります。</p>
         </div>
 
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">🔋</div>
+          <h3>省バッテリー設計</h3>
+          <p>0.5 Hz GPS計測、ローカルSQLite履歴、GMT+2で1日1回同期、常時通信ゼロでロングランでも電池を消費しません。</p>
+        </div>
+
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">📱</div>
+          <h3>ホームウィジェット &amp; ライブアクティビティ</h3>
+          <p>ホーム画面やロック画面で週間距離・現在ステージ・サボり日数をひと目で確認。ピザ箱が増える前に気づけます。</p>
+        </div>
+
+        <div class="bento-card reveal">
+          <div class="bento-icon" aria-hidden="true">🔒</div>
+          <h3>プライバシー重視の地図 &amp; ゲストモード</h3>
+          <p>走行ルートや自宅住所は公開されません。いつでもゲストとして走れ、訪問者表示もワンタップでオフにできます。</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ═══════════════════════════════════════════════ FAQ -->
-  <section class="section faq" id="faq">
+  <section class="section faq-section" id="faq">
     <div class="container">
-      <div class="section-header reveal">
-        <div class="section-badge" data-num="07">よくある質問</div>
-        <h2>疑問はありますか？</h2>
-        <p>初めてのランの前に知っておきたいすべて。</p>
+      <div class="section-header section-header--center reveal">
+        <div class="eyebrow">よくある質問</div>
+        <h2 class="section-title">知っておきたいことすべて。</h2>
       </div>
 
-      <div class="faq-grid reveal">
-
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictとは？</span>
-            <span class="faq-chevron">+</span>
+      <div class="faq-list reveal">
+        <div class="faq-item open">
+          <button type="button" class="faq-q" aria-expanded="true">
+            <span>RunStrictは無料ですか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>RunStrictは、実際のランで街のリアルな地図上の六角形の領土タイルを奪う、位置情報ベースのGPSランニングゲームです。
-              チーム — FLAME、WAVE、CHAOS — を選び、ヘックスを塗り替え、40日間のシーズンがThe Voidでリセットされる前に
-              支配を争います。</p>
+            <p>はい、<a href="https://apps.apple.com/us/app/runstrict/id6760189457" target="_blank" rel="noopener noreferrer">App Store</a>および<a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" target="_blank" rel="noopener noreferrer">Google Play</a>で無料ダウンロードでき、Apple Watch・Wear OSアプリも含まれます。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>ヘックスキャプチャーはどう機能しますか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>21段階の変身はどのように進みますか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>GPSがルートをリアルタイムで記録します。実際に走り抜けた約175mの六角形タイルは、すべてあなたのチームの色に
-              塗り替わります。最後に走ったランナーがそのヘックスを保持します。12 min/kmより速いペースを保つと
-              キャプチャーモードが起動します。スプーフィングは不可 — 加速度センサーの検証がチーターを排除します。</p>
+            <p>1 km以上の認定屋外ランで1 kmごとに生涯ステップが+1増えます（端数は自動繰越）。300ステップ・21の実写動画段階を通じて、ベッドの錨から生ける彫像へ進化します。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictは無料でプレイできますか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>走るのをサボるとどうなりますか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>Yes — RunStrict is completely free. Available now on the <a href="https://apps.apple.com/us/app/runstrict/id6760189457">App Store</a> for iOS and <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict">Google Play</a> for Android.</p>
+            <p>1 km以上のランがない日がGMT+2で丸3日続くごとに1ステップ後退します。休み続けるとピザ箱や空き缶、お腹の肉が戻ってきます。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>The Voidとは？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>40日シーズンが終わると体もリセットされますか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>The Voidは40日ごとに訪れるシーズン終了リセットです。ポイント、順位、チーム選択はすべて消え、全員がチームを
-              選び直します。地図そのものはリセットされません — 土地は最後のランナーを覚えています — だから次のシーズンは
-              すでに争われた土地から始まり、本当に手つかずのヘックスはどんどん希少になっていきます。</p>
+            <p>いいえ。ボディの進化は生涯引き継がれます。40日ごとにリセットされるのはシーズン距離ランキングだけです。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>どのチームに参加すべきですか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>なぜ最初の1 kmで叫んだり文句を言うのですか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>どのチームも同じ10ポイントを3種類のヘックスに配分します。攻めるのが好きなら<strong>FLAME</strong> — 敵ヘックス6、
-              新しい土地3、味方1。守るのが好きなら<strong>WAVE</strong> — 味方ヘックス6（ヘックスごとに1日1回）、新しい土地3、
-              敵1。探索が好きなら<strong>CHAOS</strong> — 誰も走ったことのないヘックス6、それ以外は2。登録時に一度選ぶと、
-              The Voidまで固定されます。</p>
+            <p>走り出しが一番つらいからです。開始するとサイレンで飛び起き、1 kmまでは文句を言い続け、超えると静かな呼吸に変わります。音声ミュートもいつでも可能です。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>スコアはどう決まりますか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>ヘックスマップの3Dアイテムは何ですか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>通過するヘックスはすべて3種類のいずれかです：新しい土地（誰も走ったことがない）、味方ヘックス（すでにチームが
-              保持）、敵ヘックス。チームごとの表がポイントを決めます — 新しい土地 / 味方 / 敵の順に、FLAME 3 / 1 / 6、
-              WAVE 3 / 6 / 1、CHAOS 6 / 2 / 2。味方ヘックスはヘックスごとに1日1回、新しい土地と敵ヘックスは毎回スコアに
-              なります。倍率もバフもありません — この表がルールのすべてです。</p>
+            <p>約175 mのH3ヘックスを走ると現在ステージの3Dスタンプが残ります。コーラ缶やピザから始まり、ウォーターボトル、ランニングシューズ、ダンベル、黄金トロフィーへ進化します。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>チームは変更できますか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>対応しているスマートウォッチと連携サービスは？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>シーズン中はできません。登録時にFLAME、WAVE、CHAOSから選ぶと、The Voidまで固定されます。新しいシーズンごとに、
-              3チームから改めて自由に選べます。</p>
+            <p>iPhone (iOS 15+)、Android (10+)、Apple Watch (watchOS 10+)、Wear OS (3+・Galaxy Watch / Pixel Watch) に対応し、Apple HealthやHealth Connectとも連携します。</p>
           </div>
         </div>
 
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>リージョンや大陸は誰のものになりますか？</span>
-            <span class="faq-chevron">+</span>
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>走行ルートや自宅住所は他の人に見られますか？</span>
+            <span class="faq-plus" aria-hidden="true">+</span>
           </button>
           <div class="faq-a">
-            <p>ヘックスは州、国、リージョン、大陸へと積み上がり、毎日深夜0時（GMT+2）に確定します。ヘックスの保持者は常に
-              チームの色で示されます。リージョンまで引くと、そこで最も多くの土地を持つランナーたちのホーム州の名前が表示され、
-              大陸まで引くと、最も多く持つ国籍の旗が掲げられます。同数なら前日の保持者が維持されます。
-              個人単位で表示されるものは一切ありません。</p>
+            <p>いいえ。GPSルート線や正確な住所は公開されません。地図ヘックスには最新通過者のステージスタンプと表示名のみが表示され、ゲストモードも利用できます。</p>
           </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictはどの端末に対応していますか？</span>
-            <span class="faq-chevron">+</span>
-          </button>
-          <div class="faq-a">
-            <p>RunStrictはiOS 15+（iPhone）とAndroid 10+に対応しています。ヘックスキャプチャーにはGPS精度≤50mが必要です。
-              アプリはバッテリー最適化された0.5 HzのGPSポーリングを使うため、長いランでもバッテリーを消耗しません。</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictはStravaやNike Run Clubとどう違いますか？</span>
-            <span class="faq-chevron">+</span>
-          </button>
-          <div class="faq-a">
-            <p>StravaやNike Run Clubは個人のフィットネス記録 — 距離、ペース、心拍 — に特化しています。RunStrictはその上に
-              競争型の領土奪取ゲームの層を重ねます。すべてのランがチーム戦の領土戦における戦略的な一手となり、ヘックスを
-              塗り替え、チームの流儀でスコアを稼ぎ、階層別リーダーボードで競います。StravaとRiskの出会い、と思ってください。</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictはランナー版のPokemon GOのようなものですか？</span>
-            <span class="faq-chevron">+</span>
-          </button>
-          <div class="faq-a">
-            <p>RunStrictは位置情報ゲームという点は同じですが、ペース検証（12 min/km未満）付きの実際のランニングが必要です。
-              仮想の生き物はいません — 実際の運動によって、街の地図上の本物の領土タイルを奪います。加速度センサー検証を
-              含む不正対策により、本物のランだけがカウントされます。</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
-            <span>RunStrictはどこで利用できますか？</span>
-            <span class="faq-chevron">+</span>
-          </button>
-          <div class="faq-a">
-            <p>RunStrict works globally — the H3 hex grid covers every city on the planet. Territory capture works
-              anywhere with GPS coverage. Available worldwide on iOS via the <a href="https://apps.apple.com/us/app/runstrict/id6760189457">App Store</a> and Android via <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict">Google Play</a>.</p>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════════════ DOWNLOAD -->
-  <section class="section download" id="download">
+  <!-- ═══════════════════════════════════════════════ FINAL DOWNLOAD CTA -->
+  <section class="download-section" id="download">
     <div class="container">
-      <div class="download-card reveal-scale">
-        <div class="download-hex-decoration">⬡</div>
-        <div class="section-badge" data-num="08">シーズンに参加</div>
-        <h2>あなたの街が待っている。</h2>
-        <p>
-          40日ごとに新しいシーズンが始まる — すべてのポイントが奪い放題。<br />
-          The Voidはすべての人に訪れる。次のシーズンを出遅れて始めないために。
-        </p>
-        <div class="download-buttons">
-          <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="store-btn">
-            <div class="store-btn-icon">
-              <svg viewBox="0 0 24 24" fill="white" width="28" height="28">
-                <path
-                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
-              </svg>
-            </div>
-            <div class="store-btn-text">
-              <div class="store-sub">ダウンロード：</div>
-              <div class="store-name">App Store</div>
-            </div>
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="store-btn">
-            <div class="store-btn-icon">
-              <svg viewBox="0 0 24 24" fill="white" width="28" height="28">
-                <path
-                  d="M3.18 23.76c.35.2.74.24 1.12.14l12.9-7.43-2.79-2.79-11.23 10.08zm16.94-11.32l-2.93-1.69-3.13 3.13 3.13 3.13 2.96-1.71c.84-.48.84-1.38-.03-1.86zM2.08.28C1.76.6 1.58 1.1 1.58 1.77V22.2c0 .67.18 1.17.5 1.49l.08.07 11.43-11.43v-.27L2.15.21l-.07.07zm9.35 12.29L3.18.28l12.9 7.44-4.65 4.85z" />
-              </svg>
-            </div>
-            <div class="store-btn-text">
-              <div class="store-sub">入手：</div>
-              <div class="store-name">Google Play</div>
-            </div>
-          </a>
-        </div>
+      <div class="download-box reveal">
+        <img src="/assets/man/cutouts/00.webp" alt="" class="download-flank download-flank--left" aria-hidden="true" loading="lazy" />
+        <img src="/assets/man/cutouts/20.webp" alt="" class="download-flank download-flank--right" aria-hidden="true" loading="lazy" />
 
-        <!-- Wearables row: Apple Watch (live, NEW) + Wear OS (live, NEW) -->
-        <div class="wearables-row" aria-label="Wearable platforms">
-          <span class="wearables-divider" aria-hidden="true">さらに、手首でも</span>
-          <div class="wearables-buttons">
-            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="watch-btn watch-btn-live" aria-label="RunStrict on Apple Watch — new">
-              <span class="watch-badge watch-badge--new">NEW</span>
-              <div class="watch-btn-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
-                  <rect x="6" y="6" width="12" height="12" rx="3" />
-                  <path d="M8.5 6 9 3h6l.5 3" />
-                  <path d="M8.5 18 9 21h6l.5-3" />
-                  <path d="M12 10v2.5l1.5 1" />
-                </svg>
-              </div>
-              <div class="watch-btn-text">
-                <div class="watch-sub">対応開始</div>
-                <div class="watch-name">Apple Watch</div>
-              </div>
+        <div class="download-content">
+          <div class="eyebrow">IOS · ANDROID · ウォッチ無料</div>
+          <h2 class="section-title">もう寝かせておくな。</h2>
+          <p class="section-sub">
+            サイレンで起こせ。最初の1 kmの言い訳は無視しろ。300 kmがゴミ部屋を聖域に変える瞬間を目撃しよう。
+          </p>
+
+          <div class="download-btns">
+            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.07.08 2.15-.54 2.82-1.35z" />
+              </svg>
+              <span>App Storeでダウンロード</span>
             </a>
-            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="watch-btn watch-btn-live watch-btn-wear" aria-label="RunStrict on Wear OS — new">
-              <span class="watch-badge watch-badge--new">NEW</span>
-              <div class="watch-btn-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
-                  <rect x="6" y="6" width="12" height="12" rx="3" />
-                  <path d="M8.5 6 9 3h6l.5 3" />
-                  <path d="M8.5 18 9 21h6l.5-3" />
-                  <path d="M12 10v2.5l1.5 1" />
-                </svg>
-              </div>
-              <div class="watch-btn-text">
-                <div class="watch-sub">対応開始</div>
-                <div class="watch-name">Wear OS</div>
-              </div>
+            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5.31 0 .61.1.86.28l14.18 8.5c.72.43.95 1.37.52 2.09-.13.22-.31.4-.52.52l-14.18 8.5c-.72.43-1.66.2-2.09-.52-.18-.25-.27-.55-.27-.87z" />
+              </svg>
+              <span>Google Playで手に入れよう</span>
             </a>
           </div>
-        </div>
 
-        <div class="waitlist-form">
-          <p class="waitlist-label">まだお住まいの地域で利用できませんか？ウェイトリストに登録：</p>
-          <form action="https://formspree.io/f/mjgedwzg" method="POST" class="waitlist-input-row"
-            onsubmit="trackWaitlist(event)">
-            <input type="email" name="email" placeholder="your@email.com" required class="waitlist-email"
-              aria-label="Email address for waitlist" />
-            <button type="submit" class="waitlist-submit">ウェイトリストに登録</button>
-          </form>
-          <p class="waitlist-privacy">スパムなし。アプリがあなたの街でローンチしたら、メールを1通だけ。</p>
+          <div class="download-watches">
+            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" target="_blank" rel="noopener noreferrer">⌚ Apple Watchコンパニオン</a>
+            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" target="_blank" rel="noopener noreferrer">⌚ Wear OSコンパニオン</a>
+          </div>
         </div>
-        <p class="disclaimer">RunStrictは現在ベータ版です。地域ごとに順次アーリーアクセスを展開中。</p>
       </div>
     </div>
   </section>
-
-  </main>
 
   <!-- ═══════════════════════════════════════════════ FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-top">
-        <div class="footer-brand">
-          <div class="footer-logo">
-            <picture>
-              <source srcset="/assets/runner_logo_transparent.webp" type="image/webp" />
-              <img src="/assets/runner_logo_transparent.png" alt="RunStrict" class="logo-img footer-logo-img" />
-            </picture>
-          </div>
-          <p class="footer-sub">ランニングでつながる</p>
+        <div>
+          <picture>
+            <source srcset="/assets/runner_logo_transparent.webp" type="image/webp" />
+            <img src="/assets/runner_logo_transparent.png" alt="RunStrict" class="logo-img footer-logo-img" />
+          </picture>
+          <p class="footer-tagline">走るなと懇願する。それでも走れ。</p>
           <div class="footer-social">
             <a href="https://www.instagram.com/runstrict/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow RunStrict on Instagram">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
               </svg>
               <span>@runstrict</span>
             </a>
-            <a href="https://youtube.com/@user-ku4hf4ug9t?si=qCKjdTKs50LRMVSQ" target="_blank" rel="noopener noreferrer" class="social-link social-link--yt" aria-label="Subscribe to RunStrict on YouTube">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
-                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            <a href="https://youtube.com/@user-ku4hf4ug9t?si=qCKjdTKs50LRMVSQ" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Subscribe to RunStrict on YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
               </svg>
               <span>YouTube</span>
             </a>
           </div>
         </div>
+
         <div class="footer-links">
           <div class="footer-col">
-            <h5>ゲーム</h5>
+            <h5>メニュー</h5>
+            <a href="#stages">21段階変身</a>
             <a href="#how-it-works">仕組み</a>
-            <a href="#teams">チーム</a>
-            <a href="#season">Season Stats</a>
+            <a href="#lineup">全身ランキングVS</a>
+            <a href="#faq">よくある質問</a>
           </div>
           <div class="footer-col">
             <h5>ダウンロード</h5>
-            <a href="https://apps.apple.com/us/app/runstrict/id6760189457">App Store</a>
-            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict">Google Play</a>
-            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" class="footer-watch-link">Apple Watch <span class="coming-soon-tag coming-soon-tag--new">NEW</span></a>
-            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" class="footer-watch-link">Wear OS <span class="coming-soon-tag coming-soon-tag--new">NEW</span></a>
+            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" target="_blank" rel="noopener noreferrer">App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" target="_blank" rel="noopener noreferrer">Google Play</a>
+            <a href="https://apps.apple.com/us/app/runstrict/id6760189457" target="_blank" rel="noopener noreferrer">Apple Watch</a>
+            <a href="https://play.google.com/store/apps/details?id=com.neondialactic.runstrict" target="_blank" rel="noopener noreferrer">Wear OS</a>
           </div>
           <div class="footer-col">
-            <h5>法的事項</h5>
+            <h5>法的情報</h5>
             <a href="/privacy-policy.html">プライバシーポリシー</a>
             <a href="/terms-of-service.html">利用規約</a>
             <a href="/delete-account.html">アカウント削除</a>
@@ -1950,126 +1136,15 @@
           </div>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p>© 2026 RunStrict. All rights reserved.</p>
-        <p class="footer-quote">"Unity is not declared. It builds naturally through competition."</p>
+        <p>重力の勝ちだ。あなたが走らない限り。</p>
       </div>
     </div>
   </footer>
 
-  <!-- Section Indicators -->
-  <div class="section-indicators" id="sectionIndicators">
-    <div class="sec-indicator active" data-target="hero">
-      <span class="sec-indicator-label">HOME</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-    <div class="sec-indicator" data-target="athlete">
-      <span class="sec-indicator-label">GAME</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-    <div class="sec-indicator" data-target="how-it-works">
-      <span class="sec-indicator-label">HOW</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-    <div class="sec-indicator" data-target="teams">
-      <span class="sec-indicator-label">TEAMS</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-    <div class="sec-indicator" data-target="season">
-      <span class="sec-indicator-label">SEASON</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-    <div class="sec-indicator" data-target="download">
-      <span class="sec-indicator-label">JOIN</span>
-      <div class="sec-indicator-dot"></div>
-    </div>
-  </div>
-
-  <script src="/app.js"></script>
-  <script>
-    // ─── Season auto-calculation ─────────────────────────────────
-    // Reads the canonical auto-renewing season clock defined in app.js
-    // (window.RunStrictSeason). Seasons are 40 days and roll over forever
-    // with no manual edits. Updates the hero badge, tactical strip, progress
-    // bar, day labels, and season-stats badge.
-    (function() {
-      var SEASON_DAYS = 40;
-      var SEASON_NUMBER, dayNum, daysLeft, isVoid;
-      var S = (window.RunStrictSeason && window.RunStrictSeason()) || null;
-      if (S) {
-        SEASON_NUMBER = S.number; dayNum = S.dayNum; daysLeft = S.daysLeft; isVoid = false;
-      } else {
-        // Fallback if app.js hasn't loaded — anchor to Season 5, Jun 11 2026.
-        var SEASON_START = new Date('2026-06-11T00:00:00+02:00');
-        var dn = Math.floor((new Date() - SEASON_START) / 86400000) + 1;
-        if (dn < 1) dn = 1;
-        SEASON_NUMBER = 5; dayNum = Math.min(SEASON_DAYS, dn);
-        daysLeft = Math.max(0, SEASON_DAYS - dn); isVoid = false;
-      }
-
-      // Update hero badge
-      var badge = document.getElementById('heroBadge');
-      if (badge) {
-        if (isVoid) {
-          badge.innerHTML = '\uD83C\uDF0A The Void — Season ' + (SEASON_NUMBER + 1) + ' Coming';
-        } else {
-          badge.innerHTML = '\uD83C\uDFC3 Season ' + SEASON_NUMBER + ' — Day ' + dayNum;
-        }
-      }
-
-      // Update season progress bar if it exists
-      var progressFill = document.querySelector('.progress-fill');
-      if (progressFill) {
-        var pct = isVoid ? 100 : Math.min(100, Math.round((dayNum / SEASON_DAYS) * 100));
-        progressFill.style.width = pct + '%';
-      }
-
-      // Update "Day X" label in season stats if exists
-      var dayLabels = document.querySelectorAll('[data-season-day]');
-      dayLabels.forEach(function(el) {
-        el.textContent = isVoid ? 'The Void' : 'Day ' + dayNum;
-      });
-
-      // Update days remaining text if exists
-      var daysLeftEls = document.querySelectorAll('[data-days-left]');
-      daysLeftEls.forEach(function(el) {
-        el.textContent = isVoid ? 'Season ended' : daysLeft + ' days left';
-      });
-
-      // ─── Sync tactical strip + hero meta with season state ───
-      var pad = function(n) { return n < 10 ? '0' + n : '' + n; };
-      var seasonStr = 'S' + pad(SEASON_NUMBER);
-      var dayStr = pad(dayNum);
-      var voidStr = isVoid ? 'VOID' : 'T-' + Math.max(0, daysLeft);
-
-      var tsSeason = document.getElementById('tsSeason');
-      if (tsSeason) tsSeason.textContent = pad(SEASON_NUMBER);
-      document.querySelectorAll('[data-season-name]').forEach(function(el) {
-        el.textContent = el.textContent.replace(/\d+/, SEASON_NUMBER);
-      });
-      var hudSzn = document.getElementById('hudSzn');
-      if (hudSzn) hudSzn.textContent = 'SZN.' + pad(SEASON_NUMBER);
-      var dtSeason = document.getElementById('dtSeason');
-      if (dtSeason) dtSeason.textContent = seasonStr + (isVoid ? ' · VOID' : ' · LIVE');
-      var tsVoid = document.getElementById('tsVoid');
-      if (tsVoid) tsVoid.textContent = voidStr;
-
-      var hmSeason = document.getElementById('hmSeason');
-      if (hmSeason) hmSeason.textContent = seasonStr;
-      var hmDay = document.getElementById('hmDay');
-      if (hmDay) hmDay.textContent = isVoid ? '--' : dayStr;
-      var hmVoid = document.getElementById('hmVoid');
-      if (hmVoid) hmVoid.textContent = voidStr;
-
-      // Keep the section-stats badge in sync too
-      var seasonStatsBadge = document.querySelector('.section-badge[data-num="04"]');
-      if (seasonStatsBadge) {
-        seasonStatsBadge.textContent = isVoid
-          ? 'SEASON ' + SEASON_NUMBER + ' — THE VOID'
-          : 'SEASON ' + SEASON_NUMBER + ' — DAY ' + dayNum;
-      }
-    })();
-  </script>
+  <script src="/app.js" defer></script>
 </body>
 
 </html>

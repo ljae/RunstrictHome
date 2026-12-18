@@ -1,0 +1,161 @@
+{
+  "phone": {
+    "btnStart": "Avvio Sirena",
+    "btnStop": "Fine Corsa",
+    "statusSleep": "Dorme nel letto · Toccalo per svegliarlo",
+    "statusPoke": "Svegliato · Per niente felice",
+    "statusSiren": "Sirena attivata · Salta giù dal letto!",
+    "statusRun": "Corsa su strada · Sincronizzata al ritmo",
+    "statusHome": "Torna trascinandosi a letto...",
+    "shoutLine": "Va bene! VA BENE! Vado! 🚨",
+    "pokeLines": [
+      "Sul serio?! Adesso?! 😤",
+      "Altri 5 minuti... 😴",
+      "Il letto è ancora caldo. 🛌",
+      "Uscire è sopravvalutato. 🙄"
+    ],
+    "complaintLines": [
+      "Perché costringermi ora?! 😫",
+      "Odio correre. 😤",
+      "Torniamo indietro. 🛌",
+      "Okay. Okay. Respira... 😮‍💨"
+    ],
+    "lookF05": "01 · Ancora del letto",
+    "lookM05": "21 · Statua vivente"
+  },
+  "bands": {
+    "couch": "ERA DEL DIVANO · FASI 01–06",
+    "climb": "SCALATA CONTROVOGLIA · 07–15",
+    "sanctuary": "IL SANTUARIO · FASI 16–21"
+  },
+  "roomNotes": {
+    "couch": "Stanza nel caos: cartoni di pizza, lattine schiacciate e bucato ovunque.",
+    "climb": "Si fa ordine: sacchi via, poster raddrizzato e pavimento pulito.",
+    "sanctuary": "Santuario mattutino: manubri, panca, trofei d'oro e luce dell'alba."
+  },
+  "timelapse": {
+    "play": "▶ Guarda Timelapse 300 km",
+    "pause": "⏸ Pausa Timelapse"
+  },
+  "vs": {
+    "you": "TU",
+    "ahead": "+{km} km avanti",
+    "behind": "-{km} km dietro",
+    "tied": "Alla pari",
+    "stagesAhead": "+{n} fasi",
+    "stagesBehind": "-{n} fasi",
+    "sameStage": "Stessa fase",
+    "verdictWin": "Li hai superati in questa stagione.",
+    "verdictLose": "Allaccia le scarpe. Il tuo uomo si agita.",
+    "verdictTie": "Un altro km rompe il pareggio."
+  },
+  "stages": [
+    {
+      "name": "Ancora del letto",
+      "line": "La gravità ha vinto. Non disturbare."
+    },
+    {
+      "name": "Campione di gravità",
+      "line": "Tenere fermo il materasso è un lavoro a tempo pieno."
+    },
+    {
+      "name": "Calamita da materasso",
+      "line": "Alzarsi richiede una gru e un trattato."
+    },
+    {
+      "name": "Imperatore del cuscino",
+      "line": "Regna sul regno delle coperte da sdraiato."
+    },
+    {
+      "name": "Eroe orizzontale",
+      "line": "Stare in verticale è sopravvalutato."
+    },
+    {
+      "name": "Fossile del divano",
+      "line": "Il divano ti ha adottato, con dolcezza."
+    },
+    {
+      "name": "Burrito di coperta",
+      "line": "Arrotolato e senza voglia di srotolarsi."
+    },
+    {
+      "name": "Goblin degli snack",
+      "line": "Prima gli snack, le domande dopo."
+    },
+    {
+      "name": "Camminatore riluttante",
+      "line": "Cammina, ma sotto protesta."
+    },
+    {
+      "name": "Sbuffatore",
+      "line": "Sbuffa, ansima, ma va avanti."
+    },
+    {
+      "name": "Quasi-jogger",
+      "line": "Questo è jogging? Più o meno."
+    },
+    {
+      "name": "Macchina del sudore",
+      "line": "Il sudore è solo impegno che esce."
+    },
+    {
+      "name": "Minaccia dell’asfalto",
+      "line": "L’asfalto teme i tuoi passi."
+    },
+    {
+      "name": "Gremlin della palestra",
+      "line": "Piccolo, rumoroso e sollevatore."
+    },
+    {
+      "name": "Unità assoluta",
+      "line": "Niente da dimostrare. Ancora stanco."
+    },
+    {
+      "name": "Leggenda del divano",
+      "line": "Hai battuto il divano. Si è ritirato."
+    },
+    {
+      "name": "Passo di ferro",
+      "line": "Suona la sveglia e sei già pronto a correre."
+    },
+    {
+      "name": "Motore nelle gambe",
+      "line": "Le salite sembrano più piccole ogni settimana."
+    },
+    {
+      "name": "Cacciatore di trofei",
+      "line": "Lo scaffale sta finendo lo spazio."
+    },
+    {
+      "name": "Titano della strada",
+      "line": "Tutto il quartiere si sveglia al tuo passaggio."
+    },
+    {
+      "name": "Statua vivente",
+      "line": "Scolpito dai chilometri. Persino il divano ti saluta."
+    }
+  ],
+  "props": [
+    "Lattina di Cola",
+    "Pollo Fritto",
+    "Pizza Pepperoni",
+    "Patatine",
+    "Ciambella Rosa",
+    "Cheeseburger",
+    "Patatine Fritte",
+    "Noodles",
+    "Bubble Tea",
+    "Hot Dog",
+    "Borraccia",
+    "Asciugamano",
+    "Banana Fresca",
+    "Mela Croccante",
+    "Insalata Avocado",
+    "Scarpa Running",
+    "Cronometro",
+    "Shaker Proteine",
+    "Manubrio Hex",
+    "Kettlebell",
+    "Trofeo d'Alloro"
+  ]
+}

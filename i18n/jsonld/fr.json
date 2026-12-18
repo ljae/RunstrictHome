@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrict conçoit des jeux de course à pied GPS basés sur la localisation qui transforment les courses quotidiennes en guerre territoriale par équipes.",
+      "description": "Découvrez le personnage vidéo réel de RunStrict. Sautez vos sorties et sa chambre se remplit de boîtes à pizza pendant que son ventre grossit. Courez quand même et transformez-le sur 21 étapes d'Ancre de lit à Statue vivante. Gratuit sur iOS, Android, Apple Watch et Wear OS.",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrict est un jeu de course à pied GPS gratuit où vos pas capturent un territoire hexagonal. Choisissez votre équipe, retournez les hexagones, dominez votre ville.",
+      "inLanguage": "fr",
+      "description": "Une appli de running dont le personnage en vidéo réelle s'aggrave quand vous sautez des séances et se transforme à contrecœur sur 21 étapes quand vous courez.",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict, jeu de course à pied GPS",
-      "description": "Un jeu de course GPS gratuit et géolocalisé où les joueurs capturent des tuiles de territoire hexagonales en les traversant physiquement en courant. Choisis l'une des trois équipes — FLAME, WAVE ou CHAOS — à l'inscription de saison ; chacune répartit les mêmes 10 points entre hexagones neufs, alliés et ennemis, ton équipe est donc ta doctrine de score. Affronte les classements Zone, District et Province avant que la saison de 40 jours ne soit remise à zéro dans The Void. Utilise la grille hexagonale H3 d'Uber en résolution 9 (tuiles d'environ 175 m) ; les hexagones se regroupent en provinces, pays, régions et continents. Anti-triche vérifié par accéléromètre et contrôles de précision GPS.",
+      "inLanguage": "fr",
+      "description": "Découvrez le personnage vidéo réel de RunStrict. Sautez vos sorties et sa chambre se remplit de boîtes à pizza pendant que son ventre grossit. Courez quand même et transformez-le sur 21 étapes d'Ancre de lit à Statue vivante. Gratuit sur iOS, Android, Apple Watch et Wear OS.",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "Capture de territoire GPS sur grille hexagonale H3 (tuiles d'environ 175 m)",
-        "Trois équipes choisies en début de saison : FLAME (Rouge, attaque 3/1/6), WAVE (Bleu, défense 3/6/1), CHAOS (Violet, exploration 6/2/2) — points par hexagone neuf / allié / ennemi",
-        "Saisons compétitives de 40 jours : points, rangs et choix d'équipe remis à zéro dans The Void ; la carte des hexagones persiste d'une saison à l'autre",
-        "Échelle territoriale : hexagone → province → pays → région → continent, avec étiquettes de région et drapeaux de continent pour la province d'origine et la nationalité dominantes",
-        "Classements à plusieurs niveaux : Zone, District, Province",
-        "Anti-triche : vérification par accéléromètre, précision GPS ≤50 m, plafond de 25 km/h, capture uniquement sous 12 min/km",
-        "Sondage GPS à 0,5 Hz optimisé pour la batterie",
-        "Score de régularité d'allure (indicateur de stabilité basé sur le CV)",
-        "Confidentialité d'abord : aucun identifiant de coureur dans les données d'hexagone ; la possession n'est affichée que par couleur d'équipe, nom de province et drapeau",
-        "Applications compagnon Apple Watch (watchOS 10+) et Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) avec allure en direct et alertes de capture au poignet"
-      ],
-      "keywords": "jeu de course à pied GPS, jeu de course basé sur la localisation, application de course ludifiée, course à capture de territoire, jeu de territoire hexagonal, compétition de course en équipe, application de jeu de fitness, application de défi de course, application de course compétitive, jeu alternatif à Strava, jeu de course comme Pokemon GO, meilleur jeu de course 2026"
-    },
-    {
-      "@type": "HowTo",
-      "name": "Comment jouer à RunStrict — le jeu de course à pied GPS de capture de territoire",
-      "description": "Apprends à capturer des tuiles de territoire hexagonales en courant dans le jeu de course GPS RunStrict. Quatre étapes simples, du laçage des chaussures au score selon la répartition de ton équipe.",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Commencez à courir avec le suivi GPS",
-          "text": "Ouvre RunStrict et commence à courir. Le GPS suit ton parcours en temps réel. Garde une allure moyenne glissante sur 20 secondes sous 12 min/km pour activer le mode capture d'hexagones. L'anti-triche vérifie le mouvement physique via l'accéléromètre.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Retournez les tuiles de territoire hexagonales",
-          "text": "Chaque tuile hexagonale de ~175m (Uber H3 résolution 9) que vous traversez physiquement en courant passe à la couleur de votre équipe — FLAME (Rouge), WAVE (Bleu) ou CHAOS (Violet). Le dernier coureur à traverser un hexagone le contrôle.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Dominez la carte de la ville",
-          "text": "Les hexagones se regroupent en provinces, pays, régions et continents. Dézoome et la carte affiche le nom de la province d'origine des coureurs qui tiennent chaque région, et hisse le drapeau de la nationalité qui tient chaque continent. Grimpe dans les classements Zone, District et Province.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Marque selon la répartition",
-          "text": "Chaque hexagone que tu traverses est un terrain neuf (jamais couru par personne), un hexagone allié (déjà à ton équipe) ou un hexagone ennemi. Chaque équipe répartit les mêmes 10 points entre ces trois : FLAME paie 3 / 1 / 6 (attaque), WAVE 3 / 6 / 1 (défense), CHAOS 6 / 2 / 2 (exploration). Les hexagones alliés paient une fois par hexagone et par jour ; les neufs et les ennemis paient à chaque course. Pas de multiplicateur — le barème est toute la règle.",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "Comparatif des équipes RunStrict",
-      "description": "Compare les trois équipes de RunStrict : FLAME (Rouge), WAVE (Bleu) et CHAOS (Violet). Chaque équipe répartit les mêmes 10 points entre hexagones neufs, alliés et ennemis ; la répartition est la doctrine de l'équipe.",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME (équipe Rouge)",
-          "description": "Doctrine d'attaque. Points par hexagone : terrain neuf 3, allié 1, ennemi 6. Un hexagone ennemi est le plus gros score unitaire du jeu, FLAME gagne donc en enfonçant les rues adverses. Idéal pour les coureurs qui aiment prendre du terrain."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE (équipe Bleue)",
-          "description": "Doctrine de défense. Points par hexagone : terrain neuf 3, allié 6, ennemi 1. Repasser sur un hexagone déjà tenu par ton équipe paie 6, une fois par hexagone et par jour ; WAVE gagne donc en revenant chaque jour dans les mêmes rues, ensemble. Idéal pour les coureurs qui aiment défendre."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS (équipe Violette)",
-          "description": "Doctrine d'exploration. Points par hexagone : terrain neuf 6, allié 2, ennemi 2. Un hexagone que personne n'a jamais couru, quelle que soit la saison, paie 6. Comme la carte persiste entre les saisons, le terrain vierge se raréfie. Idéal pour les coureurs qui tracent des rues que personne n'a courues."
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "fr",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Qu'est-ce que RunStrict ?",
+          "name": "RunStrict est-elle gratuite ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict est un jeu de course à pied GPS gratuit basé sur la localisation où vos courses physiques capturent des tuiles de territoire hexagonales sur une vraie carte de votre ville. Choisissez parmi trois équipes — FLAME, WAVE ou CHAOS — et rivalisez pour contrôler votre ville avant que la saison de 40 jours ne se termine dans la réinitialisation The Void. Il utilise le système de grille hexagonale H3 d'Uber avec des tuiles de ~175m."
+            "text": "Oui — RunStrict est gratuite sur App Store et Google Play, avec les applis Apple Watch et Wear OS incluses."
           }
         },
         {
           "@type": "Question",
-          "name": "Comment fonctionne la capture d'hexagones dans RunStrict ?",
+          "name": "Comment fonctionne la transformation en 21 étapes ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Le GPS suit ton parcours en temps réel. Chaque tuile hexagonale d'environ 175 m que tu traverses physiquement passe à la couleur de ton équipe. Le dernier coureur à passer sur un hexagone le tient. Garde une allure sous 12 min/km pour activer le mode capture. Pas de triche — la vérification par accéléromètre bloque les tricheurs."
+            "text": "Chaque sortie extérieure validée d'au moins 1 km ajoute +1 pas corporel par km (les mètres restants sont cumulés). Sur 300 pas et 21 étapes vidéo, l'homme et sa chambre passent d'Ancre de lit à Statue vivante."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict est-il gratuit ?",
+          "name": "Que se passe-t-il si je saute des jours ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui, RunStrict est entièrement gratuit à télécharger et à jouer. Disponible dès maintenant sur iOS (App Store) et Android (Google Play)."
+            "text": "Tous les 3 jours complets GMT+2 sans sortie d'au moins 1 km coûtent 1 pas. Restez loin trop longtemps et les boîtes à pizza reviennent."
           }
         },
         {
           "@type": "Question",
-          "name": "Qu'est-ce que The Void dans RunStrict ?",
+          "name": "Mon corps est-il réinitialisé après une saison de 40 jours ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Void est la remise à zéro de fin de saison, tous les 40 jours. Tous les points, classements et choix d'équipe sont effacés, et tout le monde rechoisit une équipe. La carte elle-même n'est pas réinitialisée — la terre se souvient de son dernier coureur — la saison suivante démarre donc sur un terrain disputé, et les hexagones vraiment vierges se raréfient."
+            "text": "Jamais. Votre évolution corporelle est acquise à vie. Seul le classement des kilomètres de saison repart à zéro tous les 40 jours."
           }
         },
         {
           "@type": "Question",
-          "name": "Quelles équipes puis-je rejoindre dans RunStrict ?",
+          "name": "Pourquoi crie-t-il pendant le premier kilomètre ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chaque équipe répartit les mêmes 10 points entre trois types d'hexagone. FLAME si tu aimes attaquer — un hexagone ennemi rapporte 6, un terrain neuf 3, le tien 1. WAVE si tu aimes défendre — tes hexagones rapportent 6 (une fois par hexagone et par jour), un terrain neuf 3, un ennemi 1. CHAOS si tu aimes explorer — un hexagone que personne n'a jamais couru rapporte 6, tout le reste 2. Tu choisis une fois à l'inscription ; le choix est verrouillé jusqu'à The Void."
+            "text": "Parce que commencer est le plus dur. La sirène le tire du lit, il râle jusqu'à 1 km, puis respire calmement pendant que le vrai coach vocal vous guide. Vous pouvez couper le son à tout moment."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict est-il disponible sur iPhone et Android ?",
+          "name": "Que sont les objets 3D sur la carte hexagonale ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict est disponible dès maintenant sur iOS (App Store, nécessite iOS 15+) et Android (Google Play, nécessite Android 10+), avec de toutes nouvelles applications compagnons Apple Watch (watchOS 10+) et Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch). Une précision GPS de 50m ou mieux est requise pour la capture d'hexagones."
+            "text": "Traverser des hexagones H3 de ~175 m y dépose l'objet 3D de votre étape actuelle — de la canette de cola jusqu'aux haltères et au trophée en or."
           }
         },
         {
           "@type": "Question",
-          "name": "En quoi RunStrict est-il différent de Strava ou Nike Run Club ?",
+          "name": "Quelles montres et applis santé sont compatibles ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Strava et Nike Run Club se concentrent sur le suivi personnel — distance, allure, fréquence cardiaque. RunStrict ajoute une couche de jeu compétitif de capture de territoire par-dessus tes courses. Chaque course est un coup stratégique dans une guerre de territoire par équipes : tu retournes des hexagones, tu marques selon la doctrine de ton équipe et tu te mesures sur des classements à plusieurs niveaux. Imagine Strava qui rencontre Risk."
+            "text": "iPhone (iOS 15+), Android (10+), Apple Watch (watchOS 10+) et Wear OS (3+, Galaxy Watch et Pixel Watch), avec Apple Health et Health Connect."
           }
         },
         {
           "@type": "Question",
-          "name": "En quoi RunStrict est-il différent de Pokemon GO ?",
+          "name": "Mes parcours ou mon adresse sont-ils visibles ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict partage le concept géolocalisé, mais exige de vraiment courir, avec vérification de l'allure (sous 12 min/km). Aucune créature virtuelle — tu captures de vraies tuiles de territoire sur la carte de ta ville par l'effort physique. Les mesures anti-triche, dont la vérification par accéléromètre, garantissent que seules les vraies courses comptent."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrict vide-t-il la batterie de mon téléphone ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non. RunStrict utilise un sondage GPS à 0.5 Hz optimisé pour la batterie (une fois toutes les 2 secondes) et ne synchronise les données qu'au lancement de l'application, à la reprise et à la fin de la course. Aucune connexion WebSocket persistante ne vide votre batterie."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Peut-on tricher dans RunStrict avec l'usurpation GPS ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non. RunStrict utilise un anti-triche multicouche : plafond de 25 km/h, vérification par accéléromètre pour confirmer le mouvement physique, précision GPS obligatoire ≤50 m, et la capture d'hexagones ne s'active qu'avec une allure sous 12 min/km. Les points sont en outre classés et calculés côté serveur, par rapport à l'instantané de la carte de minuit précédent."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Où RunStrict est-il disponible ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrict fonctionne partout dans le monde, dans toute ville disposant d'une couverture GPS. La grille hexagonale couvre la planète entière. Disponible sur iOS (App Store) et Android (Google Play) dans le monde entier."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Comment fonctionne le score ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Chaque hexagone que tu traverses appartient à l'un de trois types : terrain neuf (personne ne l'a jamais couru), hexagone allié (ton équipe le tient déjà) ou hexagone ennemi. Le barème de ton équipe fixe les points — FLAME 3 / 1 / 6, WAVE 3 / 6 / 1, CHAOS 6 / 2 / 2 pour neuf / allié / ennemi. Les hexagones alliés paient une fois par hexagone et par jour ; les neufs et les ennemis paient à chaque course. Pas de multiplicateur, pas de buff — le barème est toute la règle."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Puis-je changer d'équipe ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Pas pendant une saison. Tu choisis FLAME, WAVE ou CHAOS à l'inscription et le choix est verrouillé jusqu'à The Void. Chaque nouvelle saison repart avec un choix libre entre les trois."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Qui possède une région ou un continent ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Les hexagones se regroupent en provinces, pays, régions et continents, arbitrés chaque nuit à minuit (GMT+2). La couleur d'équipe indique toujours qui tient un hexagone. Dézoome jusqu'à une région et la carte affiche le nom de la province d'origine des coureurs qui y tiennent le plus de terrain ; dézoome jusqu'à un continent et elle hisse le drapeau de la nationalité qui en tient le plus. En cas d'égalité, le propriétaire de la veille est conservé. Rien n'est jamais affiché par personne."
+            "text": "Non. RunStrict ne publie jamais vos tracés GPS ni votre adresse exacte. Les hexagones n'affichent que le tampon d'étape et le pseudo du dernier coureur."
           }
         }
       ]

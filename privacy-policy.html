@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — RunStrict</title>
-  <meta name="description" content="Privacy Policy for RunStrict, the location-based running game." />
+  <meta name="description" content="Privacy Policy for RunStrict (Version 2.1, updated December 16, 2026)." />
   <link rel="canonical" href="https://runstrict.com/privacy-policy.html" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0A0A0F" />
+  <meta name="theme-color" content="#0B1120" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -15,12 +15,13 @@
   <meta property="og:url" content="https://runstrict.com/privacy-policy.html" />
   <meta property="og:site_name" content="RunStrict" />
   <meta property="og:title" content="Privacy Policy — RunStrict" />
-  <meta property="og:description" content="Privacy Policy for RunStrict. We use GPS data to power hex captures. We do not sell your personal data. Your run data is yours." />
-  <meta property="og:image" content="https://runstrict.com/assets/og-image.png" />
+  <meta property="og:description" content="Privacy Policy for RunStrict. Learn how we handle GPS, character progress, map hexagons, visitors, and account deletion." />
+  <meta property="og:image" content="https://runstrict.com/assets/man/stages/00.webp" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@runstrictapp" />
   <meta name="twitter:title" content="Privacy Policy — RunStrict" />
-  <meta name="twitter:description" content="Privacy Policy for RunStrict. Your GPS data powers the game. We don't sell it." />
+  <meta name="twitter:description" content="Privacy Policy for RunStrict. Learn how we handle GPS, character progress, map hexagons, visitors, and account deletion." />
+
   <!-- ─── Google Analytics 4 ─── -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PKVNR2L0JB"></script>
   <script>
@@ -32,333 +33,290 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --black:   #0A0A0F;
-      --dark:    #12121C;
-      --dark2:   #1A1A2E;
-      --border:  rgba(255,255,255,0.08);
-      --text:    #E8E8F0;
-      --text-dim: rgba(232,232,240,0.55);
-      --accent:  #00E5FF;
-      --red:     #FF3B30;
-      --blue:    #007AFF;
+      --bg:       #0B1120;
+      --surface:  rgba(30, 41, 59, 0.56);
+      --border:   rgba(255, 255, 255, 0.09);
+      --text:     #F8FAFC;
+      --text-soft: rgba(248, 250, 252, 0.76);
+      --text-dim: rgba(248, 250, 252, 0.50);
+      --blue:     #008DFF;
+      --red:      #FF003C;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Inter', -apple-system, sans-serif;
-      background: var(--black);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.72;
     }
-    h1, h2, h3, h4 {
-      font-family: 'Space Grotesk', sans-serif;
+    h1, h2, h3 {
+      font-family: 'Sora', sans-serif;
       letter-spacing: -0.02em;
-      line-height: 1.2;
+      line-height: 1.25;
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: #60BFFF; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* Nav */
     nav {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10,10,15,0.9);
+      background: rgba(11, 17, 32, 0.9);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
-      padding: 0 40px;
+      padding: 0 32px;
       height: 64px;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
-    .nav-logo img { height: 36px; width: auto; display: block; }
-    .nav-back {
-      font-size: 0.875rem;
-      color: var(--text-dim);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .nav-logo img { height: 30px; width: auto; display: block; }
+    .nav-back { font-size: 0.875rem; color: var(--text-dim); font-family: 'Sora', sans-serif; font-weight: 600; }
     .nav-back:hover { color: var(--text); text-decoration: none; }
 
-    /* Layout */
-    .legal-wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 80px 40px 120px;
-    }
-    .legal-header {
-      margin-bottom: 56px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-    .legal-badge {
-      display: inline-block;
-      font-size: 0.7rem;
+    .legal-wrap { max-width: 780px; margin: 0 auto; padding: 72px 28px 110px; }
+    .legal-header { margin-bottom: 44px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+    .legal-header h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); margin-bottom: 14px; }
+    .legal-meta { font-size: 0.88rem; color: var(--text-dim); margin-bottom: 20px; }
+    .legal-intro p { color: var(--text-soft); margin-top: 12px; }
+    .legal-callout {
+      margin-top: 18px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: rgba(255, 0, 60, 0.09);
+      border: 1px solid rgba(255, 0, 60, 0.30);
+      font-size: 0.88rem;
+      color: var(--text);
       font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(0,229,255,0.08);
-      border: 1px solid rgba(0,229,255,0.2);
-      border-radius: 100px;
-      padding: 5px 14px;
-      margin-bottom: 20px;
-    }
-    .legal-header h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      margin-bottom: 12px;
-    }
-    .legal-header .meta {
-      color: var(--text-dim);
-      font-size: 0.9rem;
     }
 
-    /* Sections */
-    .legal-section {
+    .legal-toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 26px;
       margin-bottom: 48px;
     }
+    .legal-toc h4 {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-dim);
+      margin-bottom: 12px;
+    }
+    .legal-toc ol {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 6px 20px;
+      font-size: 0.9rem;
+    }
+
+    .legal-section { margin-bottom: 44px; scroll-margin-top: 84px; }
     .legal-section h2 {
-      font-size: 1.3rem;
-      margin-bottom: 16px;
+      font-size: 1.35rem;
       color: var(--text);
-      padding-top: 4px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
     }
     .legal-section h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin: 24px 0 10px;
-      color: var(--text);
+      font-size: 1.02rem;
+      color: #7DD3FC;
+      margin: 20px 0 8px;
     }
-    .legal-section p {
-      color: var(--text-dim);
-      margin-bottom: 14px;
-      font-size: 0.95rem;
-    }
-    .legal-section ul, .legal-section ol {
-      color: var(--text-dim);
-      padding-left: 24px;
-      margin-bottom: 14px;
-      font-size: 0.95rem;
-    }
-    .legal-section li { margin-bottom: 8px; }
-    .legal-section strong { color: var(--text); }
+    .legal-section p { color: var(--text-soft); margin-bottom: 12px; }
+    .legal-section ul { margin: 8px 0 16px 22px; color: var(--text-soft); }
+    .legal-section li { margin-bottom: 7px; }
 
-    /* Table of contents */
-    .toc {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 32px;
-      margin-bottom: 56px;
-    }
-    .toc h4 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-    }
-    .toc ol {
-      padding-left: 20px;
-      color: var(--text-dim);
-      font-size: 0.9rem;
-    }
-    .toc li { margin-bottom: 8px; }
-    .toc a { color: var(--accent); }
-
-    /* Highlight box */
-    .highlight-box {
-      background: rgba(0,229,255,0.05);
-      border: 1px solid rgba(0,229,255,0.15);
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-bottom: 24px;
-      font-size: 0.9rem;
-      color: var(--text-dim);
-    }
-
-    /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 40px;
+      padding: 34px 28px;
       text-align: center;
-      color: var(--text-dim);
       font-size: 0.85rem;
+      color: var(--text-dim);
     }
-    footer a { color: var(--accent); }
-    .footer-links { margin-top: 12px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
-
-    @media (max-width: 600px) {
-      nav { padding: 0 20px; }
-      .legal-wrap { padding: 48px 20px 80px; }
+    .footer-links {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
     }
+    .footer-links a { color: var(--text-soft); }
   </style>
 </head>
 <body>
 
   <nav>
-    <a href="index.html" class="nav-logo">
-      <img src="assets/runner_logo_transparent.png" alt="RunStrict" />
+    <a href="index.html" class="nav-logo" aria-label="RunStrict Home">
+      <picture>
+        <source srcset="assets/runner_logo_transparent.webp" type="image/webp" />
+        <img src="assets/runner_logo_transparent.png" alt="RunStrict" />
+      </picture>
     </a>
-    <a href="index.html" class="nav-back">← Back to Home</a>
+    <a href="index.html" class="nav-back">&larr; Back to Home</a>
   </nav>
 
   <main class="legal-wrap">
-
-    <div class="legal-header">
-      <div class="legal-badge">Legal</div>
+    <header class="legal-header">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective Date: March 1, 2026 &nbsp;·&nbsp; Updated: October 18, 2026 &nbsp;·&nbsp; Version: 1.1</p>
-    </div>
+      <div class="legal-meta"><strong>Effective Date:</strong> March 1, 2026 &nbsp;&middot;&nbsp; <strong>Last Updated:</strong> December 16, 2026 &nbsp;&middot;&nbsp; <strong>Version:</strong> 2.1</div>
+      <div class="legal-intro">
+      <p>RunStrict (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use RunStrict.</p>
+      </div>
+    </header>
 
-    <div class="toc">
+    <div class="legal-toc">
       <h4>Contents</h4>
       <ol>
-        <li><a href="#s1">Information We Collect</a></li>
-        <li><a href="#s2">How We Use Your Information</a></li>
-        <li><a href="#s3">Hex Territory Privacy</a></li>
-        <li><a href="#s4">Data Sharing and Disclosure</a></li>
-        <li><a href="#s5">Data Retention</a></li>
-        <li><a href="#s6">Local Storage</a></li>
-        <li><a href="#s7">Children's Privacy</a></li>
-        <li><a href="#s8">Security</a></li>
-        <li><a href="#s9">Your Rights</a></li>
-        <li><a href="#s10">International Data Transfers</a></li>
-        <li><a href="#s11">Changes to This Policy</a></li>
-        <li><a href="#s12">Contact Us</a></li>
+        <li><a href="#s1">1. Information We Collect</a></li>
+        <li><a href="#s2">2. How We Use Your Information</a></li>
+        <li><a href="#s3">3. Hexagons and the Map</a></li>
+        <li><a href="#s4">4. Data Sharing and Disclosure</a></li>
+        <li><a href="#s5">5. Data Retention</a></li>
+        <li><a href="#s6">6. Local Storage</a></li>
+        <li><a href="#s7">7. Children&#x27;s Privacy</a></li>
+        <li><a href="#s8">8. Security</a></li>
+        <li><a href="#s9">9. Your Rights</a></li>
+        <li><a href="#s10">10. International Data Transfers</a></li>
+        <li><a href="#s11">11. Changes to This Policy</a></li>
+        <li><a href="#s12">12. Contact Us</a></li>
       </ol>
-    </div>
-
-    <div class="highlight-box">
-      RunStrict ("we", "us", "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use RunStrict.
     </div>
 
     <div class="legal-section" id="s1">
       <h2>1. Information We Collect</h2>
       <h3>1.1 Account Information</h3>
       <ul>
-      <li>Display name (username)</li>
-      <li>Biological sex (used for community statistics)</li>
-      <li>Date of birth (for age verification and statistics)</li>
-      <li>Nationality (ISO country code, optional)</li>
-      <li>Team affiliation (FLAME, WAVE, or CHAOS)</li>
-      <li>Personal manifesto (up to 30 characters, optional, publicly visible)</li>
-      <li>OAuth identity from Apple or Google (email, profile photo)</li>
-      <li>Optional public profile photo and social profile URL (editable or removable)</li>
+        <li>Display name (username)</li>
+        <li>Biological sex (used for community statistics)</li>
+        <li>Date of birth (for age verification and statistics)</li>
+        <li>Nationality (ISO country code, optional; shown as a flag, see section 4)</li>
+        <li>Personal manifesto (up to 30 characters, optional, publicly visible)</li>
+        <li>OAuth identity from Apple or Google (email, profile photo)</li>
+        <li>Optional public profile photo and social profile URL (editable or removable)</li>
       </ul>
       <h3>1.2 Location Data</h3>
       <ul>
-      <li><strong>GPS coordinates:</strong> Collected continuously ONLY during active running sessions</li>
-      <li><strong>Route path:</strong> The sequence of H3 hexagonal coordinates you traverse during a run</li>
-      <li>Accuracy readings and heading data (for anti-spoofing validation)</li>
-      <li><strong>Home hex:</strong> The general neighborhood area from which you typically run (city-level precision, H3 resolution 6, ~3.2km diameter)</li>
+        <li>GPS coordinates: Collected continuously ONLY during active running sessions</li>
+        <li>Route path: The sequence of H3 hexagonal coordinates you traverse during a run</li>
+        <li>Map hexagons: The hexagons (H3 resolution 9, each about 170 meters per side) in which you ran for at least 10 seconds. When you upload a run, this list goes to our server. Your GPS coordinates and route line are not part of that upload</li>
+        <li>Accuracy readings and heading data (for anti-spoofing validation)</li>
+        <li>Home hex: The general neighborhood area from which you typically run (city-level precision, H3 resolution 6)</li>
       </ul>
       <h3>1.3 Running Performance Data</h3>
       <ul>
-      <li>Distance, duration, and pace of each run</li>
-      <li>Hex territories captured (flip count)</li>
-      <li>Coefficient of Variation (CV) for pace consistency</li>
-      <li>Per-run territory breakdown and server-confirmed scoring adjustments</li>
-      <li>Flip points earned per run</li>
-      <li>Average and maximum heart rate when supplied by a connected watch</li>
+        <li>Distance, duration, and pace of each run</li>
+        <li>Start and end time of each run</li>
+        <li>Coefficient of Variation (CV) for pace consistency</li>
+        <li>Average and maximum heart rate and average cadence, when available (for example from a connected watch)</li>
+        <li>Your distance and number of runs in each season, and your lifetime distance</li>
       </ul>
       <h3>1.4 Device Data</h3>
       <ul>
-      <li>Accelerometer readings (for anti-spoofing validation only; <strong>not stored</strong>)</li>
-      <li>Device locale and timezone</li>
-      <li>App version and platform</li>
-      <li>Advertising identifiers, ad interactions and SDK diagnostics, as described below</li>
+        <li>Accelerometer readings (for anti-spoofing validation only; not stored)</li>
+        <li>Device locale and timezone</li>
+        <li>App version and platform</li>
+        <li>Advertising identifiers, ad interactions and SDK diagnostics, as described below</li>
       </ul>
+      <h3>1.5 Character and Game Data</h3>
+      <ul>
+        <li>Your character: its type (man, woman or dog), body step, distance banked towards the next step, days without a run, stains, and the time your last run ended</li>
+        <li>The items you have unlocked and the six you wear</li>
+        <li>The map hexagons you have run through, on how many days (up to three) and the date of the latest one, which is how items unlock</li>
+        <li>The map hexagons you ran through today, until the nightly update (see 4.5)</li>
+        <li>Your Visitors choice (see 4.5) and the day you first opened your character room</li>
+        <li>A reference number for each run you upload, so that a run sent twice counts once</li>
+      </ul>
+      <p>Your phone keeps a copy of this data. Signing out keeps it on the phone for that account; deleting the account deletes it.</p>
     </div>
 
     <div class="legal-section" id="s2">
       <h2>2. How We Use Your Information</h2>
       <p>We use your information to:</p>
       <ul>
-      <li>Provide and operate the RunStrict game service</li>
-      <li>Calculate your running performance, flip points, and leaderboard ranking</li>
-      <li>Determine territory capture (hex flips) during runs</li>
-      <li>Apply team scoring rules and publish cooperative season contributions</li>
-      <li>Prevent cheating and maintain competitive fairness</li>
-      <li>Improve the Service and develop new features</li>
-      <li>Send in-app notifications about game events</li>
+        <li>Provide and operate the RunStrict game service</li>
+        <li>Calculate your character&#x27;s body step, stress and stains, your distance this season, and the season ranking</li>
+        <li>Work out which map hexagons you ran through, give you the items they hold, color them, and choose the visitors shown in your room</li>
+        <li>Prevent cheating and maintain competitive fairness</li>
+        <li>Improve the Service and develop new features</li>
+        <li>Send in-app notifications about game events</li>
       </ul>
     </div>
 
     <div class="legal-section" id="s3">
-      <h2>3. Hex Territory Privacy</h2>
-      <p>RunStrict is designed with privacy in mind regarding territory data:</p>
+      <h2>3. Hexagons and the Map</h2>
+      <p>RunStrict is designed with privacy in mind regarding the map:</p>
       <ul>
-      <li>Public territory data shows team colors and aggregate game results</li>
-      <li>Server-only ownership attributes may associate a hex with a runner for aggregate awards; direct client access to those attributes is blocked</li>
-      <li>Individual capture timestamps are not published with runner identity</li>
-      <li>Other players can see team territory and published regional winners; raw ownership rows and individual capture times are not public</li>
-      <li>Your home hex is stored at city-district level precision (H3 resolution 6, ~3.2km diameter) — not your exact address</li>
+        <li>A map hexagon shows the color of the character type of the latest runner through it, their stage item icon, their public display name, their nationality as a flag if they set one, and the date of the pass. It carries no photo, email or raw account ID, and the next runner through it replaces it</li>
+        <li>When zoomed out, each larger region shows the display name, stage item icon and optional national flag of the runner holding the most stamped hexagons in that region, computed nightly after midnight GMT+2. Separately, our server records which hexagons you ran through, to choose visitors (see 1.5 and 4.5). No runner can read your raw visit history</li>
+        <li>Your routes are not published. The time your last run ended is part of your character settings, which the ranking shows with your name (see 4.1)</li>
+        <li>Your home hex is stored at city-district level precision (H3 resolution 6, ~3.2km diameter) — not your exact address</li>
       </ul>
     </div>
 
     <div class="legal-section" id="s4">
       <h2>4. Data Sharing and Disclosure</h2>
-      <h3>4.1 Public Information</h3>
-      <p>The following is visible to other RunStrict users:</p>
+      <p><strong>4.1 Public Information.</strong> The following is visible to other RunStrict users:</p>
       <ul>
-      <li>Username, team, manifesto, optional photo and social profile URL</li>
-      <li>Opt-in cooperation membership, coarse registered-home region, published contributions and nationality when enabled</li>
-      <li>Season flip points and ranking</li>
-      <li>Total distance and pace statistics (aggregated)</li>
-      <li>General neighborhood (home hex end location)</li>
+        <li>Username, manifesto, optional profile photo and social profile URL</li>
+        <li>In the season ranking: your name, your nationality as a flag (only if you set one), your profile photo (if you set one), your rank, the distance you ran this season, and your character settings: type, body step, stains, worn items and the time your last run ended, to the second. The ranking lists the top 100 runners of the current season, is built once a night after midnight GMT+2, and is shown to signed-in runners. There is no setting to leave the ranking, and the Visitors switch does not change it. To stay out of it, use RunStrict as a guest or delete your account</li>
+        <li>On the map, after the nightly update at midnight GMT+2: for a hexagon you were the latest runner to pass, the color of your character&#x27;s type, your stage item icon, your public display name, your nationality as a flag (only if you set one) and the date of the pass. When zoomed out, if you hold the most stamped hexagons in a larger region, your display name, stage item icon and optional flag are shown as that region&#x27;s owner badge. Your photo, email and account ID are not shown on the map, and a hexagon&#x27;s mark is replaced when another runner passes. Remove your nationality in your profile if you do not want a flag shown, or use RunStrict as a guest if you do not want to appear on the map</li>
+        <li>As a visitor in other runners&#x27; rooms: your character settings and flag, as described in 4.5</li>
+        <li>Total distance and pace statistics (aggregated)</li>
+        <li>General neighborhood (home hex end location)</li>
       </ul>
-      <h3>4.2 Third-Party Service Providers</h3>
-      <p>We share data with:</p>
+      <p><strong>4.2 Third-Party Service Providers.</strong> We share data with:</p>
       <ul>
-      <li><strong>Supabase:</strong> Hosts our database. Your profile and run data is stored on Supabase infrastructure.</li>
-      <li><strong>Mapbox:</strong> Renders maps and processes location, SDK identifiers, usage and diagnostics for map functionality and analytics.</li>
-      <li><strong>Apple / Google:</strong> Provide authentication. Identity providers process account and device information to authenticate you; we receive the authorized identity information needed for your account.</li>
-      <li><strong>Google AdMob:</strong> Displays ads. Its SDK may collect and share advertising/device identifiers, approximate location derived from IP addresses, ad interactions, usage and diagnostics for advertising, analytics and fraud prevention. iOS tracking authorization and platform advertising controls govern available advertising identifiers. We do not send profile photos, social URLs, running routes or heart-rate records to AdMob for advertising.</li>
+        <li>Supabase: Hosts our database. Your profile and run data is stored on Supabase infrastructure.</li>
+        <li>Mapbox: Renders maps and processes location, SDK identifiers, usage and diagnostics for map functionality and analytics.</li>
+        <li>Apple / Google: Provide authentication. Identity providers process account and device information to authenticate you; we receive the authorized identity information needed for your account.</li>
+        <li>Google AdMob: Displays ads. Its SDK may collect and share advertising/device identifiers, approximate location derived from IP addresses, ad interactions, usage and diagnostics for advertising, analytics and fraud prevention. iOS tracking authorization and platform advertising controls govern available advertising identifiers. We do not send profile photos, social URLs, running routes or heart-rate records to AdMob for advertising.</li>
       </ul>
-      <h3>4.3 Legal Requirements</h3>
-      <p>We may disclose your information if required by law or in response to valid legal process.</p>
-      <h3>4.4 No Sale of Data</h3>
-      <p>We do not sell, rent, or trade your personal information to third parties for their marketing purposes.</p>
+      <p><strong>4.3 Legal Requirements.</strong> We may disclose your information if required by law or in response to valid legal process.</p>
+      <p><strong>4.4 No Sale of Data.</strong> We do not sell, rent, or trade your personal information to third parties for their marketing purposes.</p>
+      <p><strong>4.5 Visitors in the Room.</strong> When you upload a run, the server compares the hexagons you passed through with those other runners passed through earlier the same GMT+2 day. For up to three of them it sends your phone their character settings (type, body step, stains, worn items and the time their last run ended, to the second) and their nationality as a flag if they set one. Your phone shows their character and flag beside your bed until that day ends and then deletes them. In the same way, other runners&#x27; phones receive your character settings and flag. We do not send your name, photo, account or the hexagon where you met. The app does not display the time, but it is part of what is sent, and if you also appear in the ranking, someone comparing the two could recognise your character. To do this the server keeps the hexagons you ran through today, linked to your account, until the nightly update after midnight GMT+2 deletes them. You can turn this off at any time in Profile, under Visitors: you are then not shown in other runners&#x27; rooms, no visitors are shown in yours, and the server stops recording your hexagons for this. A visitor that has already reached another runner&#x27;s phone stays there until that day ends.</p>
     </div>
 
     <div class="legal-section" id="s5">
       <h2>5. Data Retention</h2>
-      <p><strong>5.1 Season Data.</strong> Season scores, team assignments and buff statistics reset at the end of each 40-day season. Territory data persists. Shared artwork is retained in seasonal albums.</p>
-      <p><strong>5.2 Run History.</strong> Your personal running history (distance, pace, runs completed) is preserved across seasons — it is stored locally on your device and is never deleted by season resets. Phone growth evidence is also stored locally. Standalone Watch growth and cross-device growth backup are not currently supported.</p>
-      <p><strong>5.3 Account Data.</strong> Profile information is retained until you delete your account. Account erasure removes public profile information and owned photos. Retained game records and shared artwork are anonymized to preserve other participants&#x27; season results; anonymous coarse regional anchors remain. Deletion requests are completed within 30 days.</p>
+      <p><strong>5.1 Season Data.</strong> The distance counted for the ranking starts again from zero in each 40-day season. The distances and nightly rankings of earlier seasons stay on our server, linked to your account, until you delete it. Your character (body step, stains and items) and the colors and flags on map hexagons carry on across seasons.</p>
+      <p><strong>5.2 Run History.</strong> Your personal running history (distance, pace, routes, laps and the movement record of each run) is stored on your device and survives season changes. For each run you upload while signed in, our server keeps a summary: start and end time, distance, duration, pace and, when available, heart-rate, cadence and pace-consistency figures.</p>
+      <p><strong>5.3 Account Data.</strong> Profile information is retained until you delete your account. Account erasure removes public profile information and owned photos, deletes your character, items, hexagon visits, season distances, run reference numbers and ranking entries from our servers, and clears your display name and internal account link from map hexagons and region owner summaries. The summaries of the runs you uploaded stay on our server without your name or profile. Remaining map hexagon colors and stage icons stay without your name until another runner passes. Deletion requests are completed within 30 days.</p>
       <p><strong>5.4 Legal Holds.</strong> We may retain certain data longer if required by applicable law.</p>
+      <p><strong>5.5 Data from Earlier Versions.</strong> Earlier versions of RunStrict ran a points game with teams and, later, a game of collecting characters. The new version does not use that data. Characters you collected, hexagons you caught, your featured character, season teams, points and rankings of those games, cooperation groups and their artwork, and the archive of the earlier points game (its colored hexagon history and final season rankings) will be deleted from our servers, and the collection kept on your phone is deleted when the app updates to this version. Deleted data cannot be restored. The server deletion takes place only after this version has become the lowest version allowed to run, and until then that data stays on our server unused. Your running history is not part of this and stays.</p>
     </div>
 
     <div class="legal-section" id="s6">
       <h2>6. Local Storage</h2>
       <p>RunStrict stores data locally on your device:</p>
       <ul>
-      <li><strong>SQLite database:</strong> Run history, lap records, route data, crash recovery checkpoints</li>
-      <li><strong>JSON file:</strong> Your cached user profile</li>
-      <li><strong>App preferences:</strong> Mute settings, app configuration</li>
+        <li>SQLite database: Run history, lap records, route data, the movement record of each run (which map hexagons you were in, and when), your character, items and hexagon visits, crash recovery checkpoints</li>
+        <li>JSON file: Your cached user profile</li>
+        <li>App preferences: Mute settings, app configuration</li>
       </ul>
       <p>This data remains on your device and is not accessible to us unless you explicitly sync it. Uninstalling the app will delete this local data.</p>
     </div>
 
     <div class="legal-section" id="s7">
       <h2>7. Children&#x27;s Privacy</h2>
-      <p>RunStrict is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at esther.runstrict@gmail.com. If we become aware that a child under 13 has provided personal information, we will delete it promptly.</p>
+      <p>RunStrict is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at <a href="mailto:esther.runstrict@gmail.com">esther.runstrict@gmail.com</a>. If we become aware that a child under 13 has provided personal information, we will delete it promptly.</p>
     </div>
 
     <div class="legal-section" id="s8">
       <h2>8. Security</h2>
       <p>We implement industry-standard security measures including:</p>
       <ul>
-      <li>Row-Level Security (RLS) on all database tables</li>
-      <li>Authentication via established OAuth providers (Apple, Google)</li>
-      <li>Encrypted data transmission (HTTPS/TLS)</li>
-      <li>Server-side validation of all scoring data</li>
+        <li>Row-Level Security (RLS) on all database tables</li>
+        <li>Authentication via established OAuth providers (Apple, Google)</li>
+        <li>Encrypted data transmission (HTTPS/TLS)</li>
+        <li>Server-side validation of all uploaded runs</li>
       </ul>
       <p>No method of transmission or storage is 100% secure. We cannot guarantee absolute security of your information.</p>
     </div>
@@ -367,13 +325,13 @@
       <h2>9. Your Rights</h2>
       <p>Depending on your jurisdiction, you may have rights to:</p>
       <ul>
-      <li><strong>Access:</strong> Request a copy of your personal data</li>
-      <li><strong>Correction:</strong> Request correction of inaccurate data</li>
-      <li><strong>Deletion:</strong> Request deletion of your account and associated data</li>
-      <li><strong>Portability:</strong> Request your data in a machine-readable format</li>
-      <li><strong>Objection:</strong> Object to certain processing of your data</li>
+        <li>Access: Request a copy of your personal data</li>
+        <li>Correction: Request correction of inaccurate data</li>
+        <li>Deletion: Request deletion of your account and associated data</li>
+        <li>Portability: Request your data in a machine-readable format</li>
+        <li>Objection: Object to certain processing of your data</li>
       </ul>
-      <p>To exercise these rights, contact us at esther.runstrict@gmail.com.</p>
+      <p>To exercise these rights, contact us at <a href="mailto:esther.runstrict@gmail.com">esther.runstrict@gmail.com</a>.</p>
     </div>
 
     <div class="legal-section" id="s10">
@@ -383,24 +341,24 @@
 
     <div class="legal-section" id="s11">
       <h2>11. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy periodically. We will notify you of significant changes via the app. The &quot;Effective Date&quot; at the top of this document reflects the most recent revision.</p>
+      <p>We may update this Privacy Policy periodically. We will notify you of significant changes via the app. The &quot;Last Updated&quot; date at the top of this document reflects the most recent revision.</p>
     </div>
 
     <div class="legal-section" id="s12">
       <h2>12. Contact Us</h2>
       <p>If you have questions or concerns about this Privacy Policy or our data practices:</p>
-      <p><strong>Email:</strong> esther.runstrict@gmail.com</p>
-      <p>RunStrict — <em>&quot;Run. Conquer. Reset.&quot;</em></p>
+      <p><strong>Email:</strong> <a href="mailto:esther.runstrict@gmail.com">esther.runstrict@gmail.com</a></p>
+      <p>RunStrict</p>
     </div>
-
   </main>
 
   <footer>
-    <p>© 2026 RunStrict. All rights reserved.</p>
+    <p>&copy; 2026 RunStrict. All rights reserved.</p>
     <div class="footer-links">
       <a href="index.html">Home</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="terms-of-service.html">Terms of Service</a>
+      <a href="delete-account.html">Delete Account</a>
       <a href="support.html">Support</a>
       <a href="mailto:esther.runstrict@gmail.com">Contact</a>
     </div>

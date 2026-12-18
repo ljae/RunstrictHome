@@ -1,23 +1,23 @@
 {
-  "name": "RunStrict — GPS Running Game",
+  "name": "RunStrict — He Begs You Not to Run. Run Anyway.",
   "short_name": "RunStrict",
-  "description": "A location-based GPS running game where your footsteps capture hexagonal territory. Choose your team, flip hexes, dominate your city.",
+  "description": "A running app whose reluctant real-video character gets visibly worse when you skip runs and transforms across 21 stages from Bed Anchor to Living Statue when you run anyway.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0A0A0F",
-  "theme_color": "#0A0A0F",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
   "orientation": "portrait",
   "categories": ["sports", "fitness", "games"],
   "lang": "en",
   "icons": [
     {
-      "src": "assets/runner_logo_transparent.png",
+      "src": "assets/favicon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "assets/runner_logo_transparent.png",
+      "src": "assets/favicon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
@@ -25,16 +25,16 @@
   ],
   "screenshots": [
     {
-      "src": "assets/territory_SS.jpg",
-      "sizes": "390x844",
-      "type": "image/jpeg",
-      "label": "Territory map — H3 hex grid"
+      "src": "assets/man/stages/00.webp",
+      "sizes": "768x1376",
+      "type": "image/webp",
+      "label": "Stage 01 — Bed Anchor"
     },
     {
-      "src": "assets/leader_SS.jpg",
-      "sizes": "390x844",
-      "type": "image/jpeg",
-      "label": "Season leaderboard"
+      "src": "assets/man/stages/20.webp",
+      "sizes": "768x1376",
+      "type": "image/webp",
+      "label": "Stage 21 — Living Statue"
     }
   ]
 }

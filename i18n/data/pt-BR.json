@@ -1,0 +1,161 @@
+{
+  "phone": {
+    "btnStart": "Largada Sirene",
+    "btnStop": "Encerrar",
+    "statusSleep": "Dormindo na cama · Toque para cutucar",
+    "statusPoke": "Acordado · Nada feliz com isso",
+    "statusSiren": "Sirene disparada · Pulando da cama!",
+    "statusRun": "Corrida na rua · No seu ritmo real",
+    "statusHome": "Voltando arrastado para a cama...",
+    "shoutLine": "Tá bom! TÁ BOM! Eu vou! 🚨",
+    "pokeLines": [
+      "Sério?! Agora?! 😤",
+      "Só mais 5 minutos... 😴",
+      "Minha cama ainda tá quente. 🛌",
+      "Lá fora é superestimado. 🙄"
+    ],
+    "complaintLines": [
+      "Por que me forçar agora?! 😫",
+      "Eu odeio correr. 😤",
+      "Vamos voltar agora. 🛌",
+      "Tá bom. Tá bom. Só... respira. 😮‍💨"
+    ],
+    "lookF05": "01 · Âncora de cama",
+    "lookM05": "21 · Estátua viva"
+  },
+  "bands": {
+    "couch": "ERA DO SOFÁ · ESTÁGIOS 01–06",
+    "climb": "SUBIDA A CONTRAGOSTO · 07–15",
+    "sanctuary": "O SANTUÁRIO · ESTÁGIOS 16–21"
+  },
+  "roomNotes": {
+    "couch": "Quarto bagunçado: caixas de pizza empilhadas, latas amassadas e roupa sobrando.",
+    "climb": "Limpando tudo: sacos de lixo fora, pôster alinhado e piso aparecendo.",
+    "sanctuary": "Santuário matinal: halteres, banco, troféus dourados e sol nascendo."
+  },
+  "timelapse": {
+    "play": "▶ Ver Timelapse de 300 km",
+    "pause": "⏸ Pausar Timelapse"
+  },
+  "vs": {
+    "you": "VOCÊ",
+    "ahead": "+{km} km à frente",
+    "behind": "-{km} km atrás",
+    "tied": "Empatado",
+    "stagesAhead": "+{n} estágios",
+    "stagesBehind": "-{n} estágios",
+    "sameStage": "Mesmo estágio",
+    "verdictWin": "Você superou eles nesta temporada.",
+    "verdictLose": "Amarre o tênis. Seu cara está ficando nervoso.",
+    "verdictTie": "Mais 1 km desempata."
+  },
+  "stages": [
+    {
+      "name": "Âncora de cama",
+      "line": "A gravidade venceu. Não perturbe."
+    },
+    {
+      "name": "Campeão da gravidade",
+      "line": "Segurar o colchão é trabalho em tempo integral."
+    },
+    {
+      "name": "Ímã de colchão",
+      "line": "Sair da cama exige guindaste e tratado."
+    },
+    {
+      "name": "Imperador do travesseiro",
+      "line": "Governando o reino das cobertas de costas."
+    },
+    {
+      "name": "Herói horizontal",
+      "line": "Ficar na vertical é superestimado mesmo."
+    },
+    {
+      "name": "Fóssil do sofá",
+      "line": "O sofá te adotou, com carinho."
+    },
+    {
+      "name": "Burrito de cobertor",
+      "line": "Enrolado e sem vontade de desenrolar."
+    },
+    {
+      "name": "Duende do lanche",
+      "line": "Primeiro os lanches, depois as perguntas."
+    },
+    {
+      "name": "Caminhante relutante",
+      "line": "Andando, sob protesto."
+    },
+    {
+      "name": "Bufador ofegante",
+      "line": "Bufa, bufa, mas segue."
+    },
+    {
+      "name": "Quase corredor",
+      "line": "Isso é corrida? Mais ou menos."
+    },
+    {
+      "name": "Máquina de suor",
+      "line": "Suor é só esforço escorrendo."
+    },
+    {
+      "name": "Ameaça do asfalto",
+      "line": "O asfalto teme os seus passos."
+    },
+    {
+      "name": "Gremlin da academia",
+      "line": "Pequeno, barulhento e levanta peso."
+    },
+    {
+      "name": "Armário ambulante",
+      "line": "Nada a provar. Ainda cansado."
+    },
+    {
+      "name": "Lenda do sofá",
+      "line": "Você venceu o sofá. Ele se aposentou."
+    },
+    {
+      "name": "Passada de ferro",
+      "line": "O alarme toca e você já está pronto para correr."
+    },
+    {
+      "name": "Motor nas pernas",
+      "line": "As subidas parecem menores a cada semana."
+    },
+    {
+      "name": "Caçador de troféus",
+      "line": "A prateleira está ficando sem espaço."
+    },
+    {
+      "name": "Titã da rua",
+      "line": "O quarteirão inteiro acorda quando você passa."
+    },
+    {
+      "name": "Estátua viva",
+      "line": "Esculpido por quilômetros. Até o sofá presta continência."
+    }
+  ],
+  "props": [
+    "Lata de Cola",
+    "Frango Frito",
+    "Pizza Pepperoni",
+    "Batata Chips",
+    "Donut Rosa",
+    "Cheeseburger",
+    "Batata Frita",
+    "Miojo no Copo",
+    "Bubble Tea",
+    "Cachorro-Quente",
+    "Garrafa d'Água",
+    "Toalha Esportiva",
+    "Banana Fresca",
+    "Maçã Crocante",
+    "Salada de Abacate",
+    "Tênis de Corrida",
+    "Cronômetro",
+    "Coqueteleira",
+    "Halter Hex",
+    "Kettlebell",
+    "Troféu de Louros"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "phone": {
+    "btnStart": "Siren Start",
+    "btnStop": "End Run",
+    "statusSleep": "Asleep in bed · Tap him to poke",
+    "statusPoke": "Woken up · Not happy about it",
+    "statusSiren": "Siren beacon triggered · Waking up!",
+    "statusRun": "Street chase · Synced to your pace",
+    "statusHome": "Trudging back to bed...",
+    "shoutLine": "Fine! FINE! I'm going! 🚨",
+    "pokeLines": [
+      "Seriously?! Now?! 😤",
+      "5 more minutes... 😴",
+      "My bed is still warm. 🛌",
+      "Outside is overrated. 🙄"
+    ],
+    "complaintLines": [
+      "Why force me to run now?! 😫",
+      "I hate running. 😤",
+      "Let's go back now. 🛌",
+      "Okay. Okay. Just... breathe. 😮‍💨"
+    ],
+    "lookF05": "01 · Bed Anchor",
+    "lookM05": "21 · Living Statue"
+  },
+  "bands": {
+    "couch": "THE COUCH ERA · STAGES 01–06",
+    "climb": "THE GRUDGING CLIMB · STAGES 07–15",
+    "sanctuary": "THE SANCTUARY · STAGES 16–21"
+  },
+  "roomNotes": {
+    "couch": "Messy bedroom: stacked pizza boxes, crushed soda cans, overflowing laundry.",
+    "climb": "Clearing out: trash bags gone, crooked poster fixed, floor emerging.",
+    "sanctuary": "Morning sanctuary: dumbbells, weight bench, gold trophies & sunrise."
+  },
+  "timelapse": {
+    "play": "▶ Watch 300 km Timelapse",
+    "pause": "⏸ Pause Timelapse"
+  },
+  "vs": {
+    "you": "YOU",
+    "ahead": "+{km} km ahead",
+    "behind": "-{km} km behind",
+    "tied": "Dead even",
+    "stagesAhead": "+{n} stages",
+    "stagesBehind": "-{n} stages",
+    "sameStage": "Same stage",
+    "verdictWin": "You outran them this season.",
+    "verdictLose": "Lace up. Your guy is getting nervous.",
+    "verdictTie": "One more km breaks the tie."
+  },
+  "stages": [
+    {
+      "name": "Bed Anchor",
+      "line": "Gravity has won. Do not disturb."
+    },
+    {
+      "name": "Gravity Champion",
+      "line": "Holding the mattress down is full-time work."
+    },
+    {
+      "name": "Mattress Magnet",
+      "line": "Leaving bed requires a crane and a treaty."
+    },
+    {
+      "name": "Pillow Emperor",
+      "line": "Ruling the blanket kingdom from flat on your back."
+    },
+    {
+      "name": "Horizontal Hero",
+      "line": "Vertical is overrated anyway."
+    },
+    {
+      "name": "Couch Fossil",
+      "line": "The couch has claimed you. Gently."
+    },
+    {
+      "name": "Blanket Burrito",
+      "line": "Wrapped up and refusing to unwrap."
+    },
+    {
+      "name": "Snack Goblin",
+      "line": "Snacks first, questions later."
+    },
+    {
+      "name": "Reluctant Walker",
+      "line": "Walking, under protest."
+    },
+    {
+      "name": "Huffing Puffer",
+      "line": "Huff, puff, still going."
+    },
+    {
+      "name": "Jogging-ish",
+      "line": "Is that a jog? Kind of."
+    },
+    {
+      "name": "Sweat Machine",
+      "line": "Sweat is just effort leaking out."
+    },
+    {
+      "name": "Pavement Menace",
+      "line": "The pavement fears your footsteps."
+    },
+    {
+      "name": "Gym Gremlin",
+      "line": "Small, loud and lifting."
+    },
+    {
+      "name": "Absolute Unit",
+      "line": "Nothing left to prove. Still tired."
+    },
+    {
+      "name": "Legend of the Couch",
+      "line": "You beat the couch. It has retired."
+    },
+    {
+      "name": "Iron Strider",
+      "line": "The alarm rings and you are already laced up."
+    },
+    {
+      "name": "Quad Engine",
+      "line": "Hills look smaller every week."
+    },
+    {
+      "name": "Trophy Hunter",
+      "line": "The shelf is running out of room."
+    },
+    {
+      "name": "Street Titan",
+      "line": "The whole block wakes up when you stride past."
+    },
+    {
+      "name": "Living Statue",
+      "line": "Chiseled by kilometres. Even the couch salutes you."
+    }
+  ],
+  "props": [
+    "Cola Can",
+    "Fried Chicken",
+    "Pepperoni Pizza",
+    "Potato Chips",
+    "Pink Donut",
+    "Cheeseburger",
+    "French Fries",
+    "Cup Noodles",
+    "Boba Milk Tea",
+    "Hot Dog",
+    "Water Bottle",
+    "Sweat Towel",
+    "Fresh Banana",
+    "Crisp Apple",
+    "Avocado Salad",
+    "Running Shoe",
+    "Stopwatch",
+    "Protein Shaker",
+    "Hex Dumbbell",
+    "Iron Kettlebell",
+    "Laurel Trophy"
+  ]
+}

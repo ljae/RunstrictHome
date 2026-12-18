@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrict builds location-based GPS running games that turn daily runs into team-based territorial warfare.",
+      "description": "Meet the reluctant video man living in your RunStrict app. Skip your runs and his bedroom piles up with pizza boxes while his belly grows. Run anyway and watch him transform across 21 stages from Bed Anchor to Living Statue. Free on iOS, Android, Apple Watch & Wear OS.",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrict is a free GPS running game where your footsteps capture hexagonal territory. Choose your team, flip hexes, dominate your city.",
+      "inLanguage": "en",
+      "description": "A running app whose real-video character gets visibly worse when you skip runs and reluctantly transforms across 21 stages from Bed Anchor to Living Statue when you run anyway.",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict GPS Running Game",
-      "description": "A free location-based GPS running game where players capture hexagonal territory tiles by physically running through them. Choose one of three teams — FLAME, WAVE, or CHAOS — at season registration; each splits the same 10 points across new, friendly and enemy hexes, so your team is your scoring doctrine. Compete on Zone, District and Province leaderboards before the 40-day season resets in The Void. Uses Uber's H3 hex grid at resolution 9 (~175m tiles); hexes roll up into provinces, countries, regions and continents. Anti-cheat verified with accelerometer and GPS accuracy checks.",
+      "inLanguage": "en",
+      "description": "Meet the reluctant video man living in your RunStrict app. Skip your runs and his bedroom piles up with pizza boxes while his belly grows. Run anyway and watch him transform across 21 stages from Bed Anchor to Living Statue. Free on iOS, Android, Apple Watch & Wear OS.",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "GPS territory capture on H3 hex grid (~175m tiles)",
-        "Three teams chosen at season start: FLAME (Red, attack 3/1/6), WAVE (Blue, hold 3/6/1), CHAOS (Purple, explore 6/2/2) — points per new / friendly / enemy hex",
-        "40-day competitive seasons: points, ranks and team picks reset in The Void; the hex map persists across seasons",
-        "Territory ladder: hex → province → country → region → continent, with region labels and continent flags for the leading home province and nationality",
-        "Tiered leaderboards: Zone, District, Province",
-        "Anti-cheat: accelerometer verification, GPS accuracy ≤50m, 25 km/h speed cap, capture only under 12 min/km pace",
-        "Battery-optimized 0.5 Hz GPS polling",
-        "Pace Consistency Score (CV-based stability metric)",
-        "Privacy-first: no runner IDs stored in hex data; ownership shown only as team color, province name and nation flag",
-        "Apple Watch companion (watchOS 10+) and Wear OS companion (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) for live pace and hex capture alerts on the wrist"
-      ],
-      "keywords": "GPS running game, location-based running game, gamified running app, territory capture running, hex territory game, team running competition, fitness game app, running challenge app, competitive running app, Strava alternative game, running game like Pokemon GO, best running game 2026"
-    },
-    {
-      "@type": "HowTo",
-      "name": "How to Play RunStrict — GPS Territory Capture Running Game",
-      "description": "Learn how to capture hexagonal territory tiles by running in the RunStrict GPS running game. Four simple steps from lacing up to scoring your team's split.",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Start Running with GPS Tracking",
-          "text": "Open RunStrict and start running. GPS tracks your route in real-time. Keep a 20-second moving-average pace under 12 min/km to activate hex capture mode. Anti-cheat verifies physical movement via accelerometer.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Flip Hexagonal Territory Tiles",
-          "text": "Every ~175m hexagonal tile (Uber H3 resolution 9) you physically run through flips to your team's color — FLAME (Red), WAVE (Blue), or CHAOS (Purple). The last runner through a hex controls it.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Dominate the Map",
-          "text": "Hexes roll up into provinces, countries, regions and continents. Zoom out and the map names the home province of the runners who hold each region, and flies the flag of the nationality that holds each continent. Climb Zone, District and Province leaderboards.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Score the Split",
-          "text": "Every hex you cross is new ground (never run by anyone), a friendly hex (already your team's) or an enemy hex. Each team splits the same 10 points across those three: FLAME pays 3 / 1 / 6 (attack), WAVE 3 / 6 / 1 (hold), CHAOS 6 / 2 / 2 (explore). Friendly hexes pay once per hex per day; new and enemy hexes pay every run. No multipliers — the table is the whole rule.",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "RunStrict Teams Comparison",
-      "description": "Compare the three teams in RunStrict: FLAME (Red), WAVE (Blue), and CHAOS (Purple). Every team splits the same 10 points across new, friendly and enemy hexes; the split is the team's doctrine.",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME (Red Team)",
-          "description": "Attack doctrine. Points per hex: new ground 3, friendly 1, enemy 6. An enemy hex is the biggest single score in the game, so FLAME wins by pushing into the other side's streets. Best for runners who like to take ground."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE (Blue Team)",
-          "description": "Hold doctrine. Points per hex: new ground 3, friendly 6, enemy 1. Re-running a hex your team already holds pays 6, once per hex per day, so WAVE wins by showing up every day on the same streets, together. Best for runners who like to defend."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS (Purple Team)",
-          "description": "Explore doctrine. Points per hex: new ground 6, friendly 2, enemy 2. A hex nobody has ever run, in any season, pays 6. Because the map persists between seasons, untouched ground only gets rarer. Best for runners who map out streets no one has run."
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "en",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is RunStrict?",
+          "name": "Is RunStrict free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict is a free location-based GPS running game where your physical runs capture hexagonal territory tiles on a real map of your city. Choose one of three teams — FLAME, WAVE, or CHAOS — at season registration and compete to control your city before the 40-day season ends in The Void reset. It uses Uber's H3 hex grid system with ~175m tiles."
+            "text": "Yes — RunStrict is free to download and run with on the App Store and Google Play, including Apple Watch and Wear OS companion apps."
           }
         },
         {
           "@type": "Question",
-          "name": "How does hex capture work in RunStrict?",
+          "name": "How does the 21-stage transformation work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As you run, RunStrict uses GPS to track your route in real-time. Every ~175m hexagonal tile (H3 resolution 9) you physically run through flips to your team's color. The last runner through a hex holds it. Keep your pace under 12 min/km (20-second moving average) to activate capture mode. Anti-cheat uses accelerometer verification and GPS accuracy checks."
+            "text": "Every accepted outdoor run of at least 1 km adds +1 lifetime body step per kilometer (leftover meters bank automatically). Across 300 steps and 21 real-video stages, both the man and his bedroom transform gradually from Bed Anchor to Living Statue."
           }
         },
         {
           "@type": "Question",
-          "name": "Is RunStrict free to play?",
+          "name": "What happens when I skip running days?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, RunStrict is completely free to download and play. Available now on iOS (App Store) and Android (Google Play)."
+            "text": "Every 3 full GMT+2 days without an accepted 1 km+ run costs 1 body step. Stay away long enough and the pizza boxes, soda cans, and extra weight creep back into his bedroom."
           }
         },
         {
           "@type": "Question",
-          "name": "What is The Void in RunStrict?",
+          "name": "Does my body reset when a 40-day season ends?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Void is the season reset event that occurs every 40 days. When The Void arrives, all season points, rankings and team assignments are wiped and every runner picks a team again. The hex map is not reset — the land remembers its last runner's team color — so the next season starts on contested ground. Your personal run history is preserved."
+            "text": "Never. Your body transformation is lifetime progress. Only the 40-day season kilometer leaderboard resets at midnight GMT+2 so everyone competes fresh for the Top 100 studio lineup."
           }
         },
         {
           "@type": "Question",
-          "name": "What teams can I join in RunStrict?",
+          "name": "Why does he shout and complain during my first kilometer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict has three teams, all chosen at season registration and locked for the season: FLAME (Red — attack: 3 points for new ground, 1 for a friendly hex, 6 for an enemy hex), WAVE (Blue — hold: 3 new, 6 friendly, 1 enemy), and CHAOS (Purple — explore: 6 new, 2 friendly, 2 enemy). Every team's split sums to 10. Friendly hexes pay once per hex per day."
+            "text": "Because starting a run is the hardest part. Slide Start and a red-and-blue siren beacon jolts him awake. He grumbles until you pass 1 km, then settles into steady breathing while your real voice coach handles km, pace, and heart rate. You can mute voices anytime."
           }
         },
         {
           "@type": "Question",
-          "name": "Is RunStrict available on iPhone and Android?",
+          "name": "What are the 3D props on the hexagon map?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict is available now on iOS (App Store, requires iOS 15+) and Android (Google Play, requires Android 10+), with brand-new Apple Watch (watchOS 10+) and Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) companion apps. GPS accuracy of 50m or better is required for hex capture."
+            "text": "Run through ~175 m H3 hexagons and you stamp them with your current stage's 3D prop — starting from junk food like a Cola Can or Pepperoni Pizza and upgrading to Water Bottles, Running Shoes, Hex Dumbbells, and a Golden Laurel Trophy."
           }
         },
         {
           "@type": "Question",
-          "name": "How is RunStrict different from Strava or Nike Run Club?",
+          "name": "Which smartwatches and health platforms are supported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Unlike Strava or Nike Run Club which focus on personal fitness tracking, RunStrict adds a competitive territory-capture game layer to running. Every run is a strategic move in a team-based territorial war — you flip hex tiles, score by your team's doctrine, and compete on leaderboards. It combines the physical activity of a running app with the strategy of a location-based game."
+            "text": "RunStrict works on iPhone (iOS 15+), Android (10+), Apple Watch (watchOS 10+), and Wear OS (3+, including Galaxy Watch and Pixel Watch), with Apple Health and Health Connect support."
           }
         },
         {
           "@type": "Question",
-          "name": "How is RunStrict different from Pokemon GO?",
+          "name": "Are my running routes or home address visible to others?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict requires actual running with pace verification (under 12 min/km), not just walking. It focuses on real athletic performance with anti-cheat measures including accelerometer verification and GPS accuracy checks. Territory is earned through physical running effort, not catching virtual creatures."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does RunStrict drain my phone battery?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. RunStrict uses battery-optimized 0.5 Hz GPS polling (once every 2 seconds) and syncs data only on app launch, resume, and run completion. There are no persistent WebSocket connections draining your battery."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you cheat in RunStrict with GPS spoofing?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. RunStrict uses multi-layer anti-cheat: 25 km/h speed cap, accelerometer verification to confirm physical movement, GPS accuracy must be ≤50m, and runners must keep their pace under 12 min/km for hex capture to activate. Points are also classified and scored server-side against the previous midnight's map snapshot."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where is RunStrict available?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrict works globally in any city with GPS coverage. The hex grid covers the entire planet. Available on iOS (App Store) and Android (Google Play) worldwide."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does scoring work in RunStrict?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every hex you cross is classified as new ground (never run by anyone, in any season), a friendly hex (already held by your team) or an enemy hex (held by another team). Your team's scoring table decides the points: FLAME 3 / 1 / 6, WAVE 3 / 6 / 1, CHAOS 6 / 2 / 2 for new / friendly / enemy. Friendly hexes pay once per hex per day; new and enemy hexes pay every run. There are no multipliers or buffs, and the table can be tuned server-side without an app update."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I switch teams in RunStrict?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Not during a season. You choose FLAME, WAVE or CHAOS when you register for a season and the choice is locked until The Void. Every new season starts with a fresh choice among all three teams."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does territory ownership work beyond a single hex?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hexes roll up into provinces, countries, regions and continents. A nightly batch at midnight GMT+2 decides who holds each level. Team color always shows who holds a hex; zoomed out to region level the map labels each region with the home province of the runners who hold the most ground, and at continent level it flies the flag of the nationality that holds the most. Ties keep the previous day's owner. Per-hex owner details are never shown."
+            "text": "No. RunStrict never publishes your GPS route line or exact address. Map hexagons show only the latest runner's stage prop and display name, and you can run in Guest Mode anytime."
           }
         }
       ]

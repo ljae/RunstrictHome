@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrict는 일상의 달리기를 팀 기반 영토 전쟁으로 바꾸는 위치 기반 GPS 러닝 게임을 만듭니다.",
+      "description": "RunStrict 속 게으른 실사 영상 캐릭터를 만나보세요. 러닝을 쉬면 방에 피자 박스가 쌓이고 배가 나오지만, 무시하고 달리면 침대 닻부터 살아있는 조각상까지 21단계로 변신합니다. iOS, Android, Apple Watch, Wear OS 무료 지원.",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrict는 당신의 발걸음이 육각형 영토를 점령하는 무료 GPS 러닝 게임입니다. 팀을 선택하고, 헥스를 뒤집고, 당신의 도시를 지배하세요.",
+      "inLanguage": "ko",
+      "description": "러닝을 쉬면 눈에 띄게 망가지고, 그래도 달리면 침대 닻에서 살아있는 조각상까지 21단계로 마지못해 변신하는 실사 영상 캐릭터 러닝 앱.",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict GPS 러닝 게임",
-      "description": "플레이어가 실제로 달려서 통과하며 육각형 영토 타일을 점령하는 무료 위치 기반 GPS 러닝 게임입니다. 시즌 등록 시 FLAME, WAVE, CHAOS 세 팀 중 하나를 선택합니다. 모든 팀은 같은 10점을 새 땅 / 아군 / 적군 헥스에 나눠 가지므로, 팀이 곧 당신의 득점 교리입니다. 40일 시즌이 The Void에서 리셋되기 전에 존, 구역, 프로빈스 리더보드에서 경쟁하세요. Uber의 H3 헥스 그리드 해상도 9(약 175m 타일)를 사용하며, 헥스는 프로빈스, 국가, 리전, 대륙으로 쌓여 올라갑니다. 가속도계와 GPS 정확도 검사로 치트를 방지합니다.",
+      "inLanguage": "ko",
+      "description": "RunStrict 속 게으른 실사 영상 캐릭터를 만나보세요. 러닝을 쉬면 방에 피자 박스가 쌓이고 배가 나오지만, 무시하고 달리면 침대 닻부터 살아있는 조각상까지 21단계로 변신합니다. iOS, Android, Apple Watch, Wear OS 무료 지원.",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "H3 헥스 그리드(약 175m 타일)에서의 GPS 영토 점령",
-        "시즌 시작 시 선택하는 세 팀: FLAME(레드, 공격 3/1/6), WAVE(블루, 수성 3/6/1), CHAOS(퍼플, 탐험 6/2/2) — 새 땅 / 아군 / 적군 헥스당 점수",
-        "40일 경쟁 시즌: 포인트, 순위, 팀 선택은 The Void에서 리셋되고 헥스 지도는 시즌을 넘어 유지",
-        "영토 사다리: 헥스 → 프로빈스 → 국가 → 리전 → 대륙, 리전 라벨과 대륙 국기로 선두 홈 프로빈스와 국적 표시",
-        "계층별 리더보드: 존, 구역, 프로빈스",
-        "치트 방지: 가속도계 검증, GPS 정확도 ≤50m, 25 km/h 속도 제한, 12 min/km보다 빠른 페이스에서만 점령",
-        "배터리 최적화 0.5 Hz GPS 폴링",
-        "페이스 일관성 점수(CV 기반 안정성 지표)",
-        "프라이버시 우선: 헥스 데이터에 러너 ID 없음, 소유권은 팀 색·프로빈스 이름·국기로만 표시",
-        "손목에서 실시간 페이스와 헥스 점령 알림을 제공하는 Apple Watch(watchOS 10+) 및 Wear OS(Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) 컴패니언"
-      ],
-      "keywords": "GPS 러닝 게임, 위치 기반 러닝 게임, 게임화된 러닝 앱, 영토 점령 러닝, 헥스 영토 게임, 팀 러닝 경쟁, 피트니스 게임 앱, 러닝 챌린지 앱, 경쟁 러닝 앱, Strava 대안 게임, Pokemon GO 같은 러닝 게임, 2026 최고의 러닝 게임"
-    },
-    {
-      "@type": "HowTo",
-      "name": "RunStrict 플레이 방법 — GPS 영토 점령 러닝 게임",
-      "description": "RunStrict GPS 러닝 게임에서 달리며 육각형 영토 타일을 점령하는 방법을 알아보세요. 신발 끈을 매는 것부터 팀의 점수 배분으로 득점하기까지 네 가지 간단한 단계.",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "GPS 추적과 함께 달리기 시작",
-          "text": "RunStrict를 열고 달리기를 시작하세요. GPS가 경로를 실시간으로 추적합니다. 헥스 점령 모드를 활성화하려면 20초 이동 평균 페이스를 12 min/km보다 빠르게 유지하세요. 치트 방지 기능이 가속도계로 실제 움직임을 검증합니다.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "육각형 영토 타일 뒤집기",
-          "text": "당신이 실제로 달려서 통과하는 약 175m 육각형 타일(Uber H3 해상도 9)마다 당신 팀의 색으로 뒤집힙니다 — FLAME (레드), WAVE (블루), 또는 CHAOS (퍼플). 헥스를 마지막으로 통과한 러너가 그것을 차지합니다.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "도시 지도 지배하기",
-          "text": "헥스는 프로빈스, 국가, 리전, 대륙으로 쌓여 올라갑니다. 지도를 축소하면 각 리전을 차지한 러너들의 홈 프로빈스 이름이 표시되고, 각 대륙을 차지한 국적의 국기가 걸립니다. 존, 구역, 프로빈스 리더보드를 오르세요.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "점수 배분으로 득점하기",
-          "text": "당신이 지나는 모든 헥스는 새 땅(아무도 달린 적 없음), 아군 헥스(이미 우리 팀 것), 적군 헥스 중 하나입니다. 모든 팀은 같은 10점을 이 셋에 나눠 갖습니다: FLAME 3 / 1 / 6(공격), WAVE 3 / 6 / 1(수성), CHAOS 6 / 2 / 2(탐험). 아군 헥스는 헥스당 하루 한 번, 새 땅과 적군 헥스는 매 런마다 점수가 됩니다. 배수는 없습니다 — 이 표가 규칙의 전부입니다.",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "RunStrict 팀 비교",
-      "description": "RunStrict의 세 팀 비교: FLAME(레드), WAVE(블루), CHAOS(퍼플). 모든 팀은 같은 10점을 새 땅, 아군, 적군 헥스에 나눠 가지며, 그 배분이 팀의 교리입니다.",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME (레드 팀)",
-          "description": "공격 교리. 헥스당 점수: 새 땅 3, 아군 1, 적군 6. 적군 헥스는 게임에서 가장 큰 단일 점수이므로 FLAME은 상대 진영으로 밀고 들어가서 이깁니다. 땅을 빼앗는 걸 좋아하는 러너에게 최적."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE (블루 팀)",
-          "description": "수성 교리. 헥스당 점수: 새 땅 3, 아군 6, 적군 1. 우리 팀이 이미 가진 헥스를 다시 달리면 헥스당 하루 한 번 6점이므로 WAVE는 매일 같은 거리에 함께 나타나서 이깁니다. 지키는 걸 좋아하는 러너에게 최적."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS (퍼플 팀)",
-          "description": "탐험 교리. 헥스당 점수: 새 땅 6, 아군 2, 적군 2. 어떤 시즌에도 아무도 달린 적 없는 헥스가 6점입니다. 지도는 시즌을 넘어 유지되므로 손대지 않은 땅은 점점 희귀해집니다. 아무도 달리지 않은 길을 개척하는 러너에게 최적."
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "ko",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "RunStrict란 무엇인가요?",
+          "name": "RunStrict는 무료인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict는 당신의 실제 달리기가 당신 도시의 실제 지도 위에서 육각형 영토 타일을 점령하는 무료 위치 기반 GPS 러닝 게임입니다. FLAME, WAVE, CHAOS 세 팀 중 하나를 선택하고, 40일 시즌이 The Void 리셋으로 끝나기 전에 당신의 도시를 장악하기 위해 경쟁하세요. Uber의 H3 헥스 그리드 시스템을 약 175m 타일로 사용합니다."
+            "text": "네, App Store 및 Google Play에서 무료로 다운로드해 달릴 수 있으며 Apple Watch와 Wear OS 동반 앱도 포함됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict에서 헥스 점령은 어떻게 작동하나요?",
+          "name": "21단계 캐릭터 변신은 어떻게 작동하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GPS가 당신의 경로를 실시간으로 추적합니다. 실제로 달려 지나가는 모든 ~175m 육각형 타일이 당신 팀의 색으로 뒤집힙니다. 마지막에 지나간 러너가 그 헥스를 차지합니다. 12 min/km보다 빠른 페이스를 유지해 점령 모드를 활성화하세요. 스푸핑은 불가 — 가속도계 검증이 치터를 막습니다."
+            "text": "1 km 이상 인정 야외 러닝마다 1 km당 평생 스텝 +1이 올라갑니다(남은 미터는 자동 적립). 300스텝과 21개의 실사 영상 단계를 거치며 캐릭터와 침실이 침대 닻에서 살아있는 조각상으로 변합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict는 무료로 플레이할 수 있나요?",
+          "name": "러닝을 쉬면 어떻게 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네, RunStrict는 완전히 무료로 다운로드하고 플레이할 수 있습니다. 지금 iOS (App Store)와 Android (Google Play)에서 이용할 수 있습니다."
+            "text": "1 km 이상 러닝 없이 GMT+2 기준 만 3일이 지날 때마다 1스텝씩 내려갑니다. 오래 쉴수록 피자 박스, 캔 쓰레기, 뱃살이 다시 침실로 돌아옵니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict의 The Void란 무엇인가요?",
+          "name": "40일 시즌이 끝나면 내 몸도 초기화되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Void는 40일마다 찾아오는 시즌 종료 리셋입니다. 모든 포인트, 순위, 팀 선택이 지워지고 모두가 팀을 다시 고릅니다. 지도 자체는 리셋되지 않습니다 — 땅은 마지막 러너를 기억합니다 — 그래서 다음 시즌은 이미 경합 중인 땅에서 시작하고, 정말로 손대지 않은 헥스는 점점 희귀해집니다."
+            "text": "아니요. 몸의 변신은 평생 누적됩니다. 40일마다 자정(GMT+2)에 시즌 킬로미터 랭킹만 초기화되어 누구나 TOP 100 스튜디오 라인업에 새로 도전할 수 있습니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict에서 어떤 팀에 가입할 수 있나요?",
+          "name": "러닝 시작할 때 왜 소리를 지르고 불평하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "모든 팀은 같은 10점을 세 종류의 헥스에 나눠 갖습니다. 공격을 좋아한다면 FLAME — 적군 헥스 6점, 새 땅 3점, 아군 1점. 지키는 걸 좋아한다면 WAVE — 아군 헥스 6점(헥스당 하루 한 번), 새 땅 3점, 적군 1점. 탐험을 좋아한다면 CHAOS — 아무도 달린 적 없는 헥스 6점, 나머지는 2점. 등록할 때 한 번 고르면 The Void까지 고정됩니다."
+            "text": "러닝에서 가장 힘든 순간이 바로 시작이기 때문입니다. 시작을 밀면 경광등이 그를 깨우고, 첫 1 km 동안 투덜대다가 1 km를 넘기면 조용히 숨을 고릅니다. 음성 음소거도 언제든 가능합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict는 iPhone과 Android에서 이용할 수 있나요?",
+          "name": "헥사곤 지도에 찍히는 3D 아이템은 무엇인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict는 지금 iOS (App Store, iOS 15+ 필요)와 Android (Google Play, Android 10+ 필요)에서 이용할 수 있으며, 완전히 새로운 Apple Watch (watchOS 10+) 및 Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) 컴패니언 앱도 제공합니다. 헥스 점령에는 50m 이하의 GPS 정확도가 필요합니다."
+            "text": "약 175 m H3 헥사곤을 달려 통과하면 현재 단계의 3D 도장이 찍힙니다. 콜라 캔과 피자에서 시작해 물병, 러닝화, 덤벨, 황금 월계관 트로피로 업그레이드됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict는 Strava나 Nike Run Club과 어떻게 다른가요?",
+          "name": "어떤 스마트워치와 건강 플랫폼을 지원하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Strava와 Nike Run Club은 개인 피트니스 추적에 집중합니다 — 거리, 페이스, 심박수. RunStrict는 그 위에 경쟁적인 영토 점령 게임 레이어를 더합니다. 모든 러닝이 팀 기반 영토 전쟁의 전략적 한 수가 되어, 헥스 타일을 뒤집고, 팀의 교리에 따라 점수를 얻고, 계층별 리더보드에서 경쟁합니다. Strava와 Risk가 만났다고 생각하면 됩니다."
+            "text": "iPhone(iOS 15+), Android(10+), Apple Watch(watchOS 10+), Wear OS(3+ · Galaxy Watch, Pixel Watch)를 지원하며 Apple Health 및 Health Connect와 연동됩니다."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict는 Pokemon GO와 어떻게 다른가요?",
+          "name": "내 러닝 경로와 집 주소가 다른 사람에게 보이나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict는 위치 기반이라는 개념은 공유하지만, 페이스 검증(12 min/km 이내)이 있는 실제 러닝이 필요합니다. 가상의 생물은 없습니다 — 실제 운동으로 도시 지도 위의 진짜 영토 타일을 점령합니다. 가속도계 검증을 포함한 치트 방지 장치가 실제 러닝만 인정되도록 보장합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrict가 내 휴대폰 배터리를 소모하나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "아니요. RunStrict는 배터리 최적화 0.5 Hz GPS 폴링(2초마다 한 번)을 사용하며 앱 실행, 재개, 달리기 완료 시에만 데이터를 동기화합니다. 배터리를 소모하는 지속적인 WebSocket 연결이 없습니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "GPS 스푸핑으로 RunStrict에서 부정행위를 할 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "불가능합니다. RunStrict는 다층 치트 방지 체계를 사용합니다: 25 km/h 속도 제한, 실제 움직임을 확인하는 가속도계 검증, GPS 정확도 ≤50m, 그리고 12 min/km보다 빠른 페이스에서만 헥스 점령이 활성화됩니다. 점수 역시 전날 자정 지도 스냅샷을 기준으로 서버에서 분류·계산됩니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrict는 어디서 이용할 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrict는 GPS 커버리지가 있는 전 세계 모든 도시에서 작동합니다. 헥스 그리드는 지구 전체를 덮습니다. 전 세계의 iOS (App Store)와 Android (Google Play)에서 이용할 수 있습니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "점수는 어떻게 계산되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "당신이 지나는 모든 헥스는 세 종류 중 하나입니다: 새 땅(아무도 달린 적 없음), 아군 헥스(우리 팀이 이미 보유), 적군 헥스. 팀별 표가 점수를 정합니다 — 새 땅 / 아군 / 적군 순으로 FLAME 3 / 1 / 6, WAVE 3 / 6 / 1, CHAOS 6 / 2 / 2. 아군 헥스는 헥스당 하루 한 번만, 새 땅과 적군 헥스는 매 런마다 점수가 됩니다. 배수도 버프도 없습니다 — 이 표가 규칙의 전부입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "팀을 바꿀 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "시즌 중에는 불가능합니다. 등록할 때 FLAME, WAVE, CHAOS 중 하나를 고르면 The Void까지 고정됩니다. 새 시즌마다 세 팀 중에서 다시 자유롭게 고릅니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "리전이나 대륙은 누가 차지하나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "헥스는 프로빈스, 국가, 리전, 대륙으로 쌓여 올라가며, 매일 자정(GMT+2)에 정산됩니다. 헥스의 주인은 언제나 팀 색으로 표시됩니다. 리전 단위로 축소하면 그곳에서 가장 많은 땅을 차지한 러너들의 홈 프로빈스 이름이 표시되고, 대륙 단위로 축소하면 가장 많이 차지한 국적의 국기가 걸립니다. 동점이면 어제의 주인이 유지됩니다. 개인 단위로는 아무것도 표시되지 않습니다."
+            "text": "아니요. GPS 경로선이나 정확한 집 주소는 절대 공개되지 않습니다. 지도 헥사곤에는 최근 통과한 러너의 단계 도장과 닉네임만 표시되며, 언제든 게스트 모드로 달릴 수 있습니다."
           }
         }
       ]

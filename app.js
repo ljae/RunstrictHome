@@ -1,723 +1,785 @@
 /**
- * RunStrict Marketing Homepage — app.js
- * Hero hex field (canvas, no dependencies), scroll effects, season clock,
- * reveals and the small UI behaviours. No external map libraries.
+ * RunStrict Homepage — app.js
+ * Interactive video-man phone demo (Poke + Siren Start), 21-stage transformation
+ * explorer, Studio Full-Body Ranking Lineup & VS duel, 40-day GMT+2 season clock.
  */
 
 'use strict';
 
-// ═══════════════════════════════════════════════════════════════
-// UI UTILITIES
-// ═══════════════════════════════════════════════════════════════
+(function () {
+  // Resolve asset base safely for root ("/") and locale subdirectories ("/ko/", etc.)
+  const LOCALE_RE = /^\/(ko|ja|es|fr|de|it|pt-br|ru|ar|hi)(\/|$)/i;
+  const ASSET_BASE = LOCALE_RE.test(window.location.pathname) ? '/assets/man/' : 'assets/man/';
 
-/** Scroll-reveal animation observer */
-function initReveal() {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-  );
-
-  document.querySelectorAll('.reveal, .reveal-scale, .reveal-left, .reveal-right, .reveal-stagger, .reveal-step, .reveal-tilt').forEach(el => observer.observe(el));
-}
-
-// ═══════════════════════════════════════════════════════════════
-// LETTER-BY-LETTER HERO TITLE ANIMATION
-// ═══════════════════════════════════════════════════════════════
-function initCharReveal() {
-  const title = document.getElementById('heroTitle');
-  if (!title) return;
-
-  // Process only direct text nodes, skip children like .title-gradient
-  // which use background-clip:text and break when split into char spans
-  const walker = document.createTreeWalker(title, NodeFilter.SHOW_TEXT, {
-    acceptNode: function(node) {
-      // Skip text inside .title-gradient (gradient-clip breaks with char spans)
-      if (node.parentElement.closest('.title-gradient')) return NodeFilter.FILTER_REJECT;
-      return NodeFilter.FILTER_ACCEPT;
+  // Load localized dynamic strings embedded by index.html / build-i18n.js
+  function loadI18nData() {
+    const el = document.getElementById('rs-i18n');
+    if (!el) return null;
+    try {
+      return JSON.parse(el.textContent);
+    } catch (e) {
+      return null;
     }
-  });
-
-  let charIdx = 0;
-  const textNodes = [];
-  while (walker.nextNode()) textNodes.push(walker.currentNode);
-
-  textNodes.forEach(node => {
-    const text = node.textContent;
-    if (!text.trim()) return;
-    const frag = document.createDocumentFragment();
-    for (let i = 0; i < text.length; i++) {
-      const ch = text[i];
-      if (ch === ' ' || ch === '\n') {
-        frag.appendChild(document.createTextNode(ch));
-        continue;
-      }
-      const span = document.createElement('span');
-      span.className = 'char';
-      span.style.setProperty('--d', (0.3 + charIdx * 0.04) + 's');
-      span.textContent = ch;
-      frag.appendChild(span);
-      charIdx++;
-    }
-    node.parentNode.replaceChild(frag, node);
-  });
-
-  // Animate .title-gradient as a whole block instead
-  const gradientSpan = title.querySelector('.title-gradient');
-  if (gradientSpan) {
-    const delay = 0.3 + charIdx * 0.04;
-    gradientSpan.style.opacity = '0';
-    gradientSpan.style.transform = 'translateY(40px)';
-    gradientSpan.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    gradientSpan.style.transitionDelay = delay + 's';
-    requestAnimationFrame(() => {
-      gradientSpan.style.opacity = '1';
-      gradientSpan.style.transform = 'translateY(0)';
-    });
   }
-}
 
-// ═══════════════════════════════════════════════════════════════
-// SCROLL-DRIVEN HERO PARALLAX + NAV + PROGRESS BAR
-// ═══════════════════════════════════════════════════════════════
-function initScrollEffects() {
-  const scrollFill = document.getElementById('scrollProgressFill');
-  const mainNav = document.getElementById('mainNav');
-  const proofBar = document.querySelector('.proof-bar');
+  const I18N = loadI18nData() || {};
+  const STAGE_CODES = [
+    'F05','F04','F03','F02','F01',
+    'L01','L02','L03','L04','L05','L06','L07','L08','L09','L10','L11',
+    'M01','M02','M03','M04','M05'
+  ];
 
-  let lastScrollY = 0;
-  let ticking = false;
+  // Shared user stage index (synced between Stage Slider and VS Duel "YOU")
+  let currentUserStage = 5; // Default Stage 06 (L01 · Couch Fossil) for VS "YOU"
 
-  function onScroll() {
-    const scrollY = window.scrollY;
-    const vh = window.innerHeight;
-    const docHeight = document.documentElement.scrollHeight - vh;
+  // ═══════════════════════════════════════════════════════════════
+  // 1. AUTO-RENEWING 40-DAY SEASON CLOCK (GMT+2)
+  // ═══════════════════════════════════════════════════════════════
+  window.RunStrictSeason = function computeSeason() {
+    const DAY_MS = 86400000;
+    const SEASON_DAYS = 40;
+    const SEASON_MS = SEASON_DAYS * DAY_MS;
+    const ANCHOR_START = new Date('2026-06-11T00:00:00+02:00').getTime();
+    const ANCHOR_NUMBER = 5;
 
-    // ── Progress bar ──
-    if (scrollFill) {
-      const progress = Math.min(scrollY / docHeight, 1);
-      scrollFill.style.width = (progress * 100) + '%';
+    const now = Date.now();
+    let cycles = Math.floor((now - ANCHOR_START) / SEASON_MS);
+    if (cycles < 0) cycles = 0;
+    const startMs = ANCHOR_START + cycles * SEASON_MS;
+    const endMs = startMs + SEASON_MS;
+    const msLeft = Math.max(0, endMs - now);
+
+    return {
+      number: ANCHOR_NUMBER + cycles,
+      dayNum: Math.min(SEASON_DAYS, Math.floor((now - startMs) / DAY_MS) + 1),
+      daysLeft: Math.floor(msLeft / DAY_MS),
+      hoursLeft: Math.floor((msLeft % DAY_MS) / 3600000),
+      minsLeft: Math.floor((msLeft % 3600000) / 60000),
+      pct: Math.min(100, Math.max(4, Math.round(((now - startMs) / SEASON_MS) * 100)))
+    };
+  };
+
+  function initSeasonClock() {
+    const set = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+    function tick() {
+      const s = window.RunStrictSeason();
+      const sNum = String(s.number).padStart(2, '0');
+      const dNum = String(s.dayNum).padStart(2, '0');
+      set('tsSeason', 'S' + sNum);
+      set('tsDay', dNum + '/40');
+      set('tsDaysLeft', String(s.daysLeft).padStart(2, '0') + 'D');
+      set('seasonNumLabel', 'S' + sNum);
+      set('countDays', String(s.daysLeft).padStart(2, '0'));
+      set('countHours', String(s.hoursLeft).padStart(2, '0'));
+      set('countMins', String(s.minsLeft).padStart(2, '0'));
+      const bar = document.getElementById('seasonBarFill');
+      if (bar) bar.style.width = s.pct + '%';
+    }
+    tick();
+    setInterval(tick, 30000);
+  }
+
+  // ═══════════════════════════════════════════════════════════════
+  // 2. HERO INTERACTIVE VIDEO-MAN PHONE DEMO
+  // ═══════════════════════════════════════════════════════════════
+  function initPhoneDemo() {
+    const hero = document.getElementById('hero');
+    const frame = document.getElementById('phoneFrame');
+    const screen = document.getElementById('phoneScreen');
+    const video = document.getElementById('phoneVideo');
+    const stageToggle = document.getElementById('phoneStageToggle');
+    const stageToggleText = document.getElementById('phoneStageToggleText');
+    const soundBtn = document.getElementById('phoneSoundBtn');
+    const pokeBtn = document.getElementById('phonePokeBtn');
+    const sirenBtn = document.getElementById('phoneSirenBtn');
+    const sirenBtnText = document.getElementById('phoneSirenBtnText');
+    const statusLine = document.getElementById('phoneStatusLine');
+    const bubble = document.getElementById('phoneBubble');
+    const bubbleText = document.getElementById('phoneBubbleText');
+    const runHud = document.getElementById('phoneRunHud');
+    const runKmEl = document.getElementById('phoneRunKm');
+    const runPaceEl = document.getElementById('phoneRunPace');
+    const runTimeEl = document.getElementById('phoneRunTime');
+
+    if (!video || !frame) return;
+
+    const ui = I18N.phone || {};
+    const pokeLines = ui.pokeLines || [
+      'Seriously?! Now?! 😤',
+      '5 more minutes... 😴',
+      'My bed is still warm. 🛌',
+      'Outside is overrated. 🙄'
+    ];
+    const complaintLines = ui.complaintLines || [
+      'Why force me to run now?! 😫',
+      'I hate running. 😤',
+      'Let\'s go back now. 🛌',
+      'Okay. Okay. Just... breathe. 😮‍💨'
+    ];
+    const shoutLine = ui.shoutLine || 'Fine! FINE! I\'m going! 🚨';
+    const labelStart = ui.btnStart || 'Siren Start';
+    const labelStop = ui.btnStop || 'End Run';
+    const statusSleep = ui.statusSleep || 'Asleep in bed · Tap him to poke';
+    const statusPoke = ui.statusPoke || 'Woken up · Not happy about it';
+    const statusSiren = ui.statusSiren || 'Siren beacon triggered · Waking up!';
+    const statusRun = ui.statusRun || 'Street chase · Synced to your pace';
+    const statusHome = ui.statusHome || 'Trudging back to bed...';
+    const labelLookF05 = ui.lookF05 || '01 · Bed Anchor';
+    const labelLookM05 = ui.lookM05 || '21 · Living Statue';
+
+    let look = 'f05'; // 'f05' or 'm05'
+    let phase = 'sleep'; // 'sleep' | 'poke' | 'siren' | 'shout' | 'lunge' | 'run' | 'home'
+    let soundOn = false;
+    let bubbleTimer = null;
+    let runTicker = null;
+    let runSeconds = 0;
+    let runMeters = 0;
+    let pokeIdx = 0;
+    let complaintIdx = 0;
+
+    // Optional real ElevenLabs voice clips (played ONLY when user turns sound on)
+    const audioPoke = new Audio(ASSET_BASE + 'audio/poke_shout.mp3');
+    const audioRunShout = new Audio(ASSET_BASE + 'audio/run_shout.mp3');
+    audioPoke.preload = 'none';
+    audioRunShout.preload = 'none';
+
+    function playSound(audioObj) {
+      if (!soundOn) return;
+      try {
+        audioObj.currentTime = 0;
+        audioObj.play().catch(() => {});
+      } catch (e) {}
     }
 
-    // ── Nav hide/show + scroll state ──
-    if (mainNav) {
-      if (scrollY > 100) {
-        mainNav.classList.add('nav-scrolled');
+    function showBubble(msg, ms) {
+      if (!bubble || !bubbleText) return;
+      clearTimeout(bubbleTimer);
+      bubbleText.textContent = msg;
+      bubble.classList.add('show');
+      if (ms > 0) {
+        bubbleTimer = setTimeout(() => bubble.classList.remove('show'), ms);
+      }
+    }
+
+    function hideBubble() {
+      clearTimeout(bubbleTimer);
+      if (bubble) bubble.classList.remove('show');
+    }
+
+    function setSirenLights(on) {
+      frame.classList.toggle('siren-on', on);
+      if (hero) hero.classList.toggle('siren-active', on);
+    }
+
+    function stopRunTicker() {
+      if (runTicker) {
+        clearInterval(runTicker);
+        runTicker = null;
+      }
+      if (runHud) runHud.classList.remove('show');
+    }
+
+    function startRunTicker() {
+      stopRunTicker();
+      runSeconds = 0;
+      runMeters = 120;
+      complaintIdx = 0;
+      if (runHud) runHud.classList.add('show');
+      updateRunHud();
+      showBubble(complaintLines[0], 3400);
+      runTicker = setInterval(() => {
+        runSeconds += 1;
+        runMeters += 3.1;
+        updateRunHud();
+        if (runSeconds % 4 === 0) {
+          complaintIdx = (complaintIdx + 1) % complaintLines.length;
+          showBubble(complaintLines[complaintIdx], 3200);
+        }
+      }, 1000);
+    }
+
+    function updateRunHud() {
+      if (runKmEl) runKmEl.textContent = (runMeters / 1000).toFixed(2);
+      if (runPaceEl) runPaceEl.textContent = look === 'm05' ? "4'38\"" : "6'42\"";
+      if (runTimeEl) {
+        const m = String(Math.floor(runSeconds / 60)).padStart(2, '0');
+        const s = String(runSeconds % 60).padStart(2, '0');
+        runTimeEl.textContent = m + ':' + s;
+      }
+    }
+
+    function playClip(file, loop) {
+      const src = ASSET_BASE + 'video/' + file;
+      video.loop = !!loop;
+      if (!video.src.endsWith(src)) {
+        video.src = src;
       } else {
-        mainNav.classList.remove('nav-scrolled');
+        video.currentTime = 0;
       }
-
-      if (scrollY > 300 && scrollY > lastScrollY + 8) {
-        mainNav.classList.add('nav-hidden');
-      } else if (scrollY < lastScrollY - 8 || scrollY < 100) {
-        mainNav.classList.remove('nav-hidden');
-      }
+      const p = video.play();
+      if (p && p.catch) p.catch(() => {});
     }
 
-    // ── Proof bar animate ──
-    if (proofBar) {
-      const proofRect = proofBar.getBoundingClientRect();
-      if (proofRect.top < vh * 0.9) {
-        proofBar.classList.add('visible');
-      }
+    function enterSleep() {
+      phase = 'sleep';
+      setSirenLights(false);
+      stopRunTicker();
+      hideBubble();
+      if (sirenBtn) sirenBtn.classList.remove('running');
+      if (sirenBtnText) sirenBtnText.textContent = labelStart;
+      if (statusLine) statusLine.textContent = statusSleep;
+      playClip(look + '_sleep.mp4', true);
     }
 
-    // ── Section indicators ──
-    updateSectionIndicators(scrollY, vh);
+    function triggerPoke() {
+      if (phase !== 'sleep') return;
+      phase = 'poke';
+      frame.classList.remove('shake');
+      void frame.offsetWidth;
+      frame.classList.add('shake');
+      setTimeout(() => frame.classList.remove('shake'), 500);
 
-    lastScrollY = scrollY;
-    ticking = false;
-  }
-
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      requestAnimationFrame(onScroll);
-      ticking = true;
+      const line = pokeLines[pokeIdx % pokeLines.length];
+      pokeIdx++;
+      showBubble(line, 3600);
+      if (statusLine) statusLine.textContent = statusPoke;
+      playClip(look + '_poke.mp4', false);
+      setTimeout(() => {
+        if (phase === 'poke') playSound(audioPoke);
+      }, 360);
     }
-  }, { passive: true });
 
-  // Initial call
-  requestAnimationFrame(onScroll);
-}
-
-// ═══════════════════════════════════════════════════════════════
-// SECTION INDICATORS
-// ═══════════════════════════════════════════════════════════════
-function updateSectionIndicators(scrollY, vh) {
-  const indicators = document.querySelectorAll('.sec-indicator');
-  if (!indicators.length) return;
-
-  const sections = ['hero', 'athlete', 'how-it-works', 'teams', 'season', 'download'];
-  let activeIdx = 0;
-
-  sections.forEach((id, i) => {
-    const el = document.getElementById(id);
-    if (el && el.getBoundingClientRect().top <= vh * 0.5) {
-      activeIdx = i;
-    }
-  });
-
-  indicators.forEach((ind, i) => {
-    ind.classList.toggle('active', i === activeIdx);
-  });
-}
-
-function initSectionIndicators() {
-  document.querySelectorAll('.sec-indicator').forEach(ind => {
-    ind.addEventListener('click', () => {
-      const targetId = ind.dataset.target;
-      const el = document.getElementById(targetId);
-      if (el) {
-        const top = el.offsetTop - 60;
-        window.scrollTo({ top, behavior: 'smooth' });
-      }
-    });
-  });
-}
-
-// ═══════════════════════════════════════════════════════════════
-// ANIMATED NUMBER COUNT-UP ON SCROLL
-// ═══════════════════════════════════════════════════════════════
-function initCountUp() {
-  const proofNums = document.querySelectorAll('.proof-num');
-  let counted = false;
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !counted) {
-        counted = true;
-        proofNums.forEach(el => {
-          const text = el.textContent.replace(/,/g, '');
-          const target = parseInt(text);
-          if (isNaN(target)) return; // skip non-numeric like "Season 2"
-          animateNumber(el, 0, target, 1200);
-        });
-      }
-    });
-  }, { threshold: 0.3 });
-
-  const proofBar = document.querySelector('.proof-bar');
-  if (proofBar) observer.observe(proofBar);
-}
-
-function animateNumber(el, start, end, duration) {
-  const startTime = performance.now();
-  function step(now) {
-    const elapsed = now - startTime;
-    const progress = Math.min(elapsed / duration, 1);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    const value = Math.round(start + (end - start) * eased);
-    el.textContent = value.toLocaleString();
-    if (progress < 1) requestAnimationFrame(step);
-  }
-  requestAnimationFrame(step);
-}
-
-// ═══════════════════════════════════════════════════════════════
-// MOUSE-TRACKING 3D TILT + SHINE FOR TEAM CARDS
-// ═══════════════════════════════════════════════════════════════
-function initTiltCards() {
-  document.querySelectorAll('[data-tilt]').forEach(card => {
-    card.addEventListener('mousemove', (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width;
-      const y = (e.clientY - rect.top) / rect.height;
-      const rotateY = (x - 0.5) * 16;  // ±8deg
-      const rotateX = (0.5 - y) * 12;  // ±6deg
-      card.style.transform = 'perspective(600px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) scale(1.02)';
-      card.style.setProperty('--mx', (x * 100) + '%');
-      card.style.setProperty('--my', (y * 100) + '%');
-    });
-
-    card.addEventListener('mouseleave', () => {
-      card.style.transform = '';
-      card.style.setProperty('--mx', '50%');
-      card.style.setProperty('--my', '50%');
-    });
-  });
-}
-
-// ═══════════════════════════════════════════════════════════════
-// HERO HEX FIELD
-// A honeycomb fills the hero. One runner at a time crosses it, flipping
-// hexes to their team colour; every flip scores from the live table
-// (new / friendly / enemy) and pops the points. Painted hexes persist and
-// age — the land remembers. Canvas only, no libraries. Static under
-// prefers-reduced-motion; paused while off-screen or tab hidden.
-// ═══════════════════════════════════════════════════════════════
-function initHeroField() {
-  const canvas = document.getElementById('heroField');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-
-  const TEAM = { red: '#FF3B30', blue: '#1E90FF', purple: '#C86BFF' };
-  const TABLE = {
-    red:    { new: 3, friendly: 1, enemy: 6 },
-    blue:   { new: 3, friendly: 6, enemy: 1 },
-    purple: { new: 6, friendly: 2, enemy: 2 },
-  };
-  const ORDER = ['red', 'blue', 'purple'];
-  const CREAM = '#F2EEE5';
-  const STEP_MS = 105;          // one hex per step — a runner's cadence
-  const POP_MS = 420;           // flip pop duration
-  const FLOAT_MS = 900;         // "+N" rise/fade duration
-  const AGE_MS = 40000;         // fresh → aged colour over this long
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  let W = 0, H = 0, R = 16, hw = 0, cols = 0, rows = 0, bandRows = 0;
-  let grid = null;              // offscreen: the empty honeycomb, drawn once
-  const painted = new Map();    // key "c,r" → { team, t }
-  const floats = [];            // { x, y, text, color, t }
-  let trail = null;             // { team, path: [[c,r]...], i, nextAt }
-  let teamIdx = 0;
-  let running = false, rafId = 0, lastFrame = 0, nextTrailAt = 0;
-
-  const key = (c, r) => c + ',' + r;
-  // pointy-top, odd-r offset layout
-  const cx = (c, r) => c * hw + (r & 1 ? hw / 2 : 0);
-  const cy = (r) => r * 1.5 * R;
-  const NEIGH_EVEN = [[1, 0], [-1, 0], [0, -1], [-1, -1], [0, 1], [-1, 1]];
-  const NEIGH_ODD  = [[1, 0], [-1, 0], [1, -1], [0, -1], [1, 1], [0, 1]];
-  const inBand = (c, r) => c >= 0 && c < cols && r >= 0 && r < bandRows;
-
-  function hexPath(x, y, r) {
-    ctx.beginPath();
-    for (let i = 0; i < 6; i++) {
-      const a = Math.PI / 180 * (60 * i - 30);
-      const px = x + r * Math.cos(a), py = y + r * Math.sin(a);
-      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-    }
-    ctx.closePath();
-  }
-
-  function layout() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = canvas.clientWidth; H = canvas.clientHeight;
-    if (!W || !H) return;
-    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    R = W < 768 ? 13 : 16;
-    hw = Math.sqrt(3) * R;
-    cols = Math.ceil(W / hw) + 1;
-    rows = Math.ceil(H / (1.5 * R)) + 1;
-    // Trails stay above the headline, wherever it lands (locale, wrap, viewport).
-    const hero = canvas.closest('.hero'), title = document.getElementById('heroTitle');
-    let titleTop = H * 0.5;
-    if (hero && title) titleTop = Math.max(H * 0.28, title.getBoundingClientRect().top - hero.getBoundingClientRect().top);
-    hero && hero.style.setProperty('--veil-top', Math.round(titleTop - 60) + 'px');
-    bandRows = Math.max(6, Math.floor((titleTop - 48) / (1.5 * R)));
-
-    grid = document.createElement('canvas');
-    grid.width = canvas.width; grid.height = canvas.height;
-    const g = grid.getContext('2d');
-    g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    g.strokeStyle = 'rgba(255,255,255,0.055)';
-    g.lineWidth = 1;
-    for (let r = 0; r < rows; r++) {
-      for (let c = 0; c < cols; c++) {
-        const x = cx(c, r), y = cy(r);
-        g.beginPath();
-        for (let i = 0; i < 6; i++) {
-          const a = Math.PI / 180 * (60 * i - 30);
-          const px = x + (R - 1.5) * Math.cos(a), py = y + (R - 1.5) * Math.sin(a);
-          if (i === 0) g.moveTo(px, py); else g.lineTo(px, py);
+    function triggerSirenStart() {
+      if (phase === 'siren' || phase === 'shout' || phase === 'lunge' || phase === 'run') {
+        // End Run -> go home
+        stopRunTicker();
+        setSirenLights(false);
+        hideBubble();
+        if (sirenBtn) sirenBtn.classList.remove('running');
+        if (sirenBtnText) sirenBtnText.textContent = labelStart;
+        if (look === 'f05') {
+          phase = 'home';
+          if (statusLine) statusLine.textContent = statusHome;
+          playClip('f05_home.mp4', false);
+        } else {
+          enterSleep();
         }
-        g.closePath(); g.stroke();
+        return;
       }
-    }
-  }
 
-  // Past seasons: a few aged clusters of held ground so the field never starts empty.
-  function seed() {
-    painted.clear();
-    const now = performance.now();
-    const clusters = Math.max(4, Math.round(cols * bandRows / 90));
-    for (let i = 0; i < clusters; i++) {
-      const team = ORDER[Math.floor(Math.random() * 3)];
-      const t = now - AGE_MS * (0.7 + Math.random() * 0.8);
-      let c = Math.floor(Math.random() * cols), r = Math.floor(Math.random() * bandRows);
-      const size = 3 + Math.floor(Math.random() * 7);
-      for (let n = 0; n < size; n++) {
-        painted.set(key(c, r), { team, t });
-        const nb = (r & 1 ? NEIGH_ODD : NEIGH_EVEN)[Math.floor(Math.random() * 6)];
-        const nc = c + nb[0], nr = r + nb[1];
-        if (inBand(nc, nr)) { c = nc; r = nr; }
-      }
-    }
-  }
-
-  // A run: crosses the band edge to edge, wandering up and down but never
-  // doubling back — a line across the city, not a puddle.
-  function makeTrail(team) {
-    const dir = Math.random() < 0.5 ? 1 : -1;            // +1 east, -1 west
-    let c = dir > 0 ? 0 : cols - 1;
-    let r = 1 + Math.floor(Math.random() * Math.max(1, bandRows - 2));
-    const base = dir > 0 ? 0 : Math.PI;
-    let heading = base;
-    const path = [[c, r]];
-    const seen = new Set([key(c, r)]);
-    for (let i = 0; i < cols * 1.6; i++) {
-      heading += (Math.random() - 0.5) * 0.8;               // drift
-      const rel = Math.atan2(Math.sin(heading - base), Math.cos(heading - base));
-      heading = base + Math.max(-1.0, Math.min(1.0, rel));  // stay within ±57° of the crossing
-      const x0 = cx(c, r), y0 = cy(r);
-      const nb = (r & 1 ? NEIGH_ODD : NEIGH_EVEN)
-        .map(([dc, dr]) => [c + dc, r + dr])
-        .filter(([nc, nr]) => inBand(nc, nr) && !seen.has(key(nc, nr)) && (cx(nc, nr) - x0) * dir > 0.1);
-      if (!nb.length) break;
-      nb.sort((A, B) => {
-        const sa = Math.cos(Math.atan2(cy(A[1]) - y0, cx(A[0], A[1]) - x0) - heading);
-        const sb = Math.cos(Math.atan2(cy(B[1]) - y0, cx(B[0], B[1]) - x0) - heading);
-        return sb - sa;
-      });
-      [c, r] = Math.random() < 0.85 || nb.length === 1 ? nb[0] : nb[1];
-      path.push([c, r]); seen.add(key(c, r));
-      if ((dir > 0 && c >= cols - 1) || (dir < 0 && c <= 0)) break;
-    }
-    return { team, path, i: 0, nextAt: 0 };
-  }
-
-  function flip(team, c, r, now, silent) {
-    const k = key(c, r);
-    const cur = painted.get(k);
-    const kind = !cur ? 'new' : (cur.team === team ? 'friendly' : 'enemy');
-    if (kind !== 'friendly') painted.set(k, { team, t: now });
-    if (!silent) floats.push({ x: cx(c, r), y: cy(r) - R, text: '+' + TABLE[team][kind], color: kind === 'friendly' ? TEAM[team] : CREAM, t: now });
-  }
-
-  function draw(now) {
-    ctx.clearRect(0, 0, W, H);
-    if (grid) ctx.drawImage(grid, 0, 0, W, H);
-
-    // painted hexes: fresh pops bright, then settle and age
-    for (const [k, cell] of painted) {
-      const [c, r] = k.split(',').map(Number);
-      const age = now - cell.t;
-      const pop = age < POP_MS ? 1 - age / POP_MS : 0;
-      const alpha = 0.34 + 0.58 * Math.max(0, 1 - Math.max(0, age - POP_MS) / AGE_MS);
-      const rad = (R - 1.5) * (1 + 0.16 * pop * pop);
-      ctx.globalAlpha = Math.min(1, alpha + pop * 0.2);
-      ctx.fillStyle = TEAM[cell.team];
-      hexPath(cx(c, r), cy(r), rad);
-      ctx.fill();
-      if (pop > 0) {
-        ctx.globalAlpha = pop * 0.7;
-        ctx.strokeStyle = CREAM; ctx.lineWidth = 1.2; ctx.stroke();
-      }
-    }
-    ctx.globalAlpha = 1;
-
-    // the runner: a bright head with a soft team glow
-    if (trail && trail.i > 0 && trail.i <= trail.path.length) {
-      const [c, r] = trail.path[trail.i - 1];
-      const x = cx(c, r), y = cy(r);
-      const glow = ctx.createRadialGradient(x, y, 0, x, y, R * 1.6);
-      glow.addColorStop(0, TEAM[trail.team] + 'AA'); glow.addColorStop(1, TEAM[trail.team] + '00');
-      ctx.fillStyle = glow; ctx.beginPath(); ctx.arc(x, y, R * 1.6, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = CREAM; ctx.beginPath(); ctx.arc(x, y, 3.2, 0, Math.PI * 2); ctx.fill();
+      phase = 'siren';
+      setSirenLights(true);
+      hideBubble();
+      if (sirenBtn) sirenBtn.classList.add('running');
+      if (sirenBtnText) sirenBtnText.textContent = labelStop;
+      if (statusLine) statusLine.textContent = statusSiren;
+      playClip(look + '_siren_wake.mp4', false);
     }
 
-    // score pops
-    ctx.font = '600 11px "Share Tech Mono", monospace';
-    ctx.textAlign = 'center';
-    for (let i = floats.length - 1; i >= 0; i--) {
-      const f = floats[i];
-      const p = (now - f.t) / FLOAT_MS;
-      if (p >= 1) { floats.splice(i, 1); continue; }
-      ctx.globalAlpha = p < 0.15 ? p / 0.15 : 1 - (p - 0.15) / 0.85;
-      ctx.fillStyle = f.color;
-      ctx.fillText(f.text, f.x, f.y - 18 * p);
-    }
-    ctx.globalAlpha = 1;
-  }
-
-  function tick(now) {
-    if (!running) return;
-    rafId = requestAnimationFrame(tick);
-    if (now - lastFrame < 33) return;   // ~30fps is plenty for a field this calm
-    lastFrame = now;
-
-    if (!trail && now >= nextTrailAt) {
-      trail = makeTrail(ORDER[teamIdx % ORDER.length]); teamIdx++;
-      trail.nextAt = now;
-    }
-    if (trail) {
-      while (trail.i < trail.path.length && now >= trail.nextAt) {
-        const [c, r] = trail.path[trail.i++];
-        flip(trail.team, c, r, now, false);
-        trail.nextAt += STEP_MS;
-      }
-      if (trail.i >= trail.path.length && now - trail.nextAt > 900) {
-        trail = null; nextTrailAt = now + 700;
-      }
-    }
-    draw(now);
-  }
-
-  function start() { if (running || reduce) return; running = true; lastFrame = 0; rafId = requestAnimationFrame(tick); }
-  function stop() { running = false; if (rafId) cancelAnimationFrame(rafId); rafId = 0; }
-
-  function reset() {
-    layout();
-    if (!W || !H) return;
-    seed();
-    trail = null; floats.length = 0;
-    if (reduce) {
-      // One still frame: three runs already on the map, no motion.
-      const now = performance.now();
-      ORDER.forEach((team, n) => makeTrail(team).path.forEach(([c, r]) => flip(team, c, r, now - AGE_MS * 0.3 * (3 - n), true)));
-      draw(now);
-    } else {
-      nextTrailAt = performance.now() + 500;
-      draw(performance.now());
-    }
-  }
-
-  reset();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reset);
-  let resizeT = 0;
-  window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(reset, 150); });
-
-  if (!reduce) {
-    const hero = canvas.closest('.hero') || canvas;
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting && !document.hidden) start(); else stop(); });
-    }, { threshold: 0.05 });
-    io.observe(hero);
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) stop();
-      else if (hero.getBoundingClientRect().bottom > 0) start();
-    });
-  }
-}
-
-// ═══════════════════════════════════════════════════════════════
-// TEAM SCORING SPLIT — index each hex so the strip lands left→right
-// ═══════════════════════════════════════════════════════════════
-function initSplitStrips() {
-  document.querySelectorAll('.split-strip').forEach(strip => {
-    strip.querySelectorAll('i').forEach((hex, i) => hex.style.setProperty('--i', i));
-  });
-}
-
-// ═══════════════════════════════════════════════════════════════
-// COUNT-UP FOR [data-count] STAT ELEMENTS
-// ═══════════════════════════════════════════════════════════════
-function initStatCountUp() {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const el = entry.target;
-        const target = parseInt(el.dataset.count);
-        const suffix = el.dataset.suffix || '';
-        if (isNaN(target)) return;
-        animateNumber(el, 0, target, 1000);
-        // Append suffix after animation completes
+    video.addEventListener('ended', () => {
+      if (phase === 'poke' || phase === 'home') {
+        enterSleep();
+      } else if (phase === 'siren') {
+        phase = 'shout';
+        showBubble(shoutLine, 3500);
+        playClip(look + '_shout.mp4', false);
         setTimeout(() => {
-          el.textContent = target.toLocaleString() + suffix;
-        }, 1050);
-        observer.unobserve(el);
+          if (phase === 'shout') playSound(audioRunShout);
+        }, look === 'f05' ? 1400 : 200);
+      } else if (phase === 'shout') {
+        if (look === 'f05') {
+          phase = 'lunge';
+          playClip('f05_lunge.mp4', false);
+        } else {
+          phase = 'run';
+          setSirenLights(false);
+          if (statusLine) statusLine.textContent = statusRun;
+          playClip('m05_pov_run.mp4', true);
+          startRunTicker();
+        }
+      } else if (phase === 'lunge') {
+        phase = 'run';
+        setSirenLights(false);
+        if (statusLine) statusLine.textContent = statusRun;
+        playClip('f05_pov_run.mp4', true);
+        startRunTicker();
       }
     });
-  }, { threshold: 0.3 });
 
-  document.querySelectorAll('[data-count]').forEach(el => observer.observe(el));
-}
-
-/**
- * Canonical auto-renewing season clock — the SINGLE source of truth for every
- * season number / progress / "The Void" countdown on the site. Seasons last
- * 40 days and roll over automatically: the instant one ends the next begins,
- * forever, with zero manual edits. Anchored to Season 5 (Jun 11, 2026 GMT+2).
- * The inline season script in index.html also reads this.
- */
-window.RunStrictSeason = function computeSeason() {
-  const DAY_MS = 86400000;
-  const SEASON_DAYS = 40;
-  const SEASON_MS = SEASON_DAYS * DAY_MS;
-  const ANCHOR_START = new Date('2026-06-11T00:00:00+02:00').getTime();
-  const ANCHOR_NUMBER = 5;
-
-  const now = Date.now();
-  let cycles = Math.floor((now - ANCHOR_START) / SEASON_MS);
-  if (cycles < 0) cycles = 0; // before the anchor → still Season 5, day 1
-  const startMs = ANCHOR_START + cycles * SEASON_MS;
-  const endMs = startMs + SEASON_MS;            // The Void moment
-  const msToVoid = Math.max(0, endMs - now);
-
-  return {
-    number: ANCHOR_NUMBER + cycles,
-    start: new Date(startMs),
-    end: new Date(endMs),
-    seasonDays: SEASON_DAYS,
-    dayNum: Math.min(SEASON_DAYS, Math.floor((now - startMs) / DAY_MS) + 1),
-    daysLeft: Math.floor(msToVoid / DAY_MS),
-    hoursLeft: Math.floor((msToVoid % DAY_MS) / 3600000),
-    minsLeft: Math.floor((msToVoid % 3600000) / 60000),
-    pct: Math.min(100, Math.max(0, Math.round(((now - startMs) / SEASON_MS) * 100)))
-  };
-};
-
-/** Localized "Jun 11, 2026" using the page's <html lang>. */
-function fmtSeasonDate(d) {
-  try {
-    return d.toLocaleDateString(document.documentElement.lang || 'en', { year: 'numeric', month: 'short', day: 'numeric' });
-  } catch (e) {
-    return d.toISOString().slice(0, 10);
-  }
-}
-
-/** Season countdown to "The Void" — reads the auto-renewing clock. */
-function initCountdown() {
-  function set(id, v) { const el = document.getElementById(id); if (el) el.textContent = v; }
-  function update() {
-    const s = window.RunStrictSeason();
-    set('countDays', String(s.daysLeft).padStart(2, '0'));
-    set('countHours', String(s.hoursLeft).padStart(2, '0'));
-    set('countMins', String(s.minsLeft).padStart(2, '0'));
-    set('daysLeft', s.daysLeft);
-  }
-  update();
-  setInterval(update, 30000); // refresh every 30s; rolls into the next season automatically
-}
-
-/** Season progress timeline — reads the auto-renewing clock. */
-function initTimeline() {
-  const s = window.RunStrictSeason();
-  const fill = document.getElementById('timelineFill');
-  const marker = document.getElementById('timelineMarker');
-  if (fill && marker) {
-    setTimeout(() => {
-      fill.style.width = s.pct + '%';
-      marker.style.left = s.pct + '%';
-    }, 500);
-  }
-  // Keep the season period in sync (locale-formatted; language-neutral).
-  const dates = document.querySelector('.timeline-dates');
-  if (dates) dates.textContent = fmtSeasonDate(s.start) + ' → ' + fmtSeasonDate(s.end);
-}
-
-/** Mobile nav toggle */
-window.toggleNav = function() {
-  const nav = document.getElementById('navMobile');
-  nav.classList.toggle('open');
-};
-
-/** Showcase: highlight active screenshot thumbnail */
-window.highlightScreen = function(name) {
-  // Update active class on thumbnails
-  document.querySelectorAll('.phone-thumb').forEach(el => el.classList.remove('active'));
-  const clicked = document.querySelector(`.phone-thumb[onclick*="'${name}'"]`);
-  if (clicked) clicked.classList.add('active');
-
-  // Swap main phone display to show the static screenshot
-  const video = document.querySelector('.phone-video');
-  const screen = document.querySelector('.phone-screen');
-  if (!screen) return;
-
-  // Remove existing static image if any
-  const existing = screen.querySelector('.phone-static-img');
-  if (existing) existing.remove();
-
-  if (name === 'live') {
-    // Restore video
-    if (video) video.style.display = '';
-  } else {
-    // Show screenshot over video
-    if (video) video.style.display = 'none';
-    const img = document.createElement('img');
-    // Use the thumbnail's own image (the assets/screen_<name>.png files don't exist)
-    const thumbImg = clicked && clicked.querySelector('img');
-    img.src = (thumbImg && (thumbImg.currentSrc || thumbImg.src)) || `assets/screen_${name}.png`;
-    img.className = 'phone-static-img';
-    img.style.cssText = 'width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0;';
-    screen.appendChild(img);
-
-    // Auto-restore video after 3s
-    setTimeout(() => {
-      img.remove();
-      if (video) video.style.display = '';
-      document.querySelectorAll('.phone-thumb').forEach(el => el.classList.remove('active'));
-    }, 3000);
-  }
-};
-
-// ═══════════════════════════════════════════════════════════════
-// BOOT
-// ═══════════════════════════════════════════════════════════════
-
-document.addEventListener('DOMContentLoaded', () => {
-  initCharReveal();
-  initReveal();
-  initScrollEffects();
-  initSectionIndicators();
-  initCountUp();
-  initTiltCards();
-  initSplitStrips();
-  initStatCountUp();
-  initCountdown();
-  initTimeline();
-  initRunnerEffects();
-
-  initHeroField();
-
-  function initRunnerEffects() {
-    const footstep = document.getElementById('hudFootstep');
-    const paceEl   = document.getElementById('hudPace');
-    if (!footstep || !paceEl) return;
-
-    // Footstep ripple fires on each stride (0.55s matches runner-stride animation)
-    function fireFootstep() {
-      footstep.classList.remove('impact');
-      void footstep.offsetWidth; // reflow to restart animation
-      footstep.classList.add('impact');
+    if (screen) {
+      screen.addEventListener('click', (e) => {
+        if (e.target.closest('button')) return;
+        triggerPoke();
+      });
     }
-    // Alternate feet: left foot slightly offset
-    setInterval(fireFootstep, 550);
-    setTimeout(() => setInterval(fireFootstep, 550), 275); // right foot offset
+    if (pokeBtn) {
+      pokeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        triggerPoke();
+      });
+    }
+    if (sirenBtn) {
+      sirenBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        triggerSirenStart();
+      });
+    }
+    if (stageToggle) {
+      stageToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        look = look === 'f05' ? 'm05' : 'f05';
+        stageToggle.dataset.look = look;
+        if (stageToggleText) {
+          stageToggleText.textContent = look === 'f05' ? labelLookF05 : labelLookM05;
+        }
+        enterSleep();
+      });
+    }
+    if (soundBtn) {
+      soundBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        soundOn = !soundOn;
+        soundBtn.setAttribute('aria-pressed', String(soundOn));
+        soundBtn.textContent = soundOn ? '🔊' : '🔇';
+      });
+    }
 
-    // Pace flicker: randomly tweak pace by ±1s to simulate live GPS
-    const basePaces = ['5\'26"/km', '5\'27"/km', '5\'28"/km', '5\'29"/km', '5\'28"/km'];
-    let paceIdx = 2;
-    setInterval(() => {
-      paceIdx = Math.max(0, Math.min(basePaces.length - 1, paceIdx + (Math.random() > 0.5 ? 1 : -1)));
-      paceEl.textContent = basePaces[paceIdx];
-    }, 3200 + Math.random() * 2000);
+    // Boot initial sleep loop
+    enterSleep();
   }
-});
 
-// ═══════════════════════════════════════════════
-// FAQ ACCORDION
-// ═══════════════════════════════════════════════
-function toggleFaq(btn) {
-  const item = btn.closest('.faq-item');
-  const isOpen = item.classList.contains('open');
-  // Collapse all open items
-  document.querySelectorAll('.faq-item.open').forEach(el => {
-    el.classList.remove('open');
-    el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
-  });
-  // Open the clicked item if it was closed
-  if (!isOpen) {
-    item.classList.add('open');
-    btn.setAttribute('aria-expanded', 'true');
+  // ═══════════════════════════════════════════════════════════════
+  // 3. INTERACTIVE 21-STAGE TRANSFORMATION SLIDER
+  // ═══════════════════════════════════════════════════════════════
+  let onUserStageChanged = null;
+
+  function initStageExplorer() {
+    const section = document.getElementById('stages');
+    const slider = document.getElementById('stageSlider');
+    const photo = document.getElementById('stagePhoto');
+    const codePill = document.getElementById('stageCodePill');
+    const propFloatImg = document.getElementById('stagePropFloatImg');
+    const ringFg = document.getElementById('stageRingFg');
+    const ringNum = document.getElementById('stageRingNum');
+    const capName = document.getElementById('stageCaptionName');
+    const capLine = document.getElementById('stageCaptionLine');
+    const bandTag = document.getElementById('stageBandTag');
+    const kmBadge = document.getElementById('stageKmBadge');
+    const panelName = document.getElementById('stagePanelName');
+    const panelQuote = document.getElementById('stagePanelQuote');
+    const propCardImg = document.getElementById('stagePropCardImg');
+    const propCardName = document.getElementById('stagePropCardName');
+    const propCardNote = document.getElementById('stagePropCardNote');
+    const timelapseBtn = document.getElementById('timelapseBtn');
+    const milestoneBtns = document.querySelectorAll('.milestone-btn');
+
+    if (!slider || !photo) return;
+
+    const stages = I18N.stages || [];
+    const props = I18N.props || [];
+    const bands = I18N.bands || {
+      couch: 'THE COUCH ERA · STAGES 01–06',
+      climb: 'THE GRUDGING CLIMB · STAGES 07–15',
+      sanctuary: 'THE SANCTUARY · STAGES 16–21'
+    };
+    const roomNotes = I18N.roomNotes || {
+      couch: 'Messy room: stacked pizza boxes, soda cans, overflowing laundry.',
+      climb: 'Room clearing up: trash bags gone, crooked poster fixed, floor emerging.',
+      sanctuary: 'Morning sanctuary: dumbbells, weight bench, gold trophies & sunlight.'
+    };
+    const timelapseLabels = I18N.timelapse || {
+      play: '▶ Watch 300 km Timelapse',
+      pause: '⏸ Pause Timelapse'
+    };
+
+    const RING_CIRC = 2 * Math.PI * 22; // r=22 => 138.23
+    const preloaded = new Set();
+
+    function prefetchStage(idx) {
+      if (idx < 0 || idx > 20 || preloaded.has(idx)) return;
+      preloaded.add(idx);
+      const im = new Image();
+      im.src = ASSET_BASE + 'stages/' + String(idx).padStart(2, '0') + '.webp';
+    }
+
+    function applyStage(idx) {
+      idx = Math.max(0, Math.min(20, parseInt(idx, 10) || 0));
+      currentUserStage = idx;
+      const padded = String(idx).padStart(2, '0');
+      const stageNum = String(idx + 1).padStart(2, '0');
+      const code = STAGE_CODES[idx];
+      const st = stages[idx] || { name: 'Stage ' + stageNum, line: '' };
+      const propLabel = props[idx] || '';
+
+      // Update stage photo + prefetch neighbors
+      photo.src = ASSET_BASE + 'stages/' + padded + '.webp';
+      photo.alt = st.name + ' (' + code + ')';
+      prefetchStage(idx - 1);
+      prefetchStage(idx + 1);
+      prefetchStage(idx + 2);
+
+      // Update prop icons
+      const propSrc = ASSET_BASE + 'props/prop_' + padded + '.png';
+      if (propFloatImg) { propFloatImg.src = propSrc; propFloatImg.alt = propLabel; }
+      if (propCardImg) { propCardImg.src = propSrc; propCardImg.alt = propLabel; }
+      if (propCardName) propCardName.textContent = propLabel;
+
+      // Update ring progress (stage 0..20)
+      const ratio = (idx + 1) / 21;
+      if (ringFg) ringFg.style.strokeDashoffset = String(RING_CIRC * (1 - ratio));
+      if (ringNum) ringNum.textContent = stageNum;
+      if (codePill) codePill.textContent = 'STAGE ' + stageNum + ' / 21 · ' + code;
+
+      // Update texts
+      if (capName) capName.textContent = st.name;
+      if (capLine) capLine.textContent = st.line;
+      if (panelName) panelName.textContent = st.name;
+      if (panelQuote) panelQuote.textContent = '“' + st.line + '”';
+
+      // Approximate km range (15 steps per stage, 300+ at stage 20)
+      const kmText = idx === 20
+        ? '300+ km'
+        : (idx === 0 ? '0–14 km' : (idx * 15) + '–' + (idx * 15 + 14) + ' km');
+      if (kmBadge) kmBadge.textContent = kmText;
+
+      // Dynamic lighting mood (Warm gloomy -> Electric climb -> Golden sunrise)
+      let bandKey = 'couch';
+      let aura = 'rgba(255, 0, 60, 0.14)';
+      let glow = 'rgba(245, 158, 11, 0.22)';
+      let accent = '#F59E0B';
+      let pillBg = 'rgba(245, 158, 11, 0.16)';
+      let pillBorder = 'rgba(245, 158, 11, 0.38)';
+
+      if (idx >= 6 && idx <= 14) {
+        bandKey = 'climb';
+        aura = 'rgba(0, 141, 255, 0.15)';
+        glow = 'rgba(0, 141, 255, 0.24)';
+        accent = '#4DB8FF';
+        pillBg = 'rgba(0, 141, 255, 0.16)';
+        pillBorder = 'rgba(0, 141, 255, 0.38)';
+      } else if (idx >= 15) {
+        bandKey = 'sanctuary';
+        aura = 'rgba(230, 184, 76, 0.18)';
+        glow = 'rgba(230, 184, 76, 0.30)';
+        accent = '#E6B84C';
+        pillBg = 'rgba(230, 184, 76, 0.18)';
+        pillBorder = 'rgba(230, 184, 76, 0.44)';
+      }
+
+      if (section) {
+        section.style.setProperty('--stage-aura', aura);
+        section.style.setProperty('--stage-glow', glow);
+        section.style.setProperty('--stage-accent', accent);
+        section.style.setProperty('--stage-pill-bg', pillBg);
+        section.style.setProperty('--stage-pill-border', pillBorder);
+      }
+      if (bandTag) bandTag.textContent = bands[bandKey] || '';
+      if (propCardNote) propCardNote.textContent = roomNotes[bandKey] || '';
+
+      milestoneBtns.forEach(btn => {
+        btn.classList.toggle('active', parseInt(btn.dataset.stage, 10) === idx);
+      });
+
+      if (typeof onUserStageChanged === 'function') {
+        onUserStageChanged(idx);
+      }
+    }
+
+    let playTimer = null;
+    function stopTimelapse() {
+      if (playTimer) {
+        clearInterval(playTimer);
+        playTimer = null;
+      }
+      if (timelapseBtn) {
+        timelapseBtn.classList.remove('playing');
+        timelapseBtn.textContent = timelapseLabels.play;
+      }
+    }
+
+    function toggleTimelapse() {
+      if (playTimer) {
+        stopTimelapse();
+        return;
+      }
+      if (timelapseBtn) {
+        timelapseBtn.classList.add('playing');
+        timelapseBtn.textContent = timelapseLabels.pause;
+      }
+      // Preload all stages smoothly
+      for (let i = 0; i <= 20; i++) prefetchStage(i);
+      let v = parseInt(slider.value, 10);
+      if (v >= 20) v = 0;
+      slider.value = v;
+      applyStage(v);
+      playTimer = setInterval(() => {
+        v++;
+        if (v > 20) {
+          stopTimelapse();
+          return;
+        }
+        slider.value = v;
+        applyStage(v);
+      }, 380);
+    }
+
+    slider.addEventListener('input', () => {
+      stopTimelapse();
+      applyStage(slider.value);
+    });
+
+    milestoneBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        stopTimelapse();
+        const st = parseInt(btn.dataset.stage, 10);
+        slider.value = st;
+        applyStage(st);
+      });
+    });
+
+    if (timelapseBtn) {
+      timelapseBtn.addEventListener('click', toggleTimelapse);
+    }
+
+    // Localize slider labels, milestone buttons, and prop rail from #rs-i18n
+    const sliderLabels = document.querySelectorAll('.stage-slider-labels span');
+    if (sliderLabels.length === 3 && stages.length >= 21) {
+      sliderLabels[0].textContent = '01 · ' + stages[0].name;
+      sliderLabels[1].textContent = '11 · ' + stages[10].name;
+      sliderLabels[2].textContent = '21 · ' + stages[20].name;
+    }
+    milestoneBtns.forEach(btn => {
+      const idx = parseInt(btn.dataset.stage, 10);
+      if (stages[idx]) {
+        btn.textContent = String(idx + 1).padStart(2, '0') + ' · ' + stages[idx].name;
+      }
+    });
+    const propRailStages = [0, 2, 5, 10, 15, 18, 20];
+    document.querySelectorAll('.props-rail .prop-hex-tile').forEach((tile, i) => {
+      const stIdx = propRailStages[i];
+      const lbl = tile.querySelector('.prop-hex-label');
+      if (lbl && props[stIdx]) lbl.textContent = props[stIdx];
+    });
+    const toggleTxt = document.getElementById('phoneStageToggleText');
+    if (toggleTxt && I18N.phone && I18N.phone.lookF05) {
+      toggleTxt.textContent = I18N.phone.lookF05;
+    }
+
+    // Start on Stage 00 (Bed Anchor F05) so users immediately experience dragging toward M05
+    slider.value = 0;
+    applyStage(0);
   }
-}
 
+  // ═══════════════════════════════════════════════════════════════
+  // 4. INTERACTIVE STUDIO LINEUP & HEAD-TO-HEAD VS DUEL
+  // ═══════════════════════════════════════════════════════════════
+  function initLineupVs() {
+    const strip = document.getElementById('lineupStrip');
+    if (!strip) return;
 
-// ── Waitlist form tracking ────────────────────────────────────────────────────
-function trackWaitlist(e) {
-  if (typeof gtag === 'function') {
-    gtag('event', 'waitlist_signup', {
-      event_category: 'engagement',
-      event_label: 'download_section',
+    const stages = I18N.stages || [];
+    const vsStrings = I18N.vs || {
+      you: 'YOU',
+      ahead: '+{km} km ahead',
+      behind: '-{km} km behind',
+      tied: 'Dead even',
+      stagesAhead: '+{n} stages',
+      stagesBehind: '-{n} stages',
+      sameStage: 'Same stage',
+      verdictWin: 'You outran them this season.',
+      verdictLose: 'Lace up. Your guy is getting nervous.',
+      verdictTie: 'One more km breaks the tie.'
+    };
+
+    const RUNNERS = [
+      { id: 'r1', rank: 1, name: 'Minjun', flag: '🇰🇷', stage: 20, km: 284.6, isMe: false },
+      { id: 'r2', rank: 2, name: 'Elena', flag: '🇪🇸', stage: 18, km: 241.2, isMe: false },
+      { id: 'r3', rank: 3, name: 'Kenji', flag: '🇯🇵', stage: 16, km: 208.5, isMe: false },
+      { id: 'r4', rank: 14, name: 'Chloe', flag: '🇫🇷', stage: 12, km: 142.8, isMe: false },
+      { id: 'me', rank: 42, name: vsStrings.you, flag: '🏃', stage: currentUserStage, km: 76.4, isMe: true },
+      { id: 'r6', rank: 77, name: 'Lucas', flag: '🇧🇷', stage: 4, km: 38.0, isMe: false },
+      { id: 'r7', rank: 98, name: 'Omar', flag: '🇦🇪', stage: 0, km: 11.5, isMe: false }
+    ];
+
+    const LEADER_KM = RUNNERS[0].km;
+    let selectedRivalId = 'r1';
+
+    function stageName(idx) {
+      return (stages[idx] && stages[idx].name) || ('Stage ' + (idx + 1));
+    }
+
+    function renderStrip() {
+      const me = RUNNERS.find(r => r.isMe);
+      if (me) {
+        me.stage = currentUserStage;
+        me.km = Math.round((14 + currentUserStage * 12.2) * 10) / 10;
+      }
+
+      strip.innerHTML = '';
+      RUNNERS.forEach(r => {
+        const padded = String(r.stage).padStart(2, '0');
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.className = 'lineup-cell' +
+          (r.isMe ? ' is-me' : '') +
+          (r.id === selectedRivalId ? ' selected' : '');
+        cell.dataset.rank = String(r.rank);
+        cell.setAttribute('aria-label', '#' + r.rank + ' ' + r.name + ' ' + r.km + ' km');
+
+        const pct = Math.max(8, Math.min(100, Math.round((r.km / LEADER_KM) * 100)));
+        cell.innerHTML = `
+          <div class="lineup-cell-head">
+            <span class="lineup-rank">#${r.rank}</span>
+            <img class="lineup-prop" src="${ASSET_BASE}props/prop_${padded}.png" alt="" loading="lazy" />
+          </div>
+          <div class="lineup-figure-wrap">
+            <img class="lineup-cutout" src="${ASSET_BASE}cutouts/${padded}.webp" alt="${r.name}" loading="lazy" />
+          </div>
+          <div class="lineup-name">${r.flag} ${r.name}</div>
+          <div class="lineup-km">${r.km.toFixed(1)} km</div>
+          <div class="lineup-bar-track"><div class="lineup-bar-fill" style="width:${pct}%"></div></div>
+        `;
+
+        cell.addEventListener('click', () => {
+          if (!r.isMe) {
+            selectedRivalId = r.id;
+            renderStrip();
+            renderVs();
+          }
+        });
+        strip.appendChild(cell);
+      });
+    }
+
+    function renderVs() {
+      const me = RUNNERS.find(r => r.isMe);
+      const rival = RUNNERS.find(r => r.id === selectedRivalId) || RUNNERS[0];
+      if (!me || !rival) return;
+
+      const mePad = String(me.stage).padStart(2, '0');
+      const rvPad = String(rival.stage).padStart(2, '0');
+
+      const setImg = (id, src) => { const el = document.getElementById(id); if (el) el.src = src; };
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+
+      setImg('vsMeCutout', ASSET_BASE + 'cutouts/' + mePad + '.webp');
+      setImg('vsMeProp', ASSET_BASE + 'props/prop_' + mePad + '.png');
+      setTxt('vsMeTag', '#' + me.rank);
+      setTxt('vsMeName', vsStrings.you);
+      setTxt('vsMeStage', stageName(me.stage) + ' · ' + me.km.toFixed(1) + ' km');
+
+      setImg('vsRivalCutout', ASSET_BASE + 'cutouts/' + rvPad + '.webp');
+      setImg('vsRivalProp', ASSET_BASE + 'props/prop_' + rvPad + '.png');
+      setTxt('vsRivalTag', '#' + rival.rank);
+      setTxt('vsRivalName', rival.flag + ' ' + rival.name);
+      setTxt('vsRivalStage', stageName(rival.stage) + ' · ' + rival.km.toFixed(1) + ' km');
+
+      const kmDiff = me.km - rival.km;
+      const stDiff = me.stage - rival.stage;
+
+      const kmGapText = Math.abs(kmDiff) < 0.05
+        ? vsStrings.tied
+        : (kmDiff > 0 ? vsStrings.ahead : vsStrings.behind).replace('{km}', Math.abs(kmDiff).toFixed(1));
+
+      const stGapText = stDiff === 0
+        ? vsStrings.sameStage
+        : (stDiff > 0 ? vsStrings.stagesAhead : vsStrings.stagesBehind).replace('{n}', String(Math.abs(stDiff)));
+
+      const verdict = Math.abs(kmDiff) < 0.05
+        ? vsStrings.verdictTie
+        : (kmDiff > 0 ? vsStrings.verdictWin : vsStrings.verdictLose);
+
+      setTxt('vsKmGap', kmGapText);
+      setTxt('vsStageGap', stGapText);
+      setTxt('vsVerdict', verdict);
+    }
+
+    onUserStageChanged = () => {
+      renderStrip();
+      renderVs();
+    };
+
+    renderStrip();
+    renderVs();
+  }
+
+  // ═══════════════════════════════════════════════════════════════
+  // 5. NAVIGATION, SCROLL PROGRESS, FAQ & REVEAL
+  // ═══════════════════════════════════════════════════════════════
+  window.toggleNav = function () {
+    const mobile = document.getElementById('navMobile');
+    if (mobile) mobile.classList.toggle('open');
+  };
+
+  function initChrome() {
+    const nav = document.getElementById('mainNav');
+    const bar = document.getElementById('scrollProgressFill');
+    const mobile = document.getElementById('navMobile');
+
+    if (mobile) {
+      mobile.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => mobile.classList.remove('open'));
+      });
+    }
+
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (nav) nav.classList.toggle('scrolled', y > 24);
+      if (bar) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (docH > 0 ? Math.min(100, (y / docH) * 100) : 0) + '%';
+      }
+    }, { passive: true });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        if (!item) return;
+        const wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(o => {
+          o.classList.remove('open');
+          const b = o.querySelector('.faq-q');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+        if (!wasOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Scroll reveal
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.10, rootMargin: '0px 0px -30px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    }
+
+    // Close language dropdown when clicking outside
+    document.addEventListener('click', (e) => {
+      document.querySelectorAll('details.lang-switch[open]').forEach(d => {
+        if (!d.contains(e.target)) d.removeAttribute('open');
+      });
     });
   }
-  // Let the native form submission continue to Formspree
-}
+
+  document.addEventListener('DOMContentLoaded', () => {
+    initSeasonClock();
+    initChrome();
+    initPhoneDemo();
+    initLineupVs();
+    initStageExplorer();
+  });
+})();

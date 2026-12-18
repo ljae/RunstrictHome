@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrict entwickelt standortbasierte GPS-Laufspiele, die tägliche Läufe in teambasierte territoriale Kriegsführung verwandeln.",
+      "description": "Triff den widerwilligen Echtvideo-Mann in RunStrict. Lässt du Läufe aus, stapeln sich Pizzakartons und sein Bauch wächst. Lauf trotzdem — und sieh ihn in 21 Stufen vom Bettanker zur Lebenden Statue werden. Kostenlos für iOS, Android, Apple Watch & Wear OS.",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrict ist ein kostenloses GPS-Laufspiel, bei dem deine Schritte sechseckiges Territorium erobern. Wähle dein Team, erobere Hexes und beherrsche deine Stadt.",
+      "inLanguage": "de",
+      "description": "Eine Lauf-App, deren Echtvideo-Figur sichtbar abbaut, wenn du pausierst, und sich in 21 Stufen widerwillig vom Bettanker zur Lebenden Statue verwandelt.",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict GPS-Laufspiel",
-      "description": "Ein kostenloses standortbasiertes GPS-Laufspiel, bei dem Spieler sechseckige Gebietsfelder erobern, indem sie physisch hindurchlaufen. Wähle bei der Saisonregistrierung eines von drei Teams — FLAME, WAVE oder CHAOS; jedes verteilt dieselben 10 Punkte auf neue, eigene und gegnerische Hexfelder, dein Team ist also deine Wertungsdoktrin. Tritt auf Zonen-, Bezirks- und Provinz-Ranglisten an, bevor die 40-Tage-Saison in The Void zurückgesetzt wird. Nutzt Ubers H3-Hexraster in Auflösung 9 (~175-m-Felder); Hexfelder fügen sich zu Provinzen, Ländern, Regionen und Kontinenten zusammen. Anti-Cheat mit Beschleunigungssensor- und GPS-Genauigkeitsprüfung.",
+      "inLanguage": "de",
+      "description": "Triff den widerwilligen Echtvideo-Mann in RunStrict. Lässt du Läufe aus, stapeln sich Pizzakartons und sein Bauch wächst. Lauf trotzdem — und sieh ihn in 21 Stufen vom Bettanker zur Lebenden Statue werden. Kostenlos für iOS, Android, Apple Watch & Wear OS.",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "GPS-Gebietseroberung auf H3-Hexraster (~175-m-Felder)",
-        "Drei Teams, gewählt zum Saisonstart: FLAME (Rot, Angriff 3/1/6), WAVE (Blau, Halten 3/6/1), CHAOS (Lila, Erkunden 6/2/2) — Punkte pro neuem / eigenem / gegnerischem Hexfeld",
-        "40-Tage-Wettkampfsaisons: Punkte, Ränge und Teamwahl werden in The Void zurückgesetzt; die Hexkarte bleibt über Saisons erhalten",
-        "Gebietsleiter: Hexfeld → Provinz → Land → Region → Kontinent, mit Regionsbeschriftungen und Kontinentflaggen für führende Heimatprovinz und Nationalität",
-        "Gestaffelte Ranglisten: Zone, Bezirk, Provinz",
-        "Anti-Cheat: Beschleunigungssensor-Prüfung, GPS-Genauigkeit ≤50 m, 25-km/h-Limit, Eroberung nur unter 12 min/km",
-        "Batterieschonendes GPS-Polling mit 0,5 Hz",
-        "Tempo-Konstanz-Score (CV-basierte Stabilitätsmetrik)",
-        "Datenschutz zuerst: keine Läufer-IDs in den Hexdaten; Besitz wird nur über Teamfarbe, Provinzname und Flagge angezeigt",
-        "Begleit-Apps für Apple Watch (watchOS 10+) und Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) mit Live-Tempo und Eroberungshinweisen am Handgelenk"
-      ],
-      "keywords": "GPS-Laufspiel, standortbasiertes Laufspiel, gamifizierte Lauf-App, Territoriumeroberung beim Laufen, Hex-Territorium-Spiel, Team-Laufwettbewerb, Fitness-Spiel-App, Lauf-Challenge-App, Wettkampf-Lauf-App, Strava-Alternative Spiel, Laufspiel wie Pokemon GO, bestes Laufspiel 2026"
-    },
-    {
-      "@type": "HowTo",
-      "name": "So spielst du RunStrict — GPS-Territoriumeroberungs-Laufspiel",
-      "description": "Lerne, wie du im GPS-Laufspiel RunStrict durch Laufen sechseckige Gebietsfelder eroberst. Vier einfache Schritte vom Schnüren der Schuhe bis zum Punkten nach der Aufteilung deines Teams.",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Mit GPS-Tracking loslaufen",
-          "text": "Öffne RunStrict und lauf los. GPS verfolgt deine Route in Echtzeit. Halte ein gleitendes 20-Sekunden-Durchschnittstempo unter 12 min/km, um den Eroberungsmodus zu aktivieren. Anti-Cheat prüft echte Bewegung über den Beschleunigungssensor.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Sechseckige Territorium-Kacheln erobern",
-          "text": "Jede ~175m große sechseckige Kachel (Uber H3 Auflösung 9), durch die du physisch läufst, wechselt zur Farbe deines Teams — FLAME (Rot), WAVE (Blau) oder CHAOS (Lila). Der letzte Läufer durch ein Hex kontrolliert es.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Die Stadtkarte beherrschen",
-          "text": "Hexfelder fügen sich zu Provinzen, Ländern, Regionen und Kontinenten zusammen. Zoome heraus und die Karte nennt die Heimatprovinz der Läufer, die jede Region halten, und hisst die Flagge der Nationalität, die jeden Kontinent hält. Klettere auf den Zonen-, Bezirks- und Provinz-Ranglisten.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Nach Aufteilung punkten",
-          "text": "Jedes Hexfeld, das du kreuzt, ist Neuland (noch nie jemand gelaufen), ein eigenes Hexfeld (schon deinem Team gehörig) oder ein gegnerisches. Jedes Team verteilt dieselben 10 Punkte auf diese drei: FLAME zahlt 3 / 1 / 6 (Angriff), WAVE 3 / 6 / 1 (Halten), CHAOS 6 / 2 / 2 (Erkunden). Eigene Hexfelder zahlen einmal pro Hexfeld und Tag; neue und gegnerische zahlen bei jedem Lauf. Keine Multiplikatoren — die Tabelle ist die ganze Regel.",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "RunStrict Teams-Vergleich",
-      "description": "Vergleiche die drei Teams in RunStrict: FLAME (Rot), WAVE (Blau) und CHAOS (Lila). Jedes Team verteilt dieselben 10 Punkte auf neue, eigene und gegnerische Hexfelder; die Aufteilung ist die Doktrin des Teams.",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME (Rotes Team)",
-          "description": "Angriffsdoktrin. Punkte pro Hexfeld: Neuland 3, eigen 1, gegnerisch 6. Ein gegnerisches Hexfeld ist der größte Einzelwert im Spiel, FLAME gewinnt also durch Vordringen in die Straßen der anderen. Ideal für Läufer, die gern Boden nehmen."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE (Blaues Team)",
-          "description": "Haltedoktrin. Punkte pro Hexfeld: Neuland 3, eigen 6, gegnerisch 1. Ein Hexfeld erneut zu laufen, das dein Team schon hält, zahlt 6 — einmal pro Hexfeld und Tag — WAVE gewinnt also, indem es jeden Tag gemeinsam in denselben Straßen auftaucht. Ideal für Läufer, die gern verteidigen."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS (Lila Team)",
-          "description": "Erkundungsdoktrin. Punkte pro Hexfeld: Neuland 6, eigen 2, gegnerisch 2. Ein Hexfeld, das in keiner Saison je jemand gelaufen ist, zahlt 6. Da die Karte über Saisons erhalten bleibt, wird unberührter Boden nur seltener. Ideal für Läufer, die Straßen erschließen, die niemand gelaufen ist."
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "de",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Was ist RunStrict?",
+          "name": "Ist RunStrict kostenlos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict ist ein kostenloses standortbasiertes GPS-Laufspiel, bei dem deine physischen Läufe sechseckige Territorium-Kacheln auf einer echten Karte deiner Stadt erobern. Wähle aus drei Teams — FLAME, WAVE oder CHAOS — und tritt an, um deine Stadt zu kontrollieren, bevor die 40-tägige Saison im The-Void-Reset endet. Es verwendet Ubers H3-Hex-Raster-System mit ~175m-Kacheln."
+            "text": "Ja — RunStrict ist kostenlos im App Store und bei Google Play erhältlich, inklusive Apple Watch und Wear OS."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie funktioniert die Hex-Eroberung in RunStrict?",
+          "name": "Wie funktioniert die 21-Stufen-Transformation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GPS verfolgt deine Route in Echtzeit. Jedes ~175 m große Sechseckfeld, durch das du tatsächlich läufst, wechselt zur Farbe deines Teams. Der letzte Läufer durch ein Hexfeld hält es. Halte dein Tempo unter 12 min/km, um den Eroberungsmodus zu aktivieren. Kein Spoofing — die Beschleunigungssensor-Prüfung blockiert Betrüger."
+            "text": "Jeder anerkannte Outdoor-Lauf ab 1 km bringt +1 Lebensschritt pro Kilometer (Restmeter werden gespeichert). Über 300 Schritte und 21 Echtvideo-Stufen verwandeln sich Mann und Zimmer vom Bettanker zur Lebenden Statue."
           }
         },
         {
           "@type": "Question",
-          "name": "Ist RunStrict kostenlos spielbar?",
+          "name": "Was passiert, wenn ich Lauftage auslasse?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ja, RunStrict ist völlig kostenlos herunterzuladen und zu spielen. Jetzt verfügbar auf iOS (App Store) und Android (Google Play)."
+            "text": "Alle 3 vollen GMT+2-Tage ohne 1-km-Lauf kosten 1 Schritt. Bleibst du zu lange weg, kehren Pizzakartons, Dosen und Bauch zurück."
           }
         },
         {
           "@type": "Question",
-          "name": "Was ist The Void in RunStrict?",
+          "name": "Wird mein Körper am Saisonende zurückgesetzt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Void ist der Saisonende-Reset alle 40 Tage. Alle Punkte, Ranglisten und Teamwahlen werden gelöscht, und alle wählen ihr Team neu. Die Karte selbst wird nicht zurückgesetzt — das Land erinnert sich an seinen letzten Läufer — die nächste Saison beginnt also auf umkämpftem Boden, und wirklich unberührte Hexfelder werden nur seltener."
+            "text": "Niemals. Deine Transformation gilt lebenslang. Nur die 40-Tage-Kilometer-Rangliste wird um Mitternacht GMT+2 neu gestartet."
           }
         },
         {
           "@type": "Question",
-          "name": "Welchen Teams kann ich in RunStrict beitreten?",
+          "name": "Warum schreit und meckert er auf dem ersten Kilometer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Jedes Team verteilt dieselben 10 Punkte auf drei Arten von Hexfeldern. FLAME, wenn du gern angreifst — ein gegnerisches Hexfeld zahlt 6, Neuland 3, dein eigenes 1. WAVE, wenn du gern hältst — deine eigenen Hexfelder zahlen 6 (einmal pro Hexfeld und Tag), Neuland 3, gegnerische 1. CHAOS, wenn du gern erkundest — ein Hexfeld, das noch nie jemand gelaufen ist, zahlt 6, alles andere 2. Du wählst einmal bei der Registrierung; die Wahl ist bis The Void festgelegt."
+            "text": "Weil der Anfang am schwersten ist. Die Sirene weckt ihn auf, er jammert bis Kilometer 1 und atmet danach ruhig weiter, während dein Sprachcoach übernimmt. Stummschalten geht jederzeit."
           }
         },
         {
           "@type": "Question",
-          "name": "Ist RunStrict auf iPhone und Android verfügbar?",
+          "name": "Was sind die 3D-Objekte auf der Hex-Karte?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict ist jetzt verfügbar auf iOS (App Store, erfordert iOS 15+) und Android (Google Play, erfordert Android 10+), mit brandneuen Begleit-Apps für Apple Watch (watchOS 10+) und Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch). Eine GPS-Genauigkeit von 50m oder besser ist für die Hex-Eroberung erforderlich."
+            "text": "Durchläufst du ~175 m große H3-Hexagone, stempelst du sie mit dem 3D-Objekt deiner Stufe — von der Cola-Dose bis zu Hanteln und dem goldenen Lorbeerpokal."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie unterscheidet sich RunStrict von Strava oder Nike Run Club?",
+          "name": "Welche Smartwatches werden unterstützt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Strava und Nike Run Club konzentrieren sich auf persönliches Fitness-Tracking — Distanz, Tempo, Herzfrequenz. RunStrict legt eine kompetitive Gebietseroberungs-Spielebene über deine Läufe. Jeder Lauf ist ein strategischer Zug in einem teambasierten Gebietskrieg, in dem du Hexfelder umdrehst, nach der Doktrin deines Teams punktest und auf gestaffelten Ranglisten antrittst. Stell dir Strava trifft Risiko vor."
+            "text": "iPhone (iOS 15+), Android (10+), Apple Watch (watchOS 10+) und Wear OS (3+, Galaxy Watch & Pixel Watch), inklusive Apple Health und Health Connect."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie unterscheidet sich RunStrict von Pokemon GO?",
+          "name": "Sind meine Laufrouten oder meine Adresse sichtbar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict teilt das standortbasierte Konzept, verlangt aber echtes Laufen mit Tempoprüfung (unter 12 min/km). Es gibt keine virtuellen Kreaturen — du eroberst echte Gebietsfelder auf einer Stadtkarte durch körperliche Anstrengung. Anti-Cheat-Maßnahmen wie die Beschleunigungssensor-Prüfung sorgen dafür, dass nur echte Läufe zählen."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Verbraucht RunStrict meinen Handy-Akku?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nein. RunStrict verwendet batterieoptimierte 0.5 Hz GPS-Abfrage (einmal alle 2 Sekunden) und synchronisiert Daten nur beim App-Start, beim Fortsetzen und beim Abschluss eines Laufs. Es gibt keine dauerhaften WebSocket-Verbindungen, die deinen Akku entladen."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kann man in RunStrict mit GPS-Spoofing betrügen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nein. RunStrict nutzt mehrstufiges Anti-Cheat: 25-km/h-Limit, Beschleunigungssensor-Prüfung zur Bestätigung echter Bewegung, GPS-Genauigkeit muss ≤50 m sein, und die Hexfeld-Eroberung aktiviert sich nur bei einem Tempo unter 12 min/km. Punkte werden zudem serverseitig gegen den Kartenschnappschuss der vorherigen Mitternacht klassifiziert und berechnet."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wo ist RunStrict verfügbar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrict funktioniert weltweit in jeder Stadt mit GPS-Abdeckung. Das Hex-Raster deckt den gesamten Planeten ab. Verfügbar auf iOS (App Store) und Android (Google Play) weltweit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wie funktioniert die Wertung?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Jedes Hexfeld, das du kreuzt, gehört zu einer von drei Arten: Neuland (noch nie jemand gelaufen), eigenes Hexfeld (dein Team hält es schon) oder gegnerisches Hexfeld. Die Tabelle deines Teams legt die Punkte fest — FLAME 3 / 1 / 6, WAVE 3 / 6 / 1, CHAOS 6 / 2 / 2 für neu / eigen / gegnerisch. Eigene Hexfelder zahlen einmal pro Hexfeld und Tag; neue und gegnerische zahlen bei jedem Lauf. Keine Multiplikatoren, keine Buffs — die Tabelle ist die ganze Regel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Kann ich das Team wechseln?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nicht während einer Saison. Du wählst FLAME, WAVE oder CHAOS bei der Registrierung, und die Wahl ist bis The Void festgelegt. Jede neue Saison beginnt mit einer freien Wahl unter allen dreien."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wem gehört eine Region oder ein Kontinent?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hexfelder fügen sich zu Provinzen, Ländern, Regionen und Kontinenten zusammen, abgerechnet jede Nacht um Mitternacht (GMT+2). Die Teamfarbe zeigt immer, wer ein Hexfeld hält. Zoome bis zu einer Region heraus und die Karte nennt die Heimatprovinz der Läufer, die dort den meisten Boden halten; zoome bis zu einem Kontinent heraus und sie hisst die Flagge der Nationalität, die am meisten hält. Bei Gleichstand bleibt der Besitzer von gestern. Nichts wird je pro Person angezeigt."
+            "text": "Nein. RunStrict veröffentlicht weder deine GPS-Route noch deine genaue Adresse. Hexagone zeigen nur das Stufenobjekt und den Anzeigenamen des letzten Läufers."
           }
         }
       ]

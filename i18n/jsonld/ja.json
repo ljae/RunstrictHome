@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrictは、毎日のランニングをチーム戦の陣地争奪戦に変える、位置情報を活用したGPSランニングゲームを開発しています。",
+      "description": "RunStrictに住み着く怠け者の実写キャラクター。サボれば部屋にピザ箱が積み上がりお腹も成長。それでも走ればベッドの錨から生ける彫像まで21段階で変身。iOS・Android・Apple Watch・Wear OS無料。",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrictは、あなたの足跡が六角形の陣地を奪い取る無料のGPSランニングゲームです。チームを選び、ヘックスを塗り替え、街を制覇しましょう。",
+      "inLanguage": "ja",
+      "description": "サボると目に見えて悪化し、無視して走るとベッドの錨から生ける彫像まで21段階で渋々アスリートに変身する実写動画ランニングアプリ。",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict GPS陣取りランニングゲーム",
-      "description": "実際に走り抜けることで六角形の領土タイルを奪う、無料の位置情報ベースGPSランニングゲーム。シーズン登録時にFLAME、WAVE、CHAOSの3チームから1つを選びます。どのチームも同じ10ポイントを新しい土地 / 味方 / 敵ヘックスに配分するため、チームがそのままスコアの流儀になります。40日間のシーズンがThe Voidでリセットされる前に、ゾーン・地区・州のリーダーボードで競い合いましょう。Uber H3ヘックスグリッド解像度9（約175mタイル）を使用し、ヘックスは州、国、リージョン、大陸へと積み上がります。加速度センサーとGPS精度チェックによる不正対策付き。",
+      "inLanguage": "ja",
+      "description": "RunStrictに住み着く怠け者の実写キャラクター。サボれば部屋にピザ箱が積み上がりお腹も成長。それでも走ればベッドの錨から生ける彫像まで21段階で変身。iOS・Android・Apple Watch・Wear OS無料。",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "H3ヘックスグリッド（約175mタイル）でのGPS領土キャプチャー",
-        "シーズン開始時に選ぶ3チーム：FLAME（レッド、攻撃 3/1/6）、WAVE（ブルー、防衛 3/6/1）、CHAOS（パープル、探索 6/2/2）— 新しい土地 / 味方 / 敵ヘックスあたりのポイント",
-        "40日間の対戦シーズン：ポイント・順位・チーム選択はThe Voidでリセット、ヘックスの地図はシーズンを越えて保持",
-        "領土の階層：ヘックス → 州 → 国 → リージョン → 大陸。リージョンのラベルと大陸の旗で首位のホーム州と国籍を表示",
-        "階層別リーダーボード：ゾーン、地区、州",
-        "不正対策：加速度センサー検証、GPS精度≤50m、25 km/hの速度上限、12 min/kmより速いペースでのみキャプチャー",
-        "バッテリー最適化された0.5 HzのGPSポーリング",
-        "ペース安定度スコア（CVベースの安定性指標）",
-        "プライバシー重視：ヘックスデータにランナーIDなし、所有はチームの色・州名・国旗のみで表示",
-        "手首でライブペースとヘックスキャプチャー通知を受け取れるApple Watch（watchOS 10+）およびWear OS（Wear OS 3+、Galaxy Watch 4+ / Pixel Watch）コンパニオン"
-      ],
-      "keywords": "GPSランニングゲーム, 位置情報ランニングゲーム, ゲーミフィケーションランニングアプリ, 陣取りランニング, ヘックス陣取りゲーム, チームランニング対戦, フィットネスゲームアプリ, ランニングチャレンジアプリ, 競争型ランニングアプリ, Strava代替ゲーム, Pokemon GOのようなランニングゲーム, 2026年おすすめランニングゲーム"
-    },
-    {
-      "@type": "HowTo",
-      "name": "RunStrictの遊び方 — GPS陣取りランニングゲーム",
-      "description": "RunStrict GPSランニングゲームで、走って六角形の領土タイルを奪う方法。靴ひもを結ぶところから、チームの配分でスコアを稼ぐまでの4つの簡単なステップ。",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "GPSトラッキングでランニングを開始する",
-          "text": "RunStrictを開いて走り始めよう。GPSがルートをリアルタイムで記録します。ヘックスキャプチャーモードを起動するには、20秒移動平均ペースを12 min/kmより速く保ちます。不正対策として加速度センサーで実際の動きを検証します。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "六角形の陣地タイルを塗り替える",
-          "text": "あなたが実際に走り抜けた約175mごとの六角形タイル（Uber H3 解像度9）は、あなたのチームの色 — FLAME（レッド）、WAVE（ブルー）、CHAOS（パープル） — に塗り替わります。ヘックスを最後に通過したランナーがそのヘックスを支配します。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "街のマップを制覇する",
-          "text": "ヘックスは州、国、リージョン、大陸へと積み上がります。地図を引くと、各リージョンを制するランナーたちのホーム州の名前が表示され、各大陸を制する国籍の旗が掲げられます。ゾーン・地区・州のリーダーボードを駆け上がろう。",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "配分でスコアを稼ぐ",
-          "text": "通過するヘックスはすべて、新しい土地（誰も走ったことがない）、味方ヘックス（すでにチームのもの）、敵ヘックスのいずれかです。どのチームも同じ10ポイントをこの3つに配分します：FLAME 3 / 1 / 6（攻撃）、WAVE 3 / 6 / 1（防衛）、CHAOS 6 / 2 / 2（探索）。味方ヘックスはヘックスごとに1日1回、新しい土地と敵ヘックスは毎回スコアになります。倍率はなし — この表がルールのすべてです。",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "RunStrict チーム比較",
-      "description": "RunStrictの3チーム比較：FLAME（レッド）、WAVE（ブルー）、CHAOS（パープル）。どのチームも同じ10ポイントを新しい土地・味方・敵ヘックスに配分し、その配分がチームの流儀です。",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME（レッドチーム）",
-          "description": "攻撃の流儀。ヘックスあたりのポイント：新しい土地3、味方1、敵6。敵ヘックスはゲーム内最大の単発スコアなので、FLAMEは敵陣に押し込むことで勝ちます。土地を奪うのが好きなランナーに最適。"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE（ブルーチーム）",
-          "description": "防衛の流儀。ヘックスあたりのポイント：新しい土地3、味方6、敵1。チームがすでに持つヘックスを走り直すと、ヘックスごとに1日1回6ポイント。WAVEは毎日同じ街にみんなで顔を出すことで勝ちます。守るのが好きなランナーに最適。"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS（パープルチーム）",
-          "description": "探索の流儀。ヘックスあたりのポイント：新しい土地6、味方2、敵2。どのシーズンでも誰も走ったことのないヘックスが6ポイント。地図はシーズンを越えて保持されるため、手つかずの土地は希少になる一方です。誰も走っていない道を開拓するランナーに最適。"
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "ja",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "RunStrictとは何ですか？",
+          "name": "RunStrictは無料ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは、あなたの実際のランニングが街のリアルなマップ上で六角形の陣地タイルを奪い取る、無料の位置情報GPSランニングゲームです。FLAME、WAVE、CHAOSの3つのチームから1つを選び、40日間のシーズンがThe Voidのリセットで終わる前に街の支配を競います。UberのH3ヘックスグリッドシステムを約175mのタイルで使用しています。"
+            "text": "はい、App StoreおよびGoogle Playで無料ダウンロードでき、Apple Watch・Wear OSアプリも含まれます。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictではヘックスの奪取はどのように機能しますか？",
+          "name": "21段階の変身はどのように進みますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "GPSがルートをリアルタイムで記録します。実際に走り抜けた約175mの六角形タイルは、すべてあなたのチームの色に 塗り替わります。最後に走ったランナーがそのヘックスを保持します。12 min/kmより速いペースを保つと キャプチャーモードが起動します。スプーフィングは不可 — 加速度センサーの検証がチーターを排除します。"
+            "text": "1 km以上の認定屋外ランで1 kmごとに生涯ステップが+1増えます（端数は自動繰越）。300ステップ・21の実写動画段階を通じて、ベッドの錨から生ける彫像へ進化します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictは無料でプレイできますか？",
+          "name": "走るのをサボるとどうなりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "はい、RunStrictは完全に無料でダウンロードしてプレイできます。現在、iOS（App Store）およびAndroid（Google Play）でご利用いただけます。"
+            "text": "1 km以上のランがない日がGMT+2で丸3日続くごとに1ステップ後退します。休み続けるとピザ箱や空き缶、お腹の肉が戻ってきます。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictのThe Voidとは何ですか？",
+          "name": "40日シーズンが終わると体もリセットされますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Voidは40日ごとに訪れるシーズン終了リセットです。ポイント、順位、チーム選択はすべて消え、全員がチームを 選び直します。地図そのものはリセットされません — 土地は最後のランナーを覚えています — だから次のシーズンは すでに争われた土地から始まり、本当に手つかずのヘックスはどんどん希少になっていきます。"
+            "text": "いいえ。ボディの進化は生涯引き継がれます。40日ごとにリセットされるのはシーズン距離ランキングだけです。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictではどのチームに参加できますか？",
+          "name": "なぜ最初の1 kmで叫んだり文句を言うのですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "どのチームも同じ10ポイントを3種類のヘックスに配分します。攻めるのが好きならFLAME — 敵ヘックス6、 新しい土地3、味方1。守るのが好きならWAVE — 味方ヘックス6（ヘックスごとに1日1回）、新しい土地3、 敵1。探索が好きならCHAOS — 誰も走ったことのないヘックス6、それ以外は2。登録時に一度選ぶと、 The Voidまで固定されます。"
+            "text": "走り出しが一番つらいからです。開始するとサイレンで飛び起き、1 kmまでは文句を言い続け、超えると静かな呼吸に変わります。音声ミュートもいつでも可能です。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはiPhoneとAndroidで利用できますか？",
+          "name": "ヘックスマップの3Dアイテムは何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは現在、iOS（App Store、iOS 15+が必要）およびAndroid（Google Play、Android 10+が必要）でご利用いただけ、新たにApple Watch（watchOS 10+）とWear OS（Wear OS 3+、Galaxy Watch 4+ / Pixel Watch）のコンパニオンアプリも登場しました。ヘックスの奪取には50m以下のGPS精度が必要です。"
+            "text": "約175 mのH3ヘックスを走ると現在ステージの3Dスタンプが残ります。コーラ缶やピザから始まり、ウォーターボトル、ランニングシューズ、ダンベル、黄金トロフィーへ進化します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはStravaやNike Run Clubとどう違いますか？",
+          "name": "対応しているスマートウォッチと連携サービスは？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "StravaやNike Run Clubは個人のフィットネス記録 — 距離、ペース、心拍 — に特化しています。RunStrictはその上に 競争型の領土奪取ゲームの層を重ねます。すべてのランがチーム戦の領土戦における戦略的な一手となり、ヘックスを 塗り替え、チームの流儀でスコアを稼ぎ、階層別リーダーボードで競います。StravaとRiskの出会い、と思ってください。"
+            "text": "iPhone (iOS 15+)、Android (10+)、Apple Watch (watchOS 10+)、Wear OS (3+・Galaxy Watch / Pixel Watch) に対応し、Apple HealthやHealth Connectとも連携します。"
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrictはPokemon GOとどう違いますか？",
+          "name": "走行ルートや自宅住所は他の人に見られますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrictは位置情報ゲームという点は同じですが、ペース検証（12 min/km未満）付きの実際のランニングが必要です。 仮想の生き物はいません — 実際の運動によって、街の地図上の本物の領土タイルを奪います。加速度センサー検証を 含む不正対策により、本物のランだけがカウントされます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictはスマホのバッテリーを消耗しますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "いいえ。RunStrictはバッテリー最適化された0.5 HzのGPSポーリング（2秒に1回）を使用し、データの同期はアプリの起動時、再開時、ラン完了時のみ行います。バッテリーを消耗し続ける常時接続のWebSocketはありません。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictでGPS偽装を使って不正できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "できません。RunStrictは多層の不正対策を採用しています：25 km/hの速度上限、実際の動きを確認する加速度センサー検証、GPS精度≤50m、そして12 min/kmより速いペースでのみヘックスキャプチャーが起動します。スコアも前日深夜の地図スナップショットを基準にサーバー側で分類・計算されます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrictはどこで利用できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrictはGPSが届くあらゆる街で世界中で機能します。ヘックスグリッドは地球全体をカバーしています。iOS（App Store）およびAndroid（Google Play）で世界中でご利用いただけます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "スコアはどう決まりますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "通過するヘックスはすべて3種類のいずれかです：新しい土地（誰も走ったことがない）、味方ヘックス（すでにチームが 保持）、敵ヘックス。チームごとの表がポイントを決めます — 新しい土地 / 味方 / 敵の順に、FLAME 3 / 1 / 6、 WAVE 3 / 6 / 1、CHAOS 6 / 2 / 2。味方ヘックスはヘックスごとに1日1回、新しい土地と敵ヘックスは毎回スコアに なります。倍率もバフもありません — この表がルールのすべてです。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "チームは変更できますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "シーズン中はできません。登録時にFLAME、WAVE、CHAOSから選ぶと、The Voidまで固定されます。新しいシーズンごとに、 3チームから改めて自由に選べます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "リージョンや大陸は誰のものになりますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ヘックスは州、国、リージョン、大陸へと積み上がり、毎日深夜0時（GMT+2）に確定します。ヘックスの保持者は常に チームの色で示されます。リージョンまで引くと、そこで最も多くの土地を持つランナーたちのホーム州の名前が表示され、 大陸まで引くと、最も多く持つ国籍の旗が掲げられます。同数なら前日の保持者が維持されます。 個人単位で表示されるものは一切ありません。"
+            "text": "いいえ。GPSルート線や正確な住所は公開されません。地図ヘックスには最新通過者のステージスタンプと表示名のみが表示され、ゲストモードも利用できます。"
           }
         }
       ]

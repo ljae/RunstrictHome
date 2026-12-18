@@ -6,7 +6,7 @@
       "name": "RunStrict",
       "url": "https://runstrict.com",
       "logo": "https://runstrict.com/assets/runner_logo_transparent.png",
-      "description": "RunStrict crea giochi di corsa GPS basati sulla posizione che trasformano le corse quotidiane in una guerra territoriale a squadre.",
+      "description": "Scopri il riluttante uomo in video reale di RunStrict. Salta le corse e la sua camera si riempie di cartoni di pizza mentre cresce la pancia. Corri lo stesso e trasformalo in 21 fasi da Ancora del letto a Statua vivente. Gratis su iOS, Android, Apple Watch e Wear OS.",
       "sameAs": [
         "https://www.instagram.com/runstrict/",
         "https://youtube.com/@user-ku4hf4ug9t",
@@ -18,271 +18,104 @@
       "@type": "WebSite",
       "name": "RunStrict",
       "url": "https://runstrict.com",
-      "description": "RunStrict è un gioco di corsa GPS gratuito in cui i tuoi passi conquistano territorio esagonale. Scegli la tua squadra, ribalta gli esagoni, domina la tua città.",
+      "inLanguage": "it",
+      "description": "Un'app di corsa il cui personaggio video peggiora quando salti e si trasforma controvoglia in 21 fasi da Ancora del letto a Statua vivente quando corri.",
       "publisher": {
         "@type": "Organization",
         "name": "RunStrict"
       },
-      "dateModified": "2026-09-11",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".sr-only",
-          ".faq-a p",
-          ".hero-sub",
-          ".athlete-sub"
-        ]
-      }
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "MobileApplication",
       "name": "RunStrict",
-      "alternateName": "RunStrict Gioco di Corsa GPS",
-      "description": "Un gioco di corsa GPS gratuito basato sulla posizione in cui i giocatori catturano tasselli di territorio esagonali attraversandoli fisicamente di corsa. Scegli una delle tre squadre — FLAME, WAVE o CHAOS — alla registrazione della stagione; ognuna divide gli stessi 10 punti tra esagoni nuovi, alleati e nemici, quindi la tua squadra è la tua dottrina di punteggio. Compete nelle classifiche di Zona, Distretto e Provincia prima che la stagione di 40 giorni si azzeri in The Void. Usa la griglia esagonale H3 di Uber a risoluzione 9 (tasselli di ~175 m); gli esagoni si sommano in province, paesi, regioni e continenti. Anti-cheat verificato con accelerometro e controlli di precisione GPS.",
+      "inLanguage": "it",
+      "description": "Scopri il riluttante uomo in video reale di RunStrict. Salta le corse e la sua camera si riempie di cartoni di pizza mentre cresce la pancia. Corri lo stesso e trasformalo in 21 fasi da Ancora del letto a Statua vivente. Gratis su iOS, Android, Apple Watch e Wear OS.",
       "operatingSystem": [
         "iOS 15+",
         "Android 10+",
         "watchOS 10+",
         "Wear OS 3+"
       ],
-      "applicationCategory": "SportsApplication",
+      "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Running",
-      "genre": [
-        "Sports",
-        "Strategy",
-        "Location-based Game"
-      ],
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
       },
-      "author": {
-        "@type": "Organization",
-        "name": "RunStrict",
-        "url": "https://runstrict.com"
-      },
-      "url": "https://runstrict.com",
-      "installUrl": [
-        "https://apps.apple.com/us/app/runstrict/id6760189457",
-        "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
       "downloadUrl": [
         "https://apps.apple.com/us/app/runstrict/id6760189457",
         "https://play.google.com/store/apps/details?id=com.neondialactic.runstrict"
-      ],
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
-      "softwareVersion": "2.0",
-      "screenshot": [
-        "https://runstrict.com/assets/territory_SS.jpg",
-        "https://runstrict.com/assets/leader_SS.jpg",
-        "https://runstrict.com/assets/run_SS.jpg",
-        "https://runstrict.com/assets/stats_SS.jpg"
-      ],
-      "featureList": [
-        "Cattura di territorio GPS su griglia esagonale H3 (tasselli di ~175 m)",
-        "Tre squadre scelte a inizio stagione: FLAME (Rosso, attacco 3/1/6), WAVE (Blu, difesa 3/6/1), CHAOS (Viola, esplorazione 6/2/2) — punti per esagono nuovo / alleato / nemico",
-        "Stagioni competitive di 40 giorni: punti, posizioni e scelte di squadra si azzerano in The Void; la mappa degli esagoni persiste tra le stagioni",
-        "Scala territoriale: esagono → provincia → paese → regione → continente, con etichette di regione e bandiere di continente per la provincia di casa e la nazionalità in testa",
-        "Classifiche a livelli: Zona, Distretto, Provincia",
-        "Anti-cheat: verifica con accelerometro, precisione GPS ≤50 m, limite di 25 km/h, cattura solo sotto i 12 min/km",
-        "Polling GPS a 0,5 Hz ottimizzato per la batteria",
-        "Punteggio di costanza del passo (metrica di stabilità basata sul CV)",
-        "Privacy prima di tutto: nessun ID runner nei dati degli esagoni; il possesso si mostra solo con colore della squadra, nome della provincia e bandiera",
-        "App companion per Apple Watch (watchOS 10+) e Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch) con passo in tempo reale e avvisi di cattura al polso"
-      ],
-      "keywords": "gioco di corsa GPS, gioco di corsa basato sulla posizione, app di corsa gamificata, corsa con conquista del territorio, gioco di territorio esagonale, competizione di corsa a squadre, app di gioco fitness, app di sfide di corsa, app di corsa competitiva, gioco alternativo a Strava, gioco di corsa come Pokemon GO, miglior gioco di corsa 2026"
-    },
-    {
-      "@type": "HowTo",
-      "name": "Come giocare a RunStrict — Gioco di corsa GPS con conquista del territorio",
-      "description": "Impara a catturare tasselli di territorio esagonali correndo nel gioco di corsa GPS RunStrict. Quattro semplici passi, dall'allacciare le scarpe al segnare con la ripartizione della tua squadra.",
-      "totalTime": "PT30M",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Inizia a correre con il tracciamento GPS",
-          "text": "Apri RunStrict e inizia a correre. Il GPS traccia il tuo percorso in tempo reale. Mantieni un passo medio mobile su 20 secondi sotto i 12 min/km per attivare la modalità cattura esagoni. L'anti-cheat verifica il movimento fisico tramite accelerometro.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Ribalta le tessere di territorio esagonale",
-          "text": "Ogni tessera esagonale di ~175m (Uber H3 risoluzione 9) che attraversi fisicamente di corsa si ribalta al colore della tua squadra — FLAME (Rossa), WAVE (Blu) o CHAOS (Viola). L'ultimo corridore a passare per un esagono ne ha il controllo.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Domina la mappa della città",
-          "text": "Gli esagoni si sommano in province, paesi, regioni e continenti. Allontana la mappa e vedrai il nome della provincia di casa dei runner che dominano ogni regione, e la bandiera della nazionalità che domina ogni continente. Scala le classifiche di Zona, Distretto e Provincia.",
-          "url": "https://runstrict.com/#how-it-works"
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Segna con la ripartizione",
-          "text": "Ogni esagono che attraversi è terreno nuovo (mai corso da nessuno), un esagono alleato (già della tua squadra) o un esagono nemico. Ogni squadra divide gli stessi 10 punti tra questi tre: FLAME paga 3 / 1 / 6 (attacco), WAVE 3 / 6 / 1 (difesa), CHAOS 6 / 2 / 2 (esplorazione). Gli esagoni alleati pagano una volta per esagono al giorno; nuovi e nemici pagano a ogni corsa. Niente moltiplicatori — la tabella è tutta la regola.",
-          "url": "https://runstrict.com/#teams"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "RunStrict",
-          "item": "https://runstrict.com/"
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "name": "Confronto delle squadre di RunStrict",
-      "description": "Confronta le tre squadre di RunStrict: FLAME (Rosso), WAVE (Blu) e CHAOS (Viola). Ogni squadra divide gli stessi 10 punti tra esagoni nuovi, alleati e nemici; la ripartizione è la dottrina della squadra.",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "FLAME (Squadra Rossa)",
-          "description": "Dottrina d'attacco. Punti per esagono: terreno nuovo 3, alleato 1, nemico 6. Un esagono nemico è il punteggio singolo più alto del gioco, quindi FLAME vince spingendo nelle strade avversarie. Ideale per runner a cui piace prendere terreno."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "WAVE (Squadra Blu)",
-          "description": "Dottrina di difesa. Punti per esagono: terreno nuovo 3, alleato 6, nemico 1. Ripercorrere un esagono che la tua squadra già tiene paga 6, una volta per esagono al giorno, quindi WAVE vince presentandosi ogni giorno sulle stesse strade, insieme. Ideale per runner a cui piace difendere."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "CHAOS (Squadra Viola)",
-          "description": "Dottrina di esplorazione. Punti per esagono: terreno nuovo 6, alleato 2, nemico 2. Un esagono che nessuno ha mai corso, in nessuna stagione, paga 6. Poiché la mappa persiste tra le stagioni, il terreno intatto diventa sempre più raro. Ideale per runner che tracciano strade mai corse."
-        }
       ]
     },
     {
       "@type": "FAQPage",
-      "datePublished": "2026-01-01",
-      "dateModified": "2026-09-11",
+      "inLanguage": "it",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Cos'è RunStrict?",
+          "name": "RunStrict è gratis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict è un gioco di corsa GPS gratuito basato sulla posizione in cui le tue corse fisiche conquistano tessere di territorio esagonale su una mappa reale della tua città. Scegli tra tre squadre — FLAME, WAVE o CHAOS — e competi per controllare la tua città prima che la stagione di 40 giorni termini con l'azzeramento di The Void. Utilizza il sistema di griglia esagonale H3 di Uber con tessere di ~175m."
+            "text": "Sì — RunStrict è gratis su App Store e Google Play, incluse le app Apple Watch e Wear OS."
           }
         },
         {
           "@type": "Question",
-          "name": "Come funziona la conquista degli esagoni in RunStrict?",
+          "name": "Come funziona la trasformazione in 21 fasi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Il GPS traccia il tuo percorso in tempo reale. Ogni tassello esagonale di ~175 m che attraversi fisicamente si ribalta al colore della tua squadra. L'ultimo runner a passare su un esagono lo tiene. Tieni un passo sotto i 12 min/km per attivare la modalità cattura. Niente spoofing — la verifica con accelerometro blocca chi bara."
+            "text": "Ogni corsa esterna valida di almeno 1 km aggiunge +1 passo a vita per km (i metri residui si accumulano). In 300 passi e 21 fasi video, uomo e camera passano da Ancora del letto a Statua vivente."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict è gratuito?",
+          "name": "Cosa succede se salto giorni di corsa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sì, RunStrict è completamente gratuito da scaricare e giocare. Disponibile ora su iOS (App Store) e Android (Google Play)."
+            "text": "Ogni 3 giorni interi GMT+2 senza una corsa da 1 km+ perdi 1 passo. Stai fermo troppo a lungo e pizza, lattine e pancia tornano."
           }
         },
         {
           "@type": "Question",
-          "name": "Cos'è The Void in RunStrict?",
+          "name": "Il mio fisico si azzera a fine stagione?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Void è l'azzeramento di fine stagione ogni 40 giorni. Tutti i punti, le classifiche e le scelte di squadra vengono cancellati e tutti scelgono di nuovo la squadra. La mappa in sé non si azzera — la terra ricorda il suo ultimo runner — quindi la stagione successiva parte su terreno conteso, e gli esagoni davvero intatti diventano sempre più rari."
+            "text": "Mai. La trasformazione fisica è permanente. Ogni 40 giorni si resetta solo la classifica dei chilometri stagionali."
           }
         },
         {
           "@type": "Question",
-          "name": "A quali squadre posso unirmi in RunStrict?",
+          "name": "Perché urla e si lamenta nel primo chilometro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ogni squadra divide gli stessi 10 punti tra tre tipi di esagono. FLAME se ti piace attaccare — un esagono nemico paga 6, terreno nuovo 3, il tuo 1. WAVE se ti piace difendere — i tuoi esagoni pagano 6 (una volta per esagono al giorno), terreno nuovo 3, nemico 1. CHAOS se ti piace esplorare — un esagono che nessuno ha mai corso paga 6, tutto il resto 2. Scegli una volta alla registrazione; la scelta resta bloccata fino a The Void."
+            "text": "Perché iniziare è la parte più dura. La sirena lo sveglia, brontola fino a 1 km e poi respira con te mentre il coach reale ti guida. Puoi silenziarlo quando vuoi."
           }
         },
         {
           "@type": "Question",
-          "name": "RunStrict è disponibile su iPhone e Android?",
+          "name": "Cosa sono gli oggetti 3D sulla mappa esagonale?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict è disponibile ora su iOS (App Store, richiede iOS 15+) e Android (Google Play, richiede Android 10+), con nuovissime app compagne per Apple Watch (watchOS 10+) e Wear OS (Wear OS 3+, Galaxy Watch 4+ / Pixel Watch). Per la conquista degli esagoni è richiesta una precisione GPS di 50m o migliore."
+            "text": "Correndo negli esagoni H3 da ~175 m li timbri con l'oggetto 3D della tua fase: da lattina di cola e pizza fino a scarpe da corsa, manubri e trofeo d'oro."
           }
         },
         {
           "@type": "Question",
-          "name": "In cosa è diverso RunStrict da Strava o Nike Run Club?",
+          "name": "Quali smartwatch e piattaforme salute sono supportati?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Strava e Nike Run Club si concentrano sul tracciamento personale — distanza, passo, frequenza cardiaca. RunStrict aggiunge sopra le tue corse un livello di gioco competitivo di conquista territoriale. Ogni corsa è una mossa strategica in una guerra territoriale a squadre in cui ribalti esagoni, segni secondo la dottrina della tua squadra e competi in classifiche a livelli. Pensa a Strava che incontra Risiko."
+            "text": "iPhone (iOS 15+), Android (10+), Apple Watch (watchOS 10+) e Wear OS (3+, Galaxy Watch e Pixel Watch), con Apple Health e Health Connect."
           }
         },
         {
           "@type": "Question",
-          "name": "In cosa è diverso RunStrict da Pokemon GO?",
+          "name": "Gli altri vedono i miei percorsi o il mio indirizzo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RunStrict condivide il concetto basato sulla posizione, ma richiede una corsa vera con verifica del passo (sotto i 12 min/km). Non ci sono creature virtuali — catturi veri tasselli di territorio sulla mappa della città con lo sforzo fisico. Le misure anti-cheat, inclusa la verifica con accelerometro, garantiscono che contino solo le corse reali."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "RunStrict consuma la batteria del telefono?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. RunStrict usa un polling GPS a 0.5 Hz ottimizzato per la batteria (una volta ogni 2 secondi) e sincronizza i dati solo all'avvio dell'app, alla ripresa e al completamento della corsa. Non ci sono connessioni WebSocket persistenti che consumano la batteria."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Si può barare in RunStrict con lo spoofing del GPS?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. RunStrict usa un anti-cheat a più livelli: limite di 25 km/h, verifica con accelerometro per confermare il movimento fisico, precisione GPS obbligatoria ≤50 m, e la cattura degli esagoni si attiva solo con un passo sotto i 12 min/km. Inoltre i punti vengono classificati e calcolati lato server rispetto all'istantanea della mappa della mezzanotte precedente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Dove è disponibile RunStrict?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "RunStrict funziona in tutto il mondo in qualsiasi città con copertura GPS. La griglia esagonale copre l'intero pianeta. Disponibile su iOS (App Store) e Android (Google Play) in tutto il mondo."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Come funziona il punteggio?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ogni esagono che attraversi è di uno di tre tipi: terreno nuovo (nessuno l'ha mai corso), esagono alleato (la tua squadra lo tiene già) o esagono nemico. La tabella della tua squadra fissa i punti — FLAME 3 / 1 / 6, WAVE 3 / 6 / 1, CHAOS 6 / 2 / 2 per nuovo / alleato / nemico. Gli esagoni alleati pagano una volta per esagono al giorno; nuovi e nemici pagano a ogni corsa. Niente moltiplicatori, niente buff — la tabella è tutta la regola."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Posso cambiare squadra?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Non durante una stagione. Scegli FLAME, WAVE o CHAOS alla registrazione e la scelta resta bloccata fino a The Void. Ogni nuova stagione riparte con una scelta libera tra le tre."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "A chi appartiene una regione o un continente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Gli esagoni si sommano in province, paesi, regioni e continenti, assegnati ogni notte a mezzanotte (GMT+2). Il colore della squadra mostra sempre chi tiene un esagono. Allontana la mappa fino a una regione e vedrai il nome della provincia di casa dei runner che lì tengono più terreno; allontanala fino a un continente e sventolerà la bandiera della nazionalità che ne tiene di più. In caso di parità resta il proprietario di ieri. Niente viene mai mostrato per persona."
+            "text": "No. RunStrict non pubblica mai la tua traccia GPS né il tuo indirizzo esatto. Gli esagoni mostrano solo il timbro di fase e il nome dell'ultimo runner."
           }
         }
       ]

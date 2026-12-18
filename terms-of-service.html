@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms of Service — RunStrict</title>
-  <meta name="description" content="Terms of Service for RunStrict, the location-based running game." />
+  <meta name="description" content="Terms of Service for RunStrict (Version 2.1, updated December 16, 2026)." />
   <link rel="canonical" href="https://runstrict.com/terms-of-service.html" />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0A0A0F" />
+  <meta name="theme-color" content="#0B1120" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -15,12 +15,13 @@
   <meta property="og:url" content="https://runstrict.com/terms-of-service.html" />
   <meta property="og:site_name" content="RunStrict" />
   <meta property="og:title" content="Terms of Service — RunStrict" />
-  <meta property="og:description" content="Terms of Service for RunStrict, the GPS location-based running game. Play fair. Run real. No spoofing." />
-  <meta property="og:image" content="https://runstrict.com/assets/og-image.png" />
+  <meta property="og:description" content="Terms of Service for RunStrict. Play fair. Run real. No GPS spoofing." />
+  <meta property="og:image" content="https://runstrict.com/assets/man/stages/00.webp" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@runstrictapp" />
   <meta name="twitter:title" content="Terms of Service — RunStrict" />
-  <meta name="twitter:description" content="Terms of Service for RunStrict, the GPS running game." />
+  <meta name="twitter:description" content="Terms of Service for RunStrict. Play fair. Run real. No GPS spoofing." />
+
   <!-- ─── Google Analytics 4 ─── -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PKVNR2L0JB"></script>
   <script>
@@ -32,228 +33,170 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --black:   #0A0A0F;
-      --dark:    #12121C;
-      --dark2:   #1A1A2E;
-      --border:  rgba(255,255,255,0.08);
-      --text:    #E8E8F0;
-      --text-dim: rgba(232,232,240,0.55);
-      --accent:  #00E5FF;
-      --red:     #FF3B30;
-      --blue:    #007AFF;
+      --bg:       #0B1120;
+      --surface:  rgba(30, 41, 59, 0.56);
+      --border:   rgba(255, 255, 255, 0.09);
+      --text:     #F8FAFC;
+      --text-soft: rgba(248, 250, 252, 0.76);
+      --text-dim: rgba(248, 250, 252, 0.50);
+      --blue:     #008DFF;
+      --red:      #FF003C;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Inter', -apple-system, sans-serif;
-      background: var(--black);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.72;
     }
-    h1, h2, h3, h4 {
-      font-family: 'Space Grotesk', sans-serif;
+    h1, h2, h3 {
+      font-family: 'Sora', sans-serif;
       letter-spacing: -0.02em;
-      line-height: 1.2;
+      line-height: 1.25;
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: #60BFFF; text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* Nav */
     nav {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10,10,15,0.9);
+      background: rgba(11, 17, 32, 0.9);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
-      padding: 0 40px;
+      padding: 0 32px;
       height: 64px;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
-    .nav-logo img { height: 36px; width: auto; display: block; }
-    .nav-back {
-      font-size: 0.875rem;
-      color: var(--text-dim);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .nav-logo img { height: 30px; width: auto; display: block; }
+    .nav-back { font-size: 0.875rem; color: var(--text-dim); font-family: 'Sora', sans-serif; font-weight: 600; }
     .nav-back:hover { color: var(--text); text-decoration: none; }
 
-    /* Layout */
-    .legal-wrap {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 80px 40px 120px;
-    }
-    .legal-header {
-      margin-bottom: 56px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-    .legal-badge {
-      display: inline-block;
-      font-size: 0.7rem;
+    .legal-wrap { max-width: 780px; margin: 0 auto; padding: 72px 28px 110px; }
+    .legal-header { margin-bottom: 44px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+    .legal-header h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); margin-bottom: 14px; }
+    .legal-meta { font-size: 0.88rem; color: var(--text-dim); margin-bottom: 20px; }
+    .legal-intro p { color: var(--text-soft); margin-top: 12px; }
+    .legal-callout {
+      margin-top: 18px;
+      padding: 16px 20px;
+      border-radius: 14px;
+      background: rgba(255, 0, 60, 0.09);
+      border: 1px solid rgba(255, 0, 60, 0.30);
+      font-size: 0.88rem;
+      color: var(--text);
       font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: rgba(0,229,255,0.08);
-      border: 1px solid rgba(0,229,255,0.2);
-      border-radius: 100px;
-      padding: 5px 14px;
-      margin-bottom: 20px;
-    }
-    .legal-header h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      margin-bottom: 12px;
-    }
-    .legal-header .meta {
-      color: var(--text-dim);
-      font-size: 0.9rem;
     }
 
-    /* Sections */
-    .legal-section {
+    .legal-toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 26px;
       margin-bottom: 48px;
     }
+    .legal-toc h4 {
+      font-family: 'Sora', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-dim);
+      margin-bottom: 12px;
+    }
+    .legal-toc ol {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 6px 20px;
+      font-size: 0.9rem;
+    }
+
+    .legal-section { margin-bottom: 44px; scroll-margin-top: 84px; }
     .legal-section h2 {
-      font-size: 1.3rem;
-      margin-bottom: 16px;
+      font-size: 1.35rem;
       color: var(--text);
-      padding-top: 4px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
     }
     .legal-section h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin: 24px 0 10px;
-      color: var(--text);
+      font-size: 1.02rem;
+      color: #7DD3FC;
+      margin: 20px 0 8px;
     }
-    .legal-section p {
-      color: var(--text-dim);
-      margin-bottom: 14px;
-      font-size: 0.95rem;
-    }
-    .legal-section ul, .legal-section ol {
-      color: var(--text-dim);
-      padding-left: 24px;
-      margin-bottom: 14px;
-      font-size: 0.95rem;
-    }
-    .legal-section li { margin-bottom: 8px; }
-    .legal-section strong { color: var(--text); }
+    .legal-section p { color: var(--text-soft); margin-bottom: 12px; }
+    .legal-section ul { margin: 8px 0 16px 22px; color: var(--text-soft); }
+    .legal-section li { margin-bottom: 7px; }
 
-    /* Table of contents */
-    .toc {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 32px;
-      margin-bottom: 56px;
-    }
-    .toc h4 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-dim);
-      margin-bottom: 16px;
-    }
-    .toc ol {
-      padding-left: 20px;
-      color: var(--text-dim);
-      font-size: 0.9rem;
-    }
-    .toc li { margin-bottom: 8px; }
-    .toc a { color: var(--accent); }
-
-    /* Highlight / warn boxes */
-    .highlight-box {
-      background: rgba(0,229,255,0.05);
-      border: 1px solid rgba(0,229,255,0.15);
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-bottom: 24px;
-      font-size: 0.9rem;
-      color: var(--text-dim);
-    }
-    .warn-box {
-      background: rgba(255,59,48,0.05);
-      border: 1px solid rgba(255,59,48,0.2);
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin-bottom: 16px;
-      font-size: 0.9rem;
-      color: var(--text-dim);
-    }
-
-    /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 40px;
+      padding: 34px 28px;
       text-align: center;
-      color: var(--text-dim);
       font-size: 0.85rem;
+      color: var(--text-dim);
     }
-    footer a { color: var(--accent); }
-    .footer-links { margin-top: 12px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
-
-    @media (max-width: 600px) {
-      nav { padding: 0 20px; }
-      .legal-wrap { padding: 48px 20px 80px; }
+    .footer-links {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
     }
+    .footer-links a { color: var(--text-soft); }
   </style>
 </head>
 <body>
 
   <nav>
-    <a href="index.html" class="nav-logo">
-      <img src="assets/runner_logo_transparent.png" alt="RunStrict" />
+    <a href="index.html" class="nav-logo" aria-label="RunStrict Home">
+      <picture>
+        <source srcset="assets/runner_logo_transparent.webp" type="image/webp" />
+        <img src="assets/runner_logo_transparent.png" alt="RunStrict" />
+      </picture>
     </a>
-    <a href="index.html" class="nav-back">← Back to Home</a>
+    <a href="index.html" class="nav-back">&larr; Back to Home</a>
   </nav>
 
   <main class="legal-wrap">
-
-    <div class="legal-header">
-      <div class="legal-badge">Legal</div>
+    <header class="legal-header">
       <h1>Terms of Service</h1>
-      <p class="meta">Effective Date: September 11, 2026 &nbsp;·&nbsp; Updated: October 18, 2026 &nbsp;·&nbsp; Version: 1.1</p>
-    </div>
+      <div class="legal-meta"><strong>Effective Date:</strong> March 1, 2026 &nbsp;&middot;&nbsp; <strong>Last Updated:</strong> December 16, 2026 &nbsp;&middot;&nbsp; <strong>Version:</strong> 2.1</div>
+      <div class="legal-intro">
+      <div class="legal-callout">PLEASE READ THESE TERMS CAREFULLY BEFORE USING RUNSTRICT. BY CREATING AN ACCOUNT OR USING THE APP, YOU AGREE TO BE BOUND BY THESE TERMS.</div>
+      </div>
+    </header>
 
-    <div class="toc">
+    <div class="legal-toc">
       <h4>Contents</h4>
       <ol>
-        <li><a href="#s1">Acceptance of Terms</a></li>
-        <li><a href="#s2">Eligibility</a></li>
-        <li><a href="#s3">The Service</a></li>
-        <li><a href="#s4">User Accounts</a></li>
-        <li><a href="#s5">Location Services and GPS</a></li>
-        <li><a href="#s6">Seasonal Gameplay and The Void</a></li>
-        <li><a href="#s7">Scoring</a></li>
-        <li><a href="#s8">Acceptable Use</a></li>
-        <li><a href="#s9">Intellectual Property</a></li>
-        <li><a href="#s10">Third-Party Services</a></li>
-        <li><a href="#s11">Disclaimers and Liability</a></li>
-        <li><a href="#s12">Termination</a></li>
-        <li><a href="#s13">Changes to Terms</a></li>
-        <li><a href="#s14">Governing Law</a></li>
-        <li><a href="#s15">Contact</a></li>
+        <li><a href="#s1">1. Acceptance of Terms</a></li>
+        <li><a href="#s2">2. Eligibility</a></li>
+        <li><a href="#s3">3. The Service</a></li>
+        <li><a href="#s4">4. User Accounts</a></li>
+        <li><a href="#s5">5. Location Services and GPS</a></li>
+        <li><a href="#s6">6. Seasons</a></li>
+        <li><a href="#s7">7. Body Steps, Stress and Items</a></li>
+        <li><a href="#s8">8. Acceptable Use</a></li>
+        <li><a href="#s9">9. Intellectual Property</a></li>
+        <li><a href="#s10">10. Third-Party Services</a></li>
+        <li><a href="#s11">11. Disclaimers and Liability</a></li>
+        <li><a href="#s12">12. Termination</a></li>
+        <li><a href="#s13">13. Changes to Terms</a></li>
+        <li><a href="#s14">14. Governing Law</a></li>
+        <li><a href="#s15">15. Contact</a></li>
       </ol>
-    </div>
-
-    <div class="highlight-box">
-      <strong>PLEASE READ THESE TERMS CAREFULLY BEFORE USING RUNSTRICT.</strong> By creating an account or using the App, you agree to be bound by these Terms.
     </div>
 
     <div class="legal-section" id="s1">
       <h2>1. Acceptance of Terms</h2>
-      <p>These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "you") and RunStrict ("Company", "we", "us") governing your use of the RunStrict mobile application and any related services (collectively, the "Service").</p>
-      <p>By tapping "I agree" and proceeding to create an account, you confirm that you have read, understood, and agree to these Terms and our Privacy Policy. If you do not agree, you may not use the Service.</p>
+      <p>These Terms of Service (&quot;Terms&quot;) constitute a legally binding agreement between you (&quot;User&quot;, &quot;you&quot;) and RunStrict (&quot;Company&quot;, &quot;we&quot;, &quot;us&quot;) governing your use of the RunStrict mobile application and any related services (collectively, the &quot;Service&quot;).</p>
+      <p>By tapping &quot;I agree&quot; and proceeding to create an account, you confirm that you have read, understood, and agree to these Terms and our Privacy Policy. If you do not agree, you may not use the Service.</p>
     </div>
 
     <div class="legal-section" id="s2">
@@ -263,64 +206,60 @@
 
     <div class="legal-section" id="s3">
       <h2>3. The Service</h2>
-      <p>RunStrict is a location-based running game that gamifies territory control through hexagonal maps. The Service includes:</p>
+      <p>RunStrict is a running game. You choose a character, a man, a woman or a dog, who lives in a bedroom and would rather you stayed in bed. Its body gets fitter when you run and worse when you stay away, and it complains about both. The Service includes:</p>
       <ul>
         <li>Real-time GPS tracking during active running sessions</li>
-        <li>Hexagonal territory ("hex") capture and team competition</li>
-        <li>40-day competitive seasons ("The Season")</li>
-        <li>Team-based scoring tables and territory ownership rollups</li>
-        <li>Leaderboards and community competition features</li>
+        <li>A character whose body step goes up as you run and down when you do not</li>
+        <li>Items you unlock by running through map hexagons (&quot;hexes&quot;) and wear on your character</li>
+        <li>Hex colors on the map that show the character type of the latest runner through them</li>
+        <li>40-day seasons (&quot;The Season&quot;) with a ranking of the top 100 runners by distance run in the season</li>
+        <li>Visitors: characters of other runners who ran through the same hexes earlier the same day</li>
+        <li>Your running history, kept on your device</li>
       </ul>
     </div>
 
     <div class="legal-section" id="s4">
       <h2>4. User Accounts</h2>
       <p><strong>4.1 Account Creation.</strong> You may create an account using Apple Sign-In or Google Sign-In. You are responsible for maintaining the confidentiality of your account credentials.</p>
-      <p><strong>4.2 Runner Identity.</strong> Your chosen username, team affiliation, public statistics, and optional profile photo and social profile URL are visible to other users. You can edit or remove your photo and social URL. Opt-in cooperation displays your coarse registered-home region and nationality when enabled.</p>
-      <p><strong>4.3 Team Selection.</strong> When you register for a season, you must choose one team: FLAME (Red), WAVE (Blue) or CHAOS (Purple). Your choice is locked for the remainder of that season and cannot be changed. Every new season begins with a fresh team choice.</p>
-      <p><strong>4.4 Guest Mode.</strong> You may use the Service as a guest for a single session without creating an account. Guest sessions are not preserved across app restarts. Guests may not appear on leaderboards.</p>
+      <p><strong>4.2 Runner Identity.</strong> Your chosen username, nationality (shown as a flag, if you set one), profile photo (if you set one), the distance you run each season and your character (its type, body step, stains, worn items and the time your last run ended) are visible to other signed-in users in the season ranking. Your character and flag may also be shown to other runners as a visitor, and your display name, character stage item, type color and optional flag may be shown on hexes you ran through and on zoomed-out region owner badges, as described in the Privacy Policy.</p>
+      <p><strong>4.3 Character Type.</strong> You choose one character type: man, woman or dog. The type decides the color of the hexes you run through. The teams of earlier versions of RunStrict no longer exist.</p>
+      <p><strong>4.4 Guest Mode.</strong> You may record runs and keep a character locally as a guest. Guest data stays on your device: it is isolated from signed-in accounts, is not uploaded, and is not automatically transferred or backed up to an account. Guests do not appear in the ranking, as visitors or on hexes. Device or app-data deletion can remove this local data.</p>
       <p><strong>4.5 Account Accuracy.</strong> You agree to provide accurate information including your sex and date of birth. This information is used for community statistics only and is not publicly displayed in identifiable form.</p>
     </div>
 
     <div class="legal-section" id="s5">
       <h2>5. Location Services and GPS</h2>
-      <p><strong>5.1 Required Permission.</strong> RunStrict requires access to your device's precise location (GPS) to function. The app tracks your location continuously during active running sessions to:</p>
+      <p><strong>5.1 Required Permission.</strong> RunStrict requires access to your device&#x27;s precise location (GPS) to function. The app tracks your location continuously during active running sessions to:</p>
       <ul>
         <li>Record your route and calculate distance</li>
-        <li>Determine which hexagonal territories you pass through</li>
-        <li>Calculate flip points based on territories captured</li>
+        <li>Determine which hexes you pass through</li>
+        <li>Work out your body steps, hex colors, item unlocks and visitors</li>
         <li>Validate running pace and detect anti-spoofing</li>
       </ul>
       <p><strong>5.2 Scope of Tracking.</strong> Location tracking occurs ONLY during active runs that you explicitly start. The app does not track your location in the background when no run is active.</p>
-      <p><strong>5.3 GPS Accuracy Requirements.</strong> For a territory flip to be counted, your GPS accuracy must be 50 meters or better. Inaccurate readings may result in missed territory captures.</p>
+      <p><strong>5.3 GPS Accuracy Requirements.</strong> For a hex to count as passed, your GPS accuracy must be 50 meters or better. Inaccurate readings may result in missed hexes.</p>
       <p><strong>5.4 Anti-Spoofing.</strong> Automated movement, GPS spoofing, emulator use, or any other method of faking physical activity is strictly prohibited and may result in account termination.</p>
     </div>
 
     <div class="legal-section" id="s6">
-      <h2>6. Seasonal Gameplay and The Void</h2>
-      <p><strong>6.1 Season Duration.</strong> Each competitive season lasts exactly 40 days.</p>
-      <p><strong>6.2 The Void (Season Reset).</strong> On Day 40 (the final day), season scores and team assignments are reset. This is a core game mechanic. The following data is reset at season end:</p>
-      <ul>
-        <li>Season points for all users</li>
-        <li>Team rankings</li>
-        <li>Team assignments (users must re-select teams)</li>
-      </ul>
-      <p><strong>6.3 Data Preserved After Reset.</strong> Territory (hex) data persists across seasons — the land remembers its last runner's team color until someone new runs over it. Your personal running history (distance, runs, pace records) is permanently stored locally on your device and is never deleted by season resets. A snapshot of the final territory map and completed cooperative artworks are archived at the end of each season.</p>
-      <p><strong>6.4 Server-Authoritative Scoring.</strong> The server classifies every hex on your route and computes your points when a run syncs. The figure shown on your device during a run is an estimate and is replaced by the server result after sync. This exists to maintain fairness.</p>
-      <p><strong>6.5 Cooperation.</strong> Current published ranked runners may opt into groups. Server-confirmed running points contribute to shared artwork at midnight GMT+2 without being spent or multiplied again. New season points and active cooperation reset after 40 days; completed artwork albums persist. Only runs received by the server before the season closes count toward that season; later uploads remain personal records.</p>
+      <h2>6. Seasons</h2>
+      <p><strong>6.1 Season Duration.</strong> Each season lasts exactly 40 days.</p>
+      <p><strong>6.2 What a Season Changes.</strong> A new season starts a new ranking: the distance counted for the ranking begins again from zero, and your room and its obstacles may change. Your character&#x27;s body step, stains and items, and your personal running history, are not reset by a season change.</p>
+      <p><strong>6.3 What Stays.</strong> Hexes keep the color of the latest runner through them until someone new runs through them. Your personal running history (distance, runs, pace records) is stored locally on your device and is never deleted by season changes.</p>
+      <p><strong>6.4 Server-Verified Numbers.</strong> Your body step, stains, items and season distance are decided by our server when it accepts a run. Your phone may show them before synchronization; the server&#x27;s numbers then take over and can differ. The ranking is built once a night, after midnight GMT+2, and stays unchanged for the rest of the day.</p>
     </div>
 
     <div class="legal-section" id="s7">
-      <h2>7. Scoring</h2>
-      <p><strong>7.1 Hex Classification.</strong> Each hex you run through is classified as <em>new ground</em> (never run by any user in any season), a <em>friendly hex</em> (held by your team as of the previous midnight GMT+2 snapshot) or an <em>enemy hex</em> (held by another team).</p>
-      <p><strong>7.2 Team Scoring Tables.</strong> Points are awarded per hex according to your team's scoring table (points for new / friendly / enemy hexes). Friendly hexes are credited at most once per hex per user per day (GMT+2); new and enemy hexes are credited on every run. The same hex is credited at most once per run. The scoring tables are published in the app and on runstrict.com and may be adjusted by us from time to time; changes apply to runs completed after the change and never alter points already credited.</p>
-      <p><strong>7.3 Territory Ownership.</strong> Ownership of provinces, countries, regions and continents is settled by a nightly process from the territory snapshot. Ties keep the previous day's owner. Aggregate ownership (a leading home-province name per region, a leading nationality per continent) may be displayed on the map; per-hex owner details are never displayed.</p>
-      <p><strong>7.4 No Guarantee of Points.</strong> Network failures, sync errors, or exceptional circumstances may result in points not being credited. We make no guarantee that all runs will be successfully synced.</p>
+      <h2>7. Body Steps, Stress and Items</h2>
+      <p><strong>7.1 Body Step.</strong> Your character&#x27;s body step goes up with the distance of the runs we accept and goes down when you go several days without running. It stays between a fixed lowest and highest value, and the amounts may change from time to time.</p>
+      <p><strong>7.2 Stress and Stains.</strong> While you do not run, your character&#x27;s stress grows and shows as stickers on its head; running lowers it. Long stretches at full stress leave stains, which other runners can see and which fade only with more running. The character&#x27;s looks, speech and jokes are part of the game. They say nothing about your real body or health and are not health advice.</p>
+      <p><strong>7.3 Items.</strong> Each hex can hold one item. You unlock it by running through that hex on several different days. Items only change how your character looks. They have no effect on steps or the ranking and cannot be bought, sold or traded.</p>
+      <p><strong>7.4 No Guarantee.</strong> Network failures, sync errors, or exceptional circumstances may result in distance, steps or items not being credited. We make no guarantee that all runs will be successfully synced.</p>
     </div>
 
     <div class="legal-section" id="s8">
       <h2>8. Acceptable Use</h2>
-      <p>You agree <strong>NOT</strong> to:</p>
+      <p>You agree NOT to:</p>
       <ul>
         <li>Use GPS spoofing, emulators, or any device to simulate physical movement</li>
         <li>Exploit bugs or vulnerabilities to gain unfair advantage</li>
@@ -341,10 +280,10 @@
       <h2>10. Third-Party Services</h2>
       <p>RunStrict uses the following third-party services:</p>
       <ul>
-        <li><strong>Supabase</strong> — database and authentication infrastructure</li>
-        <li><strong>Mapbox</strong> — map rendering and geographic data</li>
-        <li><strong>Apple Sign-In / Google Sign-In</strong> — authentication</li>
-        <li><strong>H3</strong> (Uber's hexagonal grid system)</li>
+        <li>Supabase (database and authentication infrastructure)</li>
+        <li>Mapbox (map rendering and geographic data)</li>
+        <li>Apple Sign-In / Google Sign-In (authentication)</li>
+        <li>H3 (Uber&#x27;s hexagonal grid system)</li>
       </ul>
       <p>Your use of these services is subject to their respective terms of service and privacy policies.</p>
     </div>
@@ -352,13 +291,13 @@
     <div class="legal-section" id="s11">
       <h2>11. Disclaimers and Liability</h2>
       <p><strong>11.1 Physical Activity Risk.</strong> RunStrict encourages outdoor physical activity. You acknowledge that running and outdoor activities carry inherent risks including personal injury. You assume all risk associated with your physical activity.</p>
-      <p><strong>11.2 "As Is" Service.</strong> The Service is provided "as is" and "as available" without warranty of any kind. We do not guarantee uninterrupted service, accuracy of GPS data, or preservation of any in-game progress.</p>
+      <p>11.2 &quot;As Is&quot; Service. The Service is provided &quot;as is&quot; and &quot;as available&quot; without warranty of any kind. We do not guarantee uninterrupted service, accuracy of GPS data, or preservation of any in-game progress.</p>
       <p><strong>11.3 Limitation of Liability.</strong> To the maximum extent permitted by applicable law, RunStrict shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, or goodwill.</p>
     </div>
 
     <div class="legal-section" id="s12">
       <h2>12. Termination</h2>
-      <p>We reserve the right to suspend or terminate your account at any time for violation of these Terms, without notice. You may delete your account at any time from within the app. Upon account deletion, your profile data is removed from our servers; locally stored run history on your device is not affected.</p>
+      <p>We reserve the right to suspend or terminate your account at any time for violation of these Terms, without notice. You may delete your account at any time from within the app. Upon account deletion, your profile, character, items, season distances and ranking entries are removed from our servers, and the character and items kept on your phone for that account are deleted; locally stored run history on your device is not affected.</p>
     </div>
 
     <div class="legal-section" id="s13">
@@ -374,21 +313,18 @@
     <div class="legal-section" id="s15">
       <h2>15. Contact</h2>
       <p>For questions about these Terms, contact us at:</p>
-      <ul>
-        <li><strong>Email:</strong> <a href="mailto:esther.runstrict@gmail.com">esther.runstrict@gmail.com</a></li>
-        <li><strong>Website:</strong> <a href="https://runstrict.com">runstrict.com</a></li>
-      </ul>
-      <p><em>RunStrict — "Run. Conquer. Reset."</em></p>
+      <p><strong>Email:</strong> <a href="mailto:esther.runstrict@gmail.com">esther.runstrict@gmail.com</a></p>
+      <p>RunStrict</p>
     </div>
-
   </main>
 
   <footer>
-    <p>© 2026 RunStrict. All rights reserved.</p>
+    <p>&copy; 2026 RunStrict. All rights reserved.</p>
     <div class="footer-links">
       <a href="index.html">Home</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="terms-of-service.html">Terms of Service</a>
+      <a href="delete-account.html">Delete Account</a>
       <a href="support.html">Support</a>
       <a href="mailto:esther.runstrict@gmail.com">Contact</a>
     </div>

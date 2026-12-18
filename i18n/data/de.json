@@ -1,0 +1,161 @@
+{
+  "phone": {
+    "btnStart": "Sirenen-Start",
+    "btnStop": "Beenden",
+    "statusSleep": "Schläft im Bett · Tippe zum Anstupsen",
+    "statusPoke": "Aufgeweckt · Gar nicht begeistert",
+    "statusSiren": "Sirene aktiv · Schreckt hoch!",
+    "statusRun": "Straßenlauf · Synchron zu deinem Tempo",
+    "statusHome": "Schleppt sich zurück ins Bett...",
+    "shoutLine": "Na gut! NA GUT! Ich geh ja! 🚨",
+    "pokeLines": [
+      "Ernsthaft?! Jetzt?! 😤",
+      "Noch 5 Minuten... 😴",
+      "Mein Bett ist noch warm. 🛌",
+      "Draußen wird überschätzt. 🙄"
+    ],
+    "complaintLines": [
+      "Warum ausgerechnet jetzt?! 😫",
+      "Ich hasse Laufen. 😤",
+      "Lass uns umkehren. 🛌",
+      "Okay. Okay. Einfach... atmen. 😮‍💨"
+    ],
+    "lookF05": "01 · Bettanker",
+    "lookM05": "21 · Lebende Statue"
+  },
+  "bands": {
+    "couch": "COUCH-ÄRA · STUFEN 01–06",
+    "climb": "WIDERWILLIGER AUFSTIEG · 07–15",
+    "sanctuary": "DAS HEILIGTUM · STUFEN 16–21"
+  },
+  "roomNotes": {
+    "couch": "Chaos-Zimmer: Pizzakartons, zerdrückte Dosen, überquellende Wäsche.",
+    "climb": "Es wird klarer: Müllsäcke weg, Poster gerade, Holzboden sichtbar.",
+    "sanctuary": "Morgen-Heiligtum: Hanteln, Hantelbank, Goldpokale & Sonnenaufgang."
+  },
+  "timelapse": {
+    "play": "▶ 300-km-Zeitraffer ansehen",
+    "pause": "⏸ Zeitraffer pausieren"
+  },
+  "vs": {
+    "you": "DU",
+    "ahead": "+{km} km voraus",
+    "behind": "-{km} km zurück",
+    "tied": "Gleichauf",
+    "stagesAhead": "+{n} Stufen",
+    "stagesBehind": "-{n} Stufen",
+    "sameStage": "Gleiche Stufe",
+    "verdictWin": "Du liegst diese Saison vorn.",
+    "verdictLose": "Schuhe schnüren. Dein Typ wird nervös.",
+    "verdictTie": "Noch 1 km entscheidet."
+  },
+  "stages": [
+    {
+      "name": "Bettanker",
+      "line": "Die Schwerkraft hat gewonnen. Nicht stören."
+    },
+    {
+      "name": "Schwerkraft-Champion",
+      "line": "Die Matratze festzuhalten ist ein Vollzeitjob."
+    },
+    {
+      "name": "Matratzenmagnet",
+      "line": "Aufstehen braucht einen Kran und einen Vertrag."
+    },
+    {
+      "name": "Kissenkaiser",
+      "line": "Regiert das Deckenreich flach auf dem Rücken."
+    },
+    {
+      "name": "Horizontalheld",
+      "line": "Senkrecht wird sowieso überschätzt."
+    },
+    {
+      "name": "Sofa-Fossil",
+      "line": "Das Sofa hat dich sanft erobert."
+    },
+    {
+      "name": "Decken-Burrito",
+      "line": "Eingewickelt und kein bisschen auswickelbar."
+    },
+    {
+      "name": "Snack-Kobold",
+      "line": "Erst Snacks, dann Fragen."
+    },
+    {
+      "name": "Widerwillig-Geher",
+      "line": "Er geht. Unter Protest."
+    },
+    {
+      "name": "Schnauf-Dampfer",
+      "line": "Schnauf, puff, läuft trotzdem."
+    },
+    {
+      "name": "Quasi-Jogger",
+      "line": "Ist das Joggen? Irgendwie schon."
+    },
+    {
+      "name": "Schweißmaschine",
+      "line": "Schweiß ist nur Einsatz, der rausläuft."
+    },
+    {
+      "name": "Asphalt-Schreck",
+      "line": "Der Asphalt fürchtet deine Schritte."
+    },
+    {
+      "name": "Gym-Gremlin",
+      "line": "Klein, laut und stemmt Gewichte."
+    },
+    {
+      "name": "Absolutes Kraftpaket",
+      "line": "Nichts mehr zu beweisen. Trotzdem müde."
+    },
+    {
+      "name": "Legende der Couch",
+      "line": "Du hast das Sofa besiegt. Es ist im Ruhestand."
+    },
+    {
+      "name": "Eisenschritt",
+      "line": "Der Wecker klingelt und du stehst schon bereit."
+    },
+    {
+      "name": "Beinmotor",
+      "line": "Hügel wirken jede Woche kleiner."
+    },
+    {
+      "name": "Trophäenjäger",
+      "line": "Das Regal hat bald keinen Platz mehr."
+    },
+    {
+      "name": "Straßentitan",
+      "line": "Die ganze Straße wacht auf, wenn du vorbeiläufst."
+    },
+    {
+      "name": "Lebende Statue",
+      "line": "Von Kilometern gemeißelt. Sogar das Sofa salutiert."
+    }
+  ],
+  "props": [
+    "Cola-Dose",
+    "Brathähnchen",
+    "Pepperoni-Pizza",
+    "Kartoffelchips",
+    "Rosa Donut",
+    "Cheeseburger",
+    "Pommes",
+    "Cup Noodles",
+    "Bubble Tea",
+    "Hotdog",
+    "Trinkflasche",
+    "Sporthandtuch",
+    "Frische Banane",
+    "Knackiger Apfel",
+    "Avocado-Salat",
+    "Laufschuh",
+    "Stoppuhr",
+    "Protein-Shaker",
+    "Hex-Hantel",
+    "Kettlebell",
+    "Lorbeerpokal"
+  ]
+}
